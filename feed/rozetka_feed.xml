@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-11 21:51">
+<yml_catalog date="2026-12-12 20:33">
   <shop>
     <name>ProteinPlus</name>
     <company>ProteinPlus</company>
@@ -4675,7 +4675,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="0598601" available="true">
+      <offer id="0598601" available="false">
         <price>4285</price>
         <promo_price>3599</promo_price>
         <currencyId>UAH</currencyId>
@@ -4684,7 +4684,7 @@
         <picture>https://images.prom.ua/7882133270_govyazhij-protein-dlya.jpg</picture>
         <vendor>BioTech</vendor>
         <article>05986-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Говяжий протеин для роста мышц BioTech BEEF Protein 1,8 кг шоколад-кокос</name>
         <name_ua>Яловичий протеїн для росту м'язів BioTech BEEF Protein 1,8 кг шоколад-кокос</name_ua>
         <description><![CDATA[<p><strong>Говяжий протеин для роста мышц BioTech BEEF Protein 1,8 кг</strong></p><p>Говяжий протеин BioTech USA BEEF Protein — гидролизованный говяжий белок (87% белка) с добавленными L-глютамином и L-аргинином: 26 г белка на порцию 30 г, без лактозы.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто не употребляет молочное: протеин без лактозы и молочных белков</li><li>тем, кто придерживается палео-питания</li><li>для силовых тренировок — не менее 2 порций в тренировочные дни</li><li>BEEF Protein как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>BEEF Protein как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто пьёт протеин ежедневно: 1,8 кг BEEF Protein — это 60 порций, надолго без повторных заказов</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 30 г (1 мерная ложка с горкой):</strong></p><ul><li>белок — 26 г</li><li>жиры — 0,6 г</li><li>гидролизованный говяжий белок</li><li>L-глютамин, L-аргинин</li><li>кокосовый жир (MCT), подсластитель сукралоза</li></ul><p><strong>Особенности:</strong></p><ul><li>Без сахара, лактозы и глютена</li><li>пептидная формула — белок уже частично расщеплён</li></ul><p><strong>Как принимать:</strong> 1 порцию (30 г = 1 мерная ложка с горкой = 2 столовые ложки с горкой) смешать с 250 мл воды. В тренировочные дни — минимум 2 порции: в течение 45 минут после тренировки и между приёмами пищи; в дни отдыха — утром и вечером.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: говяжий протеин (говяжий белок)</li><li>Линейка: BEEF Protein</li><li>Фасовка: 1,8 кг</li><li>Количество порций: 60</li><li>Вкусы в группе: ваниль, шоколад, клубника</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -4734,7 +4734,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3167292160" available="true">
+      <offer id="3167292160" available="false">
         <price>130</price>
         <promo_price>109</promo_price>
         <currencyId>UAH</currencyId>
@@ -4743,7 +4743,7 @@
         <picture>https://images.prom.ua/7886015979_govyazhij-protein-dlya.jpg</picture>
         <vendor>BioTech</vendor>
         <article>05991-03</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Говяжий протеин для роста мышц BioTech BEEF Protein 30 г</name>
         <name_ua>Яловичий протеїн для росту м'язів BioTech BEEF Protein 30 г</name_ua>
         <description><![CDATA[<p><strong>Говяжий протеин для роста мышц BioTech BEEF Protein 30 г</strong></p><p>Говяжий протеин BioTech USA BEEF Protein — гидролизованный говяжий белок (87% белка) с добавленными L-глютамином и L-аргинином: 26 г белка на порцию 30 г, без лактозы.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто не употребляет молочное: протеин без лактозы и молочных белков</li><li>тем, кто придерживается палео-питания</li><li>для силовых тренировок — не менее 2 порций в тренировочные дни</li><li>BEEF Protein как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>BEEF Protein как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>чтобы попробовать BEEF Protein перед покупкой большой банки или взять порционное саше 30 г на тренировку или в поездку</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 30 г (1 мерная ложка с горкой):</strong></p><ul><li>белок — 26 г</li><li>жиры — 0,6 г</li><li>гидролизованный говяжий белок</li><li>L-глютамин, L-аргинин</li><li>кокосовый жир (MCT), подсластитель сукралоза</li></ul><p><strong>Особенности:</strong></p><ul><li>Без сахара, лактозы и глютена</li><li>пептидная формула — белок уже частично расщеплён</li></ul><p><strong>Как принимать:</strong> 1 порцию (30 г = 1 мерная ложка с горкой = 2 столовые ложки с горкой) смешать с 250 мл воды. В тренировочные дни — минимум 2 порции: в течение 45 минут после тренировки и между приёмами пищи; в дни отдыха — утром и вечером.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: говяжий протеин (говяжий белок)</li><li>Линейка: BEEF Protein</li><li>Фасовка: 30 г</li><li>Количество порций: 1</li><li>Вкусы в группе: шоколад, клубника</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -4999,8 +4999,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292169" available="false">
-        <price>3036</price>
-        <promo_price>2550</promo_price>
+        <price>3033</price>
+        <promo_price>2547</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665382748_syvorotochnyj-protein-dlya.jpg</picture>
@@ -7661,8 +7661,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292260" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016372_syvorotochnyj-protein-dlya.jpg</picture>
@@ -8215,8 +8215,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292279" available="false">
-        <price>5243</price>
-        <promo_price>4404</promo_price>
+        <price>5237</price>
+        <promo_price>4399</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016390_yaichnyj-protein-dlya.jpg</picture>
@@ -8334,8 +8334,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292283" available="false">
-        <price>3036</price>
-        <promo_price>2550</promo_price>
+        <price>3033</price>
+        <promo_price>2547</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874620732_syvorotochnyj-protein-dlya.jpg</picture>
@@ -8508,8 +8508,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292289" available="false">
-        <price>3036</price>
-        <promo_price>2550</promo_price>
+        <price>3033</price>
+        <promo_price>2547</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874620733_syvorotochnyj-protein-dlya.jpg</picture>
@@ -9195,8 +9195,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292311" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016510_syvorotochnyj-protein-dlya.jpg</picture>
@@ -9614,8 +9614,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292326" available="false">
-        <price>3036</price>
-        <promo_price>2550</promo_price>
+        <price>3033</price>
+        <promo_price>2547</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016566_syvorotochnyj-protein-dlya.jpg</picture>
@@ -9887,8 +9887,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2198914" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016584_syvorotochnyj-protein-dlya.jpg</picture>
@@ -10176,8 +10176,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2199101" available="false">
-        <price>1805</price>
-        <promo_price>1516</promo_price>
+        <price>1799</price>
+        <promo_price>1511</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016596_syvorotochnyj-protein-dlya.jpg</picture>
@@ -10415,8 +10415,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292361" available="false">
-        <price>3036</price>
-        <promo_price>2550</promo_price>
+        <price>3033</price>
+        <promo_price>2547</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874620902_syvorotochnyj-protein-dlya.jpg</picture>
@@ -10887,8 +10887,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2198912" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874620906_syvorotochnyj-protein-dlya.jpg</picture>
@@ -10917,8 +10917,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2198903" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665379608_syvorotochnyj-protein-dlya.jpg</picture>
@@ -10946,8 +10946,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292378" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665379610_syvorotochnyj-protein-dlya.jpg</picture>
@@ -11004,8 +11004,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292381" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874620957_syvorotochnyj-protein-dlya.jpg</picture>
@@ -11034,8 +11034,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2198902" available="false">
-        <price>5717</price>
-        <promo_price>4802</promo_price>
+        <price>5711</price>
+        <promo_price>4797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016661_syvorotochnyj-protein-dlya.jpg</picture>
@@ -11445,8 +11445,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2199014" available="false">
-        <price>3036</price>
-        <promo_price>2550</promo_price>
+        <price>3033</price>
+        <promo_price>2547</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016779_syvorotochnyj-protein-dlya.jpg</picture>
@@ -12016,8 +12016,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1859316" available="false">
-        <price>5066</price>
-        <promo_price>4255</promo_price>
+        <price>5060</price>
+        <promo_price>4250</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016899_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -12869,8 +12869,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2201003" available="false">
-        <price>2920</price>
-        <promo_price>2452</promo_price>
+        <price>2916</price>
+        <promo_price>2449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875678926_yaichnyj-protein-dlya.jpg</picture>
@@ -13137,8 +13137,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2240202" available="false">
-        <price>6545</price>
-        <promo_price>5497</promo_price>
+        <price>6537</price>
+        <promo_price>5491</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/7f5d6d491327276b.jpg</picture>
@@ -13225,8 +13225,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292454" available="false">
-        <price>4766</price>
-        <promo_price>4003</promo_price>
+        <price>4761</price>
+        <promo_price>3999</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875678355_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -13318,8 +13318,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292457" available="false">
-        <price>2920</price>
-        <promo_price>2452</promo_price>
+        <price>2916</price>
+        <promo_price>2449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875678927_yaichnyj-protein-dlya.jpg</picture>
@@ -13348,8 +13348,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2201004" available="false">
-        <price>2920</price>
-        <promo_price>2452</promo_price>
+        <price>2916</price>
+        <promo_price>2449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875678928_yaichnyj-protein-dlya.jpg</picture>
@@ -13525,8 +13525,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292464" available="false">
-        <price>3040</price>
-        <promo_price>2553</promo_price>
+        <price>3036</price>
+        <promo_price>2550</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875684634_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -15283,8 +15283,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292523" available="false">
-        <price>1847</price>
-        <promo_price>1551</promo_price>
+        <price>1846</price>
+        <promo_price>1550</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7876123146_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -15315,8 +15315,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2314106" available="false">
-        <price>4766</price>
-        <promo_price>4003</promo_price>
+        <price>4761</price>
+        <promo_price>3999</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7876123141_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -17253,8 +17253,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3168570963" available="false">
-        <price>1584</price>
-        <promo_price>1330</promo_price>
+        <price>1583</price>
+        <promo_price>1329</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/7875658276_gejner-fitwin-gainer.jpg</picture>
@@ -17728,8 +17728,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3168570980" available="false">
-        <price>2359</price>
-        <promo_price>1981</promo_price>
+        <price>2356</price>
+        <promo_price>1979</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/7876140781_uglevody-mst-cyclic.jpg</picture>
@@ -18230,8 +18230,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3168570999" available="false">
-        <price>3537</price>
-        <promo_price>2971</promo_price>
+        <price>3534</price>
+        <promo_price>2968</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/7876124962_gejner-mst-best.jpg</picture>
@@ -20341,8 +20341,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2396001" available="false">
-        <price>710</price>
-        <promo_price>596</promo_price>
+        <price>709</price>
+        <promo_price>595</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656556829_biotin-10-mg.jpg</picture>
@@ -22579,8 +22579,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869024" available="false">
-        <price>1889</price>
-        <promo_price>1586</promo_price>
+        <price>1886</price>
+        <promo_price>1584</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7876123147_omega-3-s-d3.jpg</picture>
@@ -24081,8 +24081,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869359" available="false">
-        <price>1067</price>
-        <promo_price>896</promo_price>
+        <price>1066</price>
+        <promo_price>895</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7656558208_kollagen-pitevoj-poroshok.jpg</picture>
@@ -24426,7 +24426,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3169869373" available="true">
+      <offer id="3169869373" available="false">
         <price>947</price>
         <promo_price>795</promo_price>
         <currencyId>UAH</currencyId>
@@ -24435,7 +24435,7 @@
         <picture>https://images.prom.ua/7883021268_kurkumin-kompleks-500.jpg</picture>
         <vendor>Life Extension</vendor>
         <article>24493-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Куркумин комплекс 500 мг 200 мг куркуминоидов, с пажитником для суставов Life Extension Curcumin Elite 30 вегетарианских капсул</name>
         <name_ua>Куркумін комплекс 500 мг 200 мг куркуміноїдів, з пажитником для суглобів Life Extension Curcumin Elite 30 вегетаріанських капсул</name_ua>
         <description><![CDATA[<p><strong>Куркумин комплекс 500 мг 200 мг куркуминоидов, с пажитником для суставов Life Extension Curcumin Elite 30 вегетарианских капсул</strong></p><p>Куркумин Life Extension Curcumin Elite — экстракт куркумы в вегетарианских капсулах: 500 мг фирменной смеси на капсулу, из них 200 мг куркуминоидов (40 %) и 150 мг галактоманнанов из семян пажитника.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто нагружает колени бегом или приседаниями: поддерживает здоровье и комфорт суставов</li><li>тем, кто обращает внимание на усвоение: куркумин усваивается слабо, и в Curcumin Elite он соединён с клетчаткой пажитника вместо пиперина — так производитель объясняет более высокую биодоступность; 30 капсул — это ≈30 порций</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на 1 капсулу):</strong></p><ul><li>Curcumin Elite (фирменная смесь CGM) — 500 мг</li><li>куркуминоиды (40 %) — 200 мг</li><li>турмероны из корневища куркумы (3 %) — 15 мг</li><li>галактоманнаны из семян пажитника (30 %) — 150 мг</li><li>микрокристаллическая целлюлоза, растительная целлюлоза (капсула), растительный стеарат, диоксид кремния</li></ul><p><strong>Особенности:</strong></p><ul><li>без пиперина</li><li>Gluten free, Non-GMO, Vegetarian</li><li>одна капсула в день</li></ul><p><strong>Свойства:</strong> Поддерживает здоровье и комфорт суставов; благодаря галактоманнанам пажитника биодоступность выше, чем у обычного куркумина.</p><p><strong>Как принимать:</strong> 1 капсула в день, с едой. Не превышать рекомендуемую дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Life Extension</li><li>Линейка: Curcumin Elite</li><li>Фасовка: 30 вегетарианских капсул</li><li>Количество порций: ≈30</li><li>Форма выпуска: капсулы</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -24769,7 +24769,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3169869386" available="true">
+      <offer id="3169869386" available="false">
         <price>777</price>
         <promo_price>652</promo_price>
         <currencyId>UAH</currencyId>
@@ -24778,7 +24778,7 @@
         <picture>https://images.prom.ua/7656558369_letsitin-podsolnechnyj-1200.jpg</picture>
         <vendor>NOW</vendor>
         <article>11507-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Лецитин подсолнечный 1200 мг без сои, без ГМО для женщин, печени и похудения NOW Sunflower Lecithin 1200 mg 100 мягких капсул</name>
         <name_ua>Лецитин соняшниковий 1200 мг без сої, без ГМО для жінок, печінки і схуднення NOW Sunflower Lecithin 1200 mg 100 м'яких капсул</name_ua>
         <description><![CDATA[<p><strong>Лецитин подсолнечный 1200 мг без сои, без ГМО для женщин, печени и похудения NOW Sunflower Lecithin 1200 mg 100 / 200 мягких капсул</strong></p><p>Лецитин подсолнечный 1200 мг в мягкой капсуле, без сои и без ГМО — NOW Sunflower Lecithin 1200 mg (США), 100 и 200 капсул: порция из 2 капсул — 2400 мг лецитина и 360 мг фосфатидилхолина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто ищет лецитин для печени: это источник фосфатидилхолина и холина</li><li>тем, кто выбирает лецитин «для женщин»: состав один для всех, в порции 25 ккал</li><li>тем, кто предпочитает капсулы: в NOW Sunflower Lecithin 1200 mg 100 капсул — ≈50 порций, 200 капсул — ≈100</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 2 капсулы (порция):</strong></p><ul><li>Лецитин подсолнечный — 2400 мг</li><li>Фосфатидилхолин — 360 мг</li><li>Жиры — 2 г; 25 ккал</li><li>Также: органическое оливковое масло extra virgin, оболочка из говяжьего желатина</li></ul><p><strong>Особенности:</strong></p><ul><li>Soy-Free, Non-GMO — на этикетке</li><li>кошерный и халяльный продукт, не веганский</li></ul><p><strong>Свойства:</strong> Лецитин содержит фосфатидилхолин — самый распространённый фосфолипид клеточных мембран — и помогает эмульгировать жиры.</p><p><strong>Как принимать:</strong> 2 капсулы в день во время еды.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: NOW</li><li>Линейка: Sunflower Lecithin 1200 mg</li><li>Фасовка: 100 или 200 мягких капсул — выбор на странице товара</li><li>Количество порций: 100 мягких капсул — ≈50; 200 мягких капсул — ≈100</li><li>Форма выпуска: мягкие капсулы</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -28904,8 +28904,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1902902" available="false">
-        <price>2145</price>
-        <promo_price>1801</promo_price>
+        <price>2142</price>
+        <promo_price>1799</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875693557_kollagen-morskoj-pitevoj.jpg</picture>
@@ -30039,8 +30039,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869892" available="false">
-        <price>1075</price>
-        <promo_price>903</promo_price>
+        <price>1073</price>
+        <promo_price>901</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7668530066_kollagen-pitevoj-poroshok.jpg</picture>
@@ -30386,8 +30386,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2232001" available="false">
-        <price>1186</price>
-        <promo_price>996</promo_price>
+        <price>1185</price>
+        <promo_price>995</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7668529191_berberin-gidrohlorid-97.jpg</picture>
@@ -30438,8 +30438,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869909" available="false">
-        <price>585</price>
-        <promo_price>491</promo_price>
+        <price>583</price>
+        <promo_price>489</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7668530068_omega-3-dlya-muzhchin.jpg</picture>
@@ -30467,8 +30467,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869910" available="false">
-        <price>1335</price>
-        <promo_price>1121</promo_price>
+        <price>1334</price>
+        <promo_price>1120</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875684632_kollagen-morskoj-pitevoj.jpg</picture>
@@ -30626,8 +30626,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869916" available="false">
-        <price>1129</price>
-        <promo_price>948</promo_price>
+        <price>1127</price>
+        <promo_price>946</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681029644_hondroprotektor-glyukozamin-hondroitin.jpg</picture>
@@ -30917,8 +30917,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869930" available="false">
-        <price>593</price>
-        <promo_price>498</promo_price>
+        <price>592</price>
+        <promo_price>497</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681030114_ginkgo-biloba-60.jpg</picture>
@@ -31321,8 +31321,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2305101" available="false">
-        <price>2264</price>
-        <promo_price>1901</promo_price>
+        <price>2261</price>
+        <promo_price>1899</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875710789_kollagen-peptidy-pitevoj.jpg</picture>
@@ -31460,8 +31460,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869954" available="false">
-        <price>939</price>
-        <promo_price>788</promo_price>
+        <price>936</price>
+        <promo_price>786</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7668530067_kollagen-s-gialuronovoj.jpg</picture>
@@ -31487,8 +31487,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869955" available="false">
-        <price>1346</price>
-        <promo_price>1130</promo_price>
+        <price>1343</price>
+        <promo_price>1128</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681030629_hondroprotektor-glyukozamin-hondroitin.jpg</picture>
@@ -31569,8 +31569,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869958" available="false">
-        <price>2145</price>
-        <promo_price>1801</promo_price>
+        <price>2142</price>
+        <promo_price>1799</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875693561_kollagen-morskoj-pitevoj.jpg</picture>
@@ -31967,8 +31967,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2269205" available="false">
-        <price>3695</price>
-        <promo_price>3103</promo_price>
+        <price>3690</price>
+        <promo_price>3099</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7876125820_hondroprotektor-poroshok-glyukozamin.jpg</picture>
@@ -32317,8 +32317,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869987" available="false">
-        <price>1250</price>
-        <promo_price>1050</promo_price>
+        <price>1249</price>
+        <promo_price>1049</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7876139636_spirulina-v-tabletkah.jpg</picture>
@@ -32469,8 +32469,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869993" available="false">
-        <price>891</price>
-        <promo_price>748</promo_price>
+        <price>890</price>
+        <promo_price>747</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681031433_gribnoj-kompleks-ezhovik.jpg</picture>
@@ -39101,8 +39101,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174375626" available="false">
-        <price>1930</price>
-        <promo_price>1621</promo_price>
+        <price>1924</price>
+        <promo_price>1616</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875689841_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -39472,8 +39472,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174375638" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665469371_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -39503,8 +39503,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1944811" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/efcae9b634cfe453.jpg</picture>
@@ -39534,8 +39534,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174375639" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665469369_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -39566,8 +39566,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174375640" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665469369_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -39628,8 +39628,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1944806" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/112c542c25df2214.jpg</picture>
@@ -39659,8 +39659,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174375643" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665469369_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -42029,7 +42029,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3174676347" available="true">
+      <offer id="3174676347" available="false">
         <price>2641</price>
         <promo_price>2218</promo_price>
         <currencyId>UAH</currencyId>
@@ -42038,7 +42038,7 @@
         <picture>https://images.prom.ua/7886015499_aminokisloty-bcaa-211.jpg</picture>
         <vendor>BioTech</vendor>
         <article>08743-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аминокислоты BCAA 2:1:1 жидкие в шотах для восстановления мышц и набора массы BioTech BCAA Shot zero carb 20 шотов по 60 мл Лайм</name>
         <name_ua>Амінокислоти BCAA 2:1:1 рідкі у шотах для відновлення м'язів і набору маси BioTech BCAA Shot zero carb 20 шотів по 60 мл Лайм</name_ua>
         <description><![CDATA[<p><strong>Аминокислоты BCAA 2:1:1 жидкие в шотах для восстановления мышц и набора массы BioTech BCAA Shot zero carb 20 шотов по 60 мл Лайм</strong></p><p>Аминокислоты BCAA BioTech BCAA Shot zero carb — жидкие BCAA 2:1:1 в готовых шотах по 60 мл: 3 г BCAA на шот, плюс L-аргинин и витамины B6 и B12.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто после тренировки или забега не хочет ничего разводить: шот уже готов к употреблению и поддерживает восстановление мышц после нагрузки, защиту мышечной массы и синтез белка</li><li>Тем, у кого после интенсивных тренировок долго «гудят» мышцы: BCAA снижали маркеры повреждения мышц</li><li>тем, кто набирает массу и пьет шот после тренировки: BCAA дополняют белковый рацион и поддерживают синтез мышечного белка</li><li>тем, кому удобно носить аминокислоты в сумке: BioTech BCAA Shot — 20 шотов по 60 мл со вкусом лайма, без сахара</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на 1 шот 60 мл):</strong></p><ul><li>BCAA 2:1:1 (лейцин, изолейцин, валин) — 3 г</li><li>L-аргинин</li><li>витамин B6</li><li>витамин B12</li></ul><p><strong>Особенности:</strong></p><ul><li>готовый жидкий шот — без шейкера и воды</li><li>3 г BCAA на шот</li><li>20 шотов в упаковке</li></ul><p><strong>Свойства:</strong> Шот поддерживает восстановление мышц после нагрузки, защиту мышечной массы и синтез белка, а витамины B6 и B12 — энергетический обмен и уменьшение усталости.</p><p><strong>Как принимать:</strong> Согласно инструкции на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech</li><li>Линейка: BCAA Shot zero carb</li><li>Фасовка: 20 шотов по 60 мл</li><li>Количество порций: ≈20</li><li>Вкус: Лайм</li><li>Форма выпуска: жидкость (шоты)</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -42274,8 +42274,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676356" available="false">
-        <price>3574</price>
-        <promo_price>3002</promo_price>
+        <price>3571</price>
+        <promo_price>2999</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770301_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -42409,8 +42409,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676361" available="false">
-        <price>2061</price>
-        <promo_price>1731</promo_price>
+        <price>2059</price>
+        <promo_price>1729</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770130_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -47470,8 +47470,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738404" available="false">
-        <price>2383</price>
-        <promo_price>2001</promo_price>
+        <price>2381</price>
+        <promo_price>2000</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618298_kreatin-monogidrat-mikronizirovannyj.jpg</picture>
@@ -47949,8 +47949,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1860503" available="false">
-        <price>1906</price>
-        <promo_price>1601</promo_price>
+        <price>1904</price>
+        <promo_price>1599</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618545_kreatinovyj-kompleks-poroshok.jpg</picture>
@@ -48001,8 +48001,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738423" available="false">
-        <price>1906</price>
-        <promo_price>1601</promo_price>
+        <price>1904</price>
+        <promo_price>1599</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618548_kreatinovyj-kompleks-poroshok.jpg</picture>
@@ -48028,8 +48028,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1860501" available="false">
-        <price>1906</price>
-        <promo_price>1601</promo_price>
+        <price>1904</price>
+        <promo_price>1599</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618550_kreatinovyj-kompleks-poroshok.jpg</picture>
@@ -48350,8 +48350,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738437" available="false">
-        <price>1906</price>
-        <promo_price>1601</promo_price>
+        <price>1904</price>
+        <promo_price>1599</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618766_kreatinovyj-kompleks-poroshok.jpg</picture>
@@ -48456,8 +48456,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738442" available="false">
-        <price>2920</price>
-        <promo_price>2452</promo_price>
+        <price>2916</price>
+        <promo_price>2449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618773_kreatinovyj-kompleks-poroshok.jpg</picture>
@@ -48562,8 +48562,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738446" available="false">
-        <price>2920</price>
-        <promo_price>2452</promo_price>
+        <price>2916</price>
+        <promo_price>2449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7895527027_kreatinovyj-kompleks-poroshok.jpg</picture>
@@ -48666,8 +48666,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738450" available="false">
-        <price>2920</price>
-        <promo_price>2452</promo_price>
+        <price>2916</price>
+        <promo_price>2449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618784_kreatinovyj-kompleks-poroshok.jpg</picture>
@@ -48799,8 +48799,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2480201" available="false">
-        <price>3929</price>
-        <promo_price>3300</promo_price>
+        <price>3924</price>
+        <promo_price>3296</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7875689179_kreatin-monogidrat-creapure.jpg</picture>
@@ -49258,8 +49258,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175775708" available="false">
-        <price>702</price>
-        <promo_price>589</promo_price>
+        <price>700</price>
+        <promo_price>588</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7638657688_zhiroszhigatel-v-tabletkah.jpg</picture>
@@ -50114,8 +50114,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2325601" available="false">
-        <price>803</price>
-        <promo_price>674</promo_price>
+        <price>800</price>
+        <promo_price>672</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669254813_magnij-bisglitsinat-s.jpg</picture>
@@ -51458,8 +51458,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2389301" available="false">
-        <price>895</price>
-        <promo_price>751</promo_price>
+        <price>893</price>
+        <promo_price>750</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255713_magnij-glitsinat-v.jpg</picture>
@@ -51479,8 +51479,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2243001" available="false">
-        <price>578</price>
-        <promo_price>485</promo_price>
+        <price>577</price>
+        <promo_price>484</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255714_magnij-tsitrat-s.jpg</picture>
@@ -51736,8 +51736,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2286301" available="false">
-        <price>1296</price>
-        <promo_price>1088</promo_price>
+        <price>1295</price>
+        <promo_price>1087</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255785_magnij-bisglitsinat-s.jpg</picture>
@@ -51757,8 +51757,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2305401" available="false">
-        <price>1512</price>
-        <promo_price>1270</promo_price>
+        <price>1511</price>
+        <promo_price>1269</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875704802_magnij-malat-v.jpg</picture>
@@ -51779,8 +51779,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2302001" available="false">
-        <price>641</price>
-        <promo_price>538</promo_price>
+        <price>640</price>
+        <promo_price>537</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255791_zhelezo-v-tabletkah.jpg</picture>
@@ -53402,7 +53402,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3177093790" available="false">
+      <offer id="3177093790" available="true">
         <price>1405</price>
         <promo_price>1180</promo_price>
         <currencyId>UAH</currencyId>
@@ -53411,7 +53411,7 @@
         <picture>https://images.prom.ua/7879588490_pamp-kompleks-bez-kofeina.jpg</picture>
         <vendor>MST</vendor>
         <article>11298-01</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>Памп-комплекс без кофеина порошок с цитруллином и аргинином для пампа, выносливости и бега MST Amino Pump 300 г</name>
         <name_ua>Памп-комплекс без кофеїну порошок з цитруліном і аргініном для пампу, витривалості і бігу MST Amino Pump 300 г</name_ua>
         <description><![CDATA[<p><strong>Памп-комплекс без кофеина порошок с цитруллином и аргинином для пампа, выносливости и бега MST Amino Pump 300 г</strong></p><p>Памп-комплекс без кофеина MST Amino Pump из Германии — порошок всего с двумя активными ингредиентами: в 1 мерной ложке (6 г) 3000 мг L-цитруллин DL-малата 2:1 (из них 2100 мг цитруллина) и 3000 мг аргинина гидрохлорида.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто хочет пампа без кофеина: цитруллин и аргинин поддерживают выработку NO, кровоток и ощущение наполненности мышц</li><li>тем, кто тренируется вечером или уже пьет кофе: кофеина здесь нет, поэтому комплекс можно сочетать с отдельным источником кофеина, если вы контролируете общую дозу</li><li>тем, кто бегает или тренируется на выносливость и не хочет кофеина: цитруллин часто берут перед длительной работой, но выносливость на дистанции прежде всего дают углеводы, вода и подготовка</li><li>тем, кто хочет настроить вкус под себя: есть unflavored (без вкуса) для добавления в другие напитки, а также fruit punch и green apple; фасовки 300 г и 500 г</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 1 мерную ложку (6 г) / на 2 мерные ложки (12 г):</strong></p><ul><li>Аргинина гидрохлорид — 3000 мг / 6000 мг</li><li>L-цитруллин DL-малат 2:1 — 3000 мг / 6000 мг</li><li>из них цитруллин — 2100 мг / 4200 мг</li><li>Во вкусовых версиях — также ароматизаторы и подсластители (см. этикетку)</li></ul><p><strong>Особенности:</strong></p><ul><li>Без кофеина (категория «Без кофеина» на сайте MST)</li><li>3000 мг цитруллин малата и 3000 мг аргинина в одной ложке</li><li>Есть версия без вкуса; фасовки 300 г и 500 г</li></ul><p><strong>Свойства:</strong> Комплекс поддерживает выработку NO, кровоток и памп, а прием перед тренировкой — работоспособность, концентрацию и наполненность мышц.</p><p><strong>Как принимать:</strong> 1–2 мерные ложки (6–12 г) перед тренировкой, разведя в воде; детали — на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: MST</li><li>Линейка: Amino Pump</li><li>Фасовка: 300 г</li><li>Количество порций: 50 (по 6 г)</li><li>Вкусы: Без вкуса, Зелёное яблоко, Фруктовый пунш</li><li>Форма выпуска: порошок</li><li>Страна производителя: Германия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -53480,8 +53480,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3177093793" available="false">
-        <price>2271</price>
-        <promo_price>1907</promo_price>
+        <price>2268</price>
+        <promo_price>1905</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7875641744_predtren-energeticheskij-shot.jpg</picture>
@@ -53812,7 +53812,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3177093812" available="true">
+      <offer id="3177093812" available="false">
         <price>125</price>
         <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
@@ -53822,7 +53822,7 @@
         <picture>https://images.prom.ua/7886092711_predtren-napitok-s.jpg</picture>
         <vendor>Amix</vendor>
         <article>21952-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Предтренировочный комплекс напиток с кофеином и цитруллином без сахара для энергии и концентрации AMIX Cell Up Pre-Workout 500 мл</name>
         <name_ua>Передтренувальний комплекс напій з кофеїном і цитруліном без цукру для енергії та концентрації AMIX Cell Up Pre-Workout 500 мл</name_ua>
         <description><![CDATA[<p><strong>Предтренировочный комплекс напиток с кофеином и цитруллином без сахара для энергии и концентрации AMIX Cell Up Pre-Workout 500 мл</strong></p><p>Предтренировочный комплекс AMIX Cell Up Pre-Workout — готовый газированный напиток без сахара: 200 мг кофеина на банку 500 мл (одна порция), 4000 мг L-цитруллин малата и 1500 мг бета-аланина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто приходит в зал после смены или пар и должен собраться на техническую работу со штангой: кофеин повышает бдительность и улучшает концентрацию</li><li>Тем, кто на сушке ищет энергии на тренировку без сахара: 200 мг кофеина — это 2,9 мг/кг при весе 70 кг, то есть бодрость и внимание; цитруллин малата — 4 г</li><li>тем, кто не любит возиться с порошком: банку со вкусом «пепино-яблоко», «пламя дракона», «золотой персик», «маршмеллоу», «дыня», «вишня-ягоды», «тропический бриз» или «фруктовый твистер» выпивают охлаждённой перед тренировкой; во всей банке 27 ккал и 0 г сахара</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 500 мл — вся банка):</strong></p><ul><li>кофеин — 200 мг (40 мг на 100 мл)</li><li>L-цитруллин малат — 4000 мг</li><li>бета-аланин CarnoSyn — 1500 мг</li><li>таурин — 1000 мг</li><li>D-глюкуронолактон — 500 мг</li><li>N-ацетил L-тирозин — 500 мг</li><li>витамины B2 — 1,5 мг (107% нормы), B5 — 6 мг (100%), B6 — 1,5 мг (107%)</li><li>прочее: вода, диоксид углерода, ароматизатор, консерванты сорбат калия и бензоат натрия, подсластители сукралоза и ацесульфам К</li></ul><p><strong>Особенности:</strong></p><ul><li>одна банка 500 мл — одна порция</li></ul><p><strong>Свойства:</strong> Кофеин повышает бдительность и улучшает концентрацию, а витамины B2, B5 и B6 способствуют снижению усталости.</p><p><strong>Как принимать:</strong> 1 банка перед тренировкой — максимальная суточная доза. Подавать охлаждённым. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: AMIX</li><li>Линейка: Cell Up Pre-Workout</li><li>Фасовка: 500 мл</li><li>Количество порций: 1</li><li>Вкус: пепино-яблоко, пламя дракона, золотой персик, маршмеллоу, дыня, вишня-ягоды, тропический бриз, фруктовый твистер — выбор на странице товара</li><li>Форма выпуска: газированный напиток</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -54000,8 +54000,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3177093815" available="false">
-        <price>1310</price>
-        <promo_price>1100</promo_price>
+        <price>1309</price>
+        <promo_price>1099</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7876124956_pamp-kompleks-bez-kofeina.jpg</picture>
@@ -54634,8 +54634,8 @@
         <param name="Тип">Шейкер</param>
       </offer>
       <offer id="3177521262" available="false">
-        <price>274</price>
-        <promo_price>230</promo_price>
+        <price>273</price>
+        <promo_price>229</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7672214998_shejker-dlya-proteina.jpg</picture>
@@ -54893,8 +54893,8 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="3177521276" available="false">
-        <price>367</price>
-        <promo_price>308</promo_price>
+        <price>366</price>
+        <promo_price>307</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7672215182_shejker-dlya-proteina.jpg</picture>
@@ -56828,8 +56828,8 @@
         <param name="Колір">Рожевий</param>
       </offer>
       <offer id="3177521371" available="false">
-        <price>771</price>
-        <promo_price>647</promo_price>
+        <price>770</price>
+        <promo_price>646</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7672731401_shejker-dlya-proteina.jpg</picture>
@@ -58529,8 +58529,8 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="3177522166" available="false">
-        <price>645</price>
-        <promo_price>541</promo_price>
+        <price>643</price>
+        <promo_price>540</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4669267</categoryId>
         <picture>https://images.prom.ua/7672194036_rezinka-dlya-fitnesa.jpg</picture>
@@ -64493,8 +64493,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050141" available="false">
-        <price>661</price>
-        <promo_price>555</promo_price>
+        <price>660</price>
+        <promo_price>554</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680754011_vitamin-d3-1000.jpg</picture>
@@ -70110,8 +70110,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050886" available="false">
-        <price>747</price>
-        <promo_price>627</promo_price>
+        <price>746</price>
+        <promo_price>626</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875680312_vitaminy-dlya-zhenschin.jpg</picture>
@@ -70530,8 +70530,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2267701" available="false">
-        <price>654</price>
-        <promo_price>549</promo_price>
+        <price>653</price>
+        <promo_price>548</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680760588_zma-tsink-magnij.jpg</picture>
@@ -71301,7 +71301,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182050933" available="true">
+      <offer id="3182050933" available="false">
         <price>1691</price>
         <promo_price>1420</promo_price>
         <currencyId>UAH</currencyId>
@@ -71310,7 +71310,7 @@
         <picture>https://images.prom.ua/7886086515_vitaminy-dlya-detej.jpg</picture>
         <vendor>Nature's Plus</vendor>
         <article>20417-02</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 180 жевательных таблеток Вишня, апельсин и виноград</name>
         <name_ua>Вітаміни для дітей від 2 років NaturesPlus Animal Parade Children's Multivitamin 180 жувальних таблеток Вишня, апельсин і виноград</name_ua>
         <description><![CDATA[<p><strong>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 180 жевательных таблеток Вишня, апельсин и виноград</strong></p><p>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin в большой фасовке — 180 жевательных таблеток-зверюшек: D3 10 мкг (400 МЕ) на 2 таблетки, витамины, минералы и цельные продукты (брокколи, шпинат).</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто ищет витамины для ребенка от 2 лет на весь сезон тренировок и учебы: комплекс поддерживает рост и развитие, энергию и самочувствие, а D3 — кости и иммунитет</li><li>Тем, кто хочет, чтобы ребенок получал витамин D: он способствует нормальному росту и развитию костей у детей и работе иммунной системы</li><li>Тем, у кого в семье аллергии: состав без глютена, вегетарианский и без основных аллергенов</li><li>тем, кто не хочет часто докупать: 180 таблеток ≈ на 90 дней — вдвое дольше, чем банка на 90; вкусы — виноград, вишня, апельсин и виноград, апельсин</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав:</strong></p><ul><li>витамин D3 — 10 мкг (400 МЕ) на 2 таблетки</li><li>витамины и минералы</li><li>железо (есть предупреждение производителя)</li><li>цельные продукты: брокколи, шпинат</li></ul><p><strong>Особенности:</strong></p><ul><li>Большая фасовка: ≈90 дней приема</li><li>Без глютена, вегетарианский (производитель)</li></ul><p><strong>Свойства:</strong> Комплекс поддерживает рост и развитие, энергию и общее самочувствие ребенка, а D3 — крепкие кости и иммунитет.</p><p><strong>Как принимать:</strong> Детям от 2 лет — 2 жевательные таблетки 1 раз в день.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Natures Plus</li><li>Линейка: NaturesPlus Animal Parade Children's Multivitamin</li><li>Фасовка: 180 жевательных таблеток</li><li>Количество порций: ≈90</li><li>Вкус: Вишня, апельсин и виноград</li><li>Форма выпуска: жевательные таблетки</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -73708,7 +73708,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182217155" available="true">
+      <offer id="3182217155" available="false">
         <price>721</price>
         <promo_price>605</promo_price>
         <currencyId>UAH</currencyId>
@@ -73717,7 +73717,7 @@
         <picture>https://images.prom.ua/7886038090_5-htp-50-mg.jpg</picture>
         <vendor>NOW</vendor>
         <article>06352-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>5-HTP 50 мг (гидрокситриптофан) для сна, настроения и похудения NOW 5-HTP 50 mg 90 вегетарианских капсул</name>
         <name_ua>5-HTP 50 мг (гідроксітриптофан) для сну, настрою і схуднення NOW 5-HTP 50 mg 90 вегетаріанських капсул</name_ua>
         <description><![CDATA[<p><strong>5-HTP 50 мг (гидрокситриптофан) для сна, настроения и похудения NOW 5-HTP 50 mg 90 вегетарианских капсул</strong></p><p>5-HTP (5-гидрокситриптофан) NOW 5-HTP 50 mg — половина привычной дозы 100 мг: 50 мг 5-HTP из семян гриффонии (Griffonia simplicifolia) в 1 вегетарианской капсуле.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто в стрессовый период соревнований или работы ищет поддержку позитивного настроения</li><li>тем, кто хочет подобрать фасовку под свой курс: 30, 90 или 180 веганских капсул NOW 5-HTP 50 mg — ≈30, ≈90 или ≈180 дней по 1 капсуле</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на 1 капсулу):</strong></p><ul><li>5-HTP (5-гидрокситриптофан, из экстракта семян Griffonia simplicifolia) — 50 мг</li><li>прочее: рисовая мука, гипромеллоза (оболочка капсулы)</li></ul><p><strong>Особенности:</strong></p><ul><li>доза 50 мг — для осторожного старта</li><li>три фасовки: 30, 90 и 180 капсул</li><li>веганская, Non-GMO, без глютена; GMP</li></ul><p><strong>Свойства:</strong> Поддержка позитивного настроения и нейромедиаторов.</p><p><strong>Как принимать:</strong> 1 капсула в день, желательно натощак перед сном.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: NOW</li><li>Линейка: 5-HTP 50 mg</li><li>Фасовка: 90 вегетарианских капсул</li><li>Количество порций: ≈90</li><li>Форма выпуска: капсулы</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -75648,8 +75648,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182217227" available="false">
-        <price>1310</price>
-        <promo_price>1100</promo_price>
+        <price>1309</price>
+        <promo_price>1099</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7876140793_so-palmetto-ekstrakt.jpg</picture>
@@ -76289,8 +76289,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182218483" available="false">
-        <price>1371</price>
-        <promo_price>1151</promo_price>
+        <price>1370</price>
+        <promo_price>1150</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681025523_hondroprotektor-poroshok-dlya.jpg</picture>
@@ -77068,8 +77068,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2379701" available="false">
-        <price>1371</price>
-        <promo_price>1151</promo_price>
+        <price>1370</price>
+        <promo_price>1150</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681025523_hondroprotektor-poroshok-dlya.jpg</picture>
@@ -77276,8 +77276,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182218524" available="false">
-        <price>775</price>
-        <promo_price>651</promo_price>
+        <price>774</price>
+        <promo_price>650</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681033593_kompleks-dlya-sna.jpg</picture>
@@ -77829,7 +77829,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182245186" available="true">
+      <offer id="3182245186" available="false">
         <price>1191</price>
         <promo_price>1000</promo_price>
         <currencyId>UAH</currencyId>
@@ -77837,7 +77837,7 @@
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/b0f3b9d3c6fddf5f.jpg</picture>
         <vendor>Optimum Nutrition</vendor>
         <article>00205-04</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аминокислоты с кофеином для энергии и концентрации на тренировке Optimum Nutrition Amino Energy 270 г арбуз</name>
         <name_ua>Амінокислоти з кофеїном для енергії та концентрації на тренуванні Optimum Nutrition Amino Energy 270 г кавун</name_ua>
         <description><![CDATA[<p><strong>Аминокислоты с кофеином для энергии и концентрации на тренировке Optimum Nutrition Amino Energy 270 г арбуз</strong></p><p>Аминокислоты с кофеином Optimum Nutrition Amino Energy (США) — порошок, вкус «арбуз», 270 г: в порции 9 г — 5 г смеси 14 аминокислот и 100 мг кофеина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кому утром на тренировке нужны энергия и концентрация: кофеин поддерживает энергию</li><li>Тем, кому хватит бодрости как от чашки кофе: 100 мг — это 1,4 мг/кг при весе 70 кг, а результат улучшают 3–6 мг/кг</li><li>тем, кто пьёт его перед залом вместо кофе: банки хватает на 30 порций; 5 г смеси не замена протеину — сначала еда, белок в тарелке, вода и сон</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 9 г):</strong></p><ul><li>смесь аминокислот — 5 г: таурин, глутамин, аргинин, лейцин, бета-аланин, цитруллин, изолейцин, валин, тирозин, гистидин, лизин, фенилаланин, треонин, метионин</li><li>кофеин — 100 мг (из листьев чая и/или кофейных зёрен)</li><li>экстракты: зелёный чай — 50 мг, зелёный кофе — 10 мг</li><li>5 ккал, сахар 0 г; сукралоза; лецитин (подсолнечный и/или соевый), содержит сою</li><li>краситель — только свекольный красный, искусственных красителей нет</li></ul><p><strong>Свойства:</strong> Кофеин поддерживает энергию, а аминокислоты — восстановление мышц после тренировки.</p><p><strong>Как принимать:</strong> 2 мерные ложки (9 г) на 300–350 мл воды; 2/4/6 ложек — 100/200/300 мг кофеина. До 8 ложек (400 мг) в сутки. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Optimum Nutrition</li><li>Линейка: Amino Energy</li><li>Фасовка: 270 г</li><li>Количество порций: 30</li><li>Вкус: арбуз</li><li>Форма выпуска: порошок</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -78354,8 +78354,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245209" available="false">
-        <price>1334</price>
-        <promo_price>1120</promo_price>
+        <price>1333</price>
+        <promo_price>1119</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7876138231_tsitrullin-malat-l-citrulline.jpg</picture>
@@ -79940,8 +79940,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245273" available="false">
-        <price>1334</price>
-        <promo_price>1120</promo_price>
+        <price>1333</price>
+        <promo_price>1119</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875683377_tsitrullin-malat-l-citrulline.jpg</picture>
@@ -79992,8 +79992,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245275" available="false">
-        <price>1097</price>
-        <promo_price>921</promo_price>
+        <price>1093</price>
+        <promo_price>918</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7876139174_glyutamin-l-glutamine-dlya.jpg</picture>
@@ -80906,8 +80906,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2234701" available="false">
-        <price>829</price>
-        <promo_price>696</promo_price>
+        <price>828</price>
+        <promo_price>695</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681071872_triptofan-l-tryptophan-v.jpg</picture>
@@ -81242,8 +81242,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245327" available="false">
-        <price>985</price>
-        <promo_price>827</promo_price>
+        <price>984</price>
+        <promo_price>826</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7876138242_beta-alanin-beta-alanine-poroshok.jpg</picture>
@@ -81319,8 +81319,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245333" available="false">
-        <price>950</price>
-        <promo_price>798</promo_price>
+        <price>949</price>
+        <promo_price>797</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681072383_kompleks-aminokislot-v.jpg</picture>
@@ -81343,8 +81343,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245334" available="false">
-        <price>1490</price>
-        <promo_price>1251</promo_price>
+        <price>1487</price>
+        <promo_price>1249</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681072385_l-arginin-1500-mg.jpg</picture>
@@ -81447,8 +81447,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2183001" available="false">
-        <price>789</price>
-        <promo_price>662</promo_price>
+        <price>787</price>
+        <promo_price>661</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681072575_beta-alanin-beta-alanine-v.jpg</picture>
@@ -81497,8 +81497,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245340" available="false">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>899</price>
+        <promo_price>755</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681072579_tsitrullin-malat-l-citrulline.jpg</picture>
@@ -86263,8 +86263,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1057201" available="false">
-        <price>1548</price>
-        <promo_price>1300</promo_price>
+        <price>1547</price>
+        <promo_price>1299</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7682450798_tribulus-90-saponinov.jpg</picture>
@@ -86664,8 +86664,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182839174" available="false">
-        <price>1053</price>
-        <promo_price>884</promo_price>
+        <price>1052</price>
+        <promo_price>883</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7682450853_testobuster-1500-mg.jpg</picture>
@@ -86688,8 +86688,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182839173" available="false">
-        <price>803</price>
-        <promo_price>674</promo_price>
+        <price>800</price>
+        <promo_price>672</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7682450851_testobuster-1500-mg.jpg</picture>
@@ -87003,8 +87003,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1944803" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665469369_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -87062,8 +87062,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1971207" available="false">
-        <price>1430</price>
-        <promo_price>1201</promo_price>
+        <price>1429</price>
+        <promo_price>1200</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/3217785150_syvorotochnyj-protein-dlya.jpg</picture>
@@ -87148,8 +87148,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183702450" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665469369_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -87178,8 +87178,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1944804" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/112c542c25df2214.jpg</picture>
@@ -92080,7 +92080,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3183770842" available="true">
+      <offer id="3183770842" available="false">
         <price>64</price>
         <promo_price>53</promo_price>
         <currencyId>UAH</currencyId>
@@ -92088,7 +92088,7 @@
         <picture>https://images.prom.ua/7684466941_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
         <vendor>Без бренду</vendor>
         <article>24122-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Чай-концентрат жидкий фруктово-ягодный без добавленного сахара Yogoda Tea Sugar Free 50 г</name>
         <name_ua>Чай-концентрат рідкий фруктово-ягідний без доданого цукру Yogoda Tea Sugar Free 50 г</name_ua>
         <description><![CDATA[<p><strong>Чай-концентрат жидкий фруктово-ягодный без добавленного сахара Yogoda Tea Sugar Free 50 г</strong></p><p>Чай-концентрат жидкий фруктово-ягодный без добавленного сахара Yogoda Tea Sugar Free (Украина) — дой-пак 50 г на одну чашку: фруктовое пюре с подсластителями вместо сахара, около 17–30 ккал в пакете в зависимости от вкуса.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто убрал сахар, но не готов пить несладкое: в этой серии без добавленного сахара сладость дают подсластители — экстракт стевии и эритрит, в зависимости от вкуса</li><li>тем, кто считает калории и углеводы: в пакете 50 г — около 17 ккал и 2,8 г углеводов («Арония с кизилом и чили»), 22 ккал и 4,1 г («Маракуйя с манго и мускатным орехом»), 30 ккал и 5,5 г («Груша с лаймом и чабрецом»)</li><li>тем, кому приелись ягодно-имбирные вкусы: здесь кизил с аронией и кайенским перцем, груша с чабрецом и годжи, манго с маракуйей и тыквой; пакет разводят в 200 мл воды и настаивают 3 минуты</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав по вкусам:</strong></p><ul><li>Арония с кизилом и чили — пюре кизиловое 38%, арония черноплодная 19%, подсластитель эритрит 16%, наполнитель полидекстроза (пищевые волокна), экстракт стевии, перец кайенский 0,04%</li></ul><p><strong>Пищевая ценность на 100 г:</strong></p><ul><li>Арония с кизилом и чили — ≈33 ккал, белки 0,7 г, жиры 0,1 г, углеводы 5,6 г</li><li>Груша с лаймом и чабрецом — ≈59 ккал, белки 1,3 г, жиры 0,2 г, углеводы 10,9 г</li><li>Маракуйя с манго и мускатным орехом — ≈44 ккал, белки 1,0 г, жиры 0,4 г, углеводы 8,2 г</li></ul><p><strong>Особенности:</strong></p><ul><li>более новая серия Sugar Free в дой-паке 50 г: в отличие от серии 40 г, здесь есть подсластители; один пакет — одна порция</li><li>срок годности 12 месяцев, хранить при температуре до +25 °C</li></ul><p><strong>Свойства:</strong> Вкус «Маракуйя с манго и мускатным орехом» — без сахара, с натуральными подсластителями.</p><p><strong>Как употреблять:</strong> Содержимое пакета смешать в чашке с питьевой водой — 200 мл на 50 г концентрата — и настоять 3 минуты.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Yogoda</li><li>Линейка: Yogoda Tea Sugar Free</li><li>Фасовка: 50 г (дой-пак)</li><li>Количество порций: 1</li><li>Вкус: Арония с кизилом и чили, Груша с лаймом и чабрецом, Маракуйя с манго и мускатным орехом — выбор на странице товара</li><li>Форма выпуска: жидкий концентрат</li><li>Страна производителя: Украина</li></ul><p><em>Пищевой продукт. Не заменяет полноценного разнообразного рациона. Состав и пищевая ценность приведены по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -93422,8 +93422,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3191950764" available="false">
-        <price>2680</price>
-        <promo_price>2251</promo_price>
+        <price>2678</price>
+        <promo_price>2249</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7876126850_pamp-kompleks-bez-kofeina.jpg</picture>
@@ -93713,8 +93713,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3191950775" available="false">
-        <price>1728</price>
-        <promo_price>1451</promo_price>
+        <price>1725</price>
+        <promo_price>1449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7875706530_kreatin-monogidrat-mikronizirovannyj.jpg</picture>
@@ -93791,8 +93791,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3191950779" available="false">
-        <price>2256</price>
-        <promo_price>1895</promo_price>
+        <price>2253</price>
+        <promo_price>1892</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7876138234_predtren-bez-kofeina.jpg</picture>
@@ -93937,7 +93937,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3191950785" available="true">
+      <offer id="3191950785" available="false">
         <price>225</price>
         <promo_price>189</promo_price>
         <currencyId>UAH</currencyId>
@@ -93946,7 +93946,7 @@
         <picture>https://images.prom.ua/7890112881_hmb-gidroksimetilbutirat-zhidkij.jpg</picture>
         <vendor>Amix</vendor>
         <article>24910-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>HMB гидроксиметилбутират жидкий в шотах для восстановления после тренировок AMIX BetaTor Liquid HMB Shot 60 мл Красные ягоды</name>
         <name_ua>HMB гідроксиметилбутират рідкий у шотах для відновлення після тренувань AMIX BetaTor Liquid HMB Shot 60 мл Червоні ягоди</name_ua>
         <description><![CDATA[<p><strong>HMB гидроксиметилбутират жидкий в шотах для восстановления после тренировок AMIX BetaTor Liquid HMB Shot 60 мл Красные ягоды</strong></p><p>Жидкий HMB AMIX BetaTor Liquid HMB Shot — шот 60 мл со вкусом красных ягод, в котором 3000 мг HMB в форме свободной кислоты (BetaTOR) и 1000 мг холина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто тренируется тяжело и часто и хочет поддержать восстановление после тренировок: HMB может помогать сохранять мышцы при больших нагрузках</li><li>тем, кому неудобно отмерять порошок: 3000 мг HMB уже разлиты в один флакончик, без ложек и шейкера</li><li>тем, кому удобно делить суточное количество на два приема: половина шота (30 мл) утром, вторая — за 30 мин до тренировки; вкус — красные ягоды</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 1 шот 60 мл:</strong></p><ul><li>HMB в форме свободной кислоты (BetaTOR) — 3000 мг</li><li>холин (VitaCholine, холина L-битартрат) — 1000 мг</li><li>вода, консерванты: сорбат калия, бензоат натрия</li></ul><p><strong>Особенности:</strong></p><ul><li>жидкая форма: HMB в виде свободной кислоты на водной основе</li><li>один флакончик 60 мл — количество на день, делится на два приема</li></ul><p><strong>Как принимать:</strong> Половину шота (30 мл) выпить утром, вторую половину — примерно за 30 мин до тренировки.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: AMIX</li><li>Линейка: BetaTor Liquid HMB Shot</li><li>Фасовка: 60 мл</li><li>Количество порций: 1</li><li>Вкус: Красные ягоды</li><li>Форма выпуска: жидкость</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -94294,8 +94294,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194226942" available="false">
-        <price>2861</price>
-        <promo_price>2403</promo_price>
+        <price>2858</price>
+        <promo_price>2400</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7665469369_syvorotochnyj-izolyat-dlya.jpg</picture>
@@ -94351,8 +94351,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194226944" available="false">
-        <price>6545</price>
-        <promo_price>5497</promo_price>
+        <price>6537</price>
+        <promo_price>5491</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/edeee6d97718dc6b.jpg</picture>
@@ -94440,8 +94440,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2239604" available="false">
-        <price>3222</price>
-        <promo_price>2706</promo_price>
+        <price>3218</price>
+        <promo_price>2703</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875677467_protein-dlya-rosta.jpg</picture>
@@ -95965,7 +95965,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3194252765" available="true">
+      <offer id="3194252765" available="false">
         <price>1433</price>
         <promo_price>1203</promo_price>
         <currencyId>UAH</currencyId>
@@ -95973,7 +95973,7 @@
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/f08b409d1fdf502c.jpg</picture>
         <vendor>Scitec Nutrition</vendor>
         <article>10097-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аминокислоты BCAA порошок с глютамином для восстановления мышц Scitec Nutrition BCAA + Glutamine Xpress 300 г Лайм</name>
         <name_ua>Амінокислоти BCAA порошок з глутаміном для відновлення м'язів Scitec Nutrition BCAA + Glutamine Xpress 300 г Лайм</name_ua>
         <description><![CDATA[<p><strong>Аминокислоты BCAA порошок с глютамином для восстановления мышц Scitec Nutrition BCAA + Glutamine Xpress 300 г</strong></p><p>Аминокислоты BCAA Scitec Nutrition BCAA + Glutamine Xpress — порошок, в порции 12 г которого 5000 мг BCAA, 5000 мг L-глютамина и 300 мг таурина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто пьет во время тренировки большими глотками: порцию Scitec советует разводить в 600 мл воды — по сути это бутылка напитка на всю тренировку</li><li>тем, кто хочет BCAA и глютамин в одной банке: Scitec Nutrition BCAA + Glutamine Xpress — 7 вкусов от арбуза до Long Island, 300 г — ≈25 порций, 600 г — ≈50</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 12 г):</strong></p><ul><li>BCAA (лейцин, изолейцин, валин) — 5000 мг</li><li>L-глютамин — 5000 мг</li><li>таурин — 300 мг</li></ul><p><strong>Особенности:</strong></p><ul><li>BCAA и глютамин по 5 г плюс таурин в одной порции</li><li>большое разведение — 600 мл воды на порцию</li><li>300 г — ≈25 порций, 600 г — ≈50</li></ul><p><strong>Как принимать:</strong> 1 порцию (12 г) в день растворить в 600 мл воды. Пить до и/или во время тренировки или между приемами пищи.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Scitec Nutrition</li><li>Линейка: BCAA + Glutamine Xpress</li><li>Фасовка: 300 г</li><li>Количество порций: ≈25</li><li>Вкусы: Лайм, Яблоко, Мохито, Long Island, Арбуз, Цитрусовый микс</li><li>Форма выпуска: порошок</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -96900,8 +96900,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194285954" available="false">
-        <price>3929</price>
-        <promo_price>3300</promo_price>
+        <price>3924</price>
+        <promo_price>3296</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7874638394_hondroprotektor-poroshok-glyukozamin.jpg</picture>
@@ -96956,8 +96956,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194285956" available="false">
-        <price>4283</price>
-        <promo_price>3597</promo_price>
+        <price>4278</price>
+        <promo_price>3593</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7705639457_omega-3-kontsentrat-75.jpg</picture>
@@ -97762,8 +97762,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194352036" available="false">
-        <price>3537</price>
-        <promo_price>2971</promo_price>
+        <price>3534</price>
+        <promo_price>2968</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/7876124963_gejner-mst-best.jpg</picture>
@@ -98333,8 +98333,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3195071684" available="false">
-        <price>1905</price>
-        <promo_price>1600</promo_price>
+        <price>1903</price>
+        <promo_price>1598</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7876139167_tribulus-1750-mg.jpg</picture>
@@ -98725,8 +98725,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3200909134" available="false">
-        <price>621</price>
-        <promo_price>521</promo_price>
+        <price>620</price>
+        <promo_price>520</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7720671691_atsetil-l-karnitin-s-zelyonym.jpg</picture>
@@ -98751,8 +98751,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3200909135" available="false">
-        <price>1087</price>
-        <promo_price>913</promo_price>
+        <price>1086</price>
+        <promo_price>912</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7720671693_koenzim-q10-100.jpg</picture>
@@ -100037,7 +100037,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="000032380" available="true">
+      <offer id="000032380" available="false">
         <price>596</price>
         <promo_price>500</promo_price>
         <currencyId>UAH</currencyId>
@@ -100045,7 +100045,7 @@
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/ed7a3beaa3e55cfe.jpg</picture>
         <vendor>Sporter</vendor>
         <article>000032380</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аргинин для спортсменов для выносливости и кровообращения Sporter L-Arginine 700 мг 120 капсул</name>
         <name_ua>Аргінін для спортсменів для витривалості та кровообігу Sporter L-Arginine 700 мг 120 капсул</name_ua>
         <description><![CDATA[<p><strong>L-arginine 700 мг в капсулах для пампа и выносливости на тренировках Sporter L-Arginine 200 капсул</strong></p><p>L-аргинин Sporter L-Arginine (Украина) — 700 мг L-аргинина в капсуле, 1400 мг на порцию 2 капсулы.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет памп без стимуляторов</li><li>тем, кому удобны капсулы</li><li>тем, кому нужна банка на 100 порций</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 2 капсулы):</strong></p><ul><li>L-аргинин — 1400 мг</li><li>оболочка — желатин</li></ul><p><strong>Особенности:</strong></p><ul><li>200 капсул — 100 порций</li><li>аргинин — предшественник оксида азота: сосуды расширяются, кровообращение в мышцах усиливается, и кровь быстрее доставляет кислород и питательные вещества — отсюда памп</li><li>аргинин участвует в синтезе креатина — источника энергии для коротких силовых усилий</li></ul><p><strong>Как принимать:</strong> Согласно инструкции на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Sporter</li><li>Линейка: L-Arginine</li><li>Фасовка: 200 капсул</li><li>Количество порций: 100</li><li>Форма выпуска: капсулы</li><li>Страна производителя: Украина</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -102318,15 +102318,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3230671166" available="true">
-        <price>1068</price>
-        <promo_price>897</promo_price>
+      <offer id="3230671166" available="false">
+        <price>1203</price>
+        <promo_price>1010</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7784788705_kreatin-monogidrat-mikronizirovannyj.jpg</picture>
         <picture>https://images.prom.ua/7886028755_kreatin-monogidrat-mikronizirovannyj.jpg</picture>
         <vendor>Olimp</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Креатин моногидрат микронизированный с магнием и B6 для набора массы OLIMP Rocky Athletes Creatine 500 г Без вкуса</name>
         <name_ua>Креатин моногідрат мікронізований з магнієм і B6 для набору маси OLIMP Rocky Athletes Creatine 500 г Без смаку</name_ua>
         <description><![CDATA[<p><strong>Креатин моногидрат микронизированный с магнием и B6 для набора массы OLIMP Rocky Athletes Creatine 500 г</strong></p><p>Креатин моногидрат OLIMP Rocky Athletes Creatine — микронизированный порошок 200 mesh с магнием и B6: в порции 4,1 г (вкусовые версии 200 г) 3000 мг креатина, 57,8 мг магния и 0,21 мг B6.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто после работы тренируется на «взрыв» — гири, спринты, игровые — и хочет набрать массу: креатин повышает работоспособность в повторных коротких интенсивных нагрузках, а вместе с силовыми и белком помогает быстрее растить силу и мышцы</li><li>тем, кто худеет, и женщинам, и мужчинам: креатин помогает не сдавать силовые на дефиците и не «раздувает» мышцы; возможен плюс 1–2 кг воды</li><li>тем, кто любит яркие вкусы: вкусы: кислый яблочный пунш, цитрусовый лимонад, бабл-гам, арбуз; в 200 г ≈48 порций</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на порцию 4,1 г (вкусовые версии 200 г):</strong></p><ul><li>Креатин моногидрат микронизированный — 3400 мг (из них креатина 3000 мг)</li><li>Магний — 57,8 мг (15% референтной нормы)</li><li>Витамин B6 — 0,21 мг (15%)</li><li>Лимонная кислота, ароматизаторы, ацесульфам K, сукралоза</li></ul><p><strong>Особенности:</strong></p><ul><li>магний и B6 в каждой порции</li><li>в фасовке 500 г — 142 порции по 3,5 г, 13 ккал и 0 г углеводов на порцию</li></ul><p><strong>Свойства:</strong> Магний и B6 способствуют энергетическому обмену и снижению усталости, а магний — еще и электролитному балансу и работе мышц.</p><p><strong>Как принимать:</strong> 1 порция в день непосредственно до или после тренировки, в дни отдыха — в любое время; растворить в 200–250 мл воды или сока.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: OLIMP</li><li>Линейка: Rocky Athletes Creatine</li><li>Фасовка: 500 г</li><li>Количество порций: ≈142</li><li>Вкусы: Цитрусовый лимонад, Кислый яблочный пунш, Без вкуса</li><li>Форма выпуска: порошок</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -123841,14 +123841,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3291634770" available="true">
-        <price>1666</price>
-        <promo_price>1399</promo_price>
+      <offer id="3291634770" available="false">
+        <price>1984</price>
+        <promo_price>1666</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/7926446306_gejner-activlab-mass.jpg</picture>
         <vendor>Activlab</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Гейнер Activlab Mass Up порошок для набора мышечной массы с креатином и таурином 5 кг Ваниль</name>
         <name_ua>Гейнер Activlab Mass Up порошок для набору м'язової маси з креатином та таврином 5 кг Ваніль</name_ua>
         <description><![CDATA[<p><strong>Гейнер Activlab Mass Up порошок для набора мышечной массы с креатином и таурином 5 кг</strong></p><p>Гейнер Activlab Mass Up — порошок для набора мышечной массы от польского бренда, 5 кг (50 порций по 100 г). В порции: 10 г белка (концентрат сыворотки), 88 г углеводов, 2 г креатина и 1 г таурина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Мужчинам и женщинам, которые хотят набрать мышечную массу и им нужен высокоуглеводный гейнер с креатином и таурином в одной порции на длительный курс.</li><li>Людям с высоким метаболизмом, не получающим калорийный профицит из обычного рациона — одна порция закрывает 397 ккал и даёт матрицу из мальтодекстрина и протеина.</li><li>Тем, кому нужен готовый коктейль после зала: порошок быстро разводится в воде или молоке и удобен для приёма в окне восстановления или как перекус днём.</li><li>Если вы пьёте креатин и таурин по отдельности — этот гейнер объединяет их: в каждой порции уже есть 2 г креатина и 1 г таурина.</li></ul><p><strong>Противопоказания:</strong> Не для детей, беременных и кормящих женщин. Индивидуальная непереносимость компонентов. При заболеваниях и приёме лекарств — проконсультируйтесь с врачом.</p><p><strong>Состав (на порцию 100 г):</strong></p><ul><li>Энергетическая ценность — 397 ккал</li><li>Белок — 10 г</li><li>Углеводы — 88 г (в т.ч. сахара — 5 г)</li><li>Жиры — 0,6 г (в т.ч. насыщенные — 0,4 г)</li><li>Соль — 0,1 г</li><li>Креатин моногидрат — 2 г</li><li>Таурин — 1 г</li><li>Ингредиенты: мальтодекстрин, концентрат сывороточного протеина (из молока), креатин моногидрат, таурин, ароматизаторы, регулятор кислотности — лимонная кислота, загуститель — ксантановая камедь, подсластители: сукралоза и ацесульфам К, красители</li></ul><p><strong>Особенности:</strong></p><ul><li>50 порций в фасовке 5 кг</li><li>Креатин 2 г и таурин 1 г в каждой порции</li><li>Матрица: концентрат сыворотки + мальтодекстрин</li><li>2 вкуса: банан, ваниль</li><li>Хорошая растворимость в воде и молоке</li></ul><p><strong>Свойства:</strong> Белок способствует росту и поддержанию мышечной массы. Углеводы восстанавливают запасы гликогена после интенсивных тренировок. Креатин повышает физическую работоспособность при коротких интенсивных нагрузках. Таурин участвует в транспорте креатина в мышцы.</p><p><strong>Как принимать:</strong> Растворить 100 г (4 мерные ложки) в 200 мл воды или молока. Принимать 1 раз в день, желательно между едой или после тренировки. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Activlab</li><li>Линейка: Mass Up</li><li>Фасовка: 5 кг</li><li>Количество порций: 50</li><li>Вкус/Цвет: выбор на странице товара</li><li>Форма выпуска: порошок</li><li>Страна производителя: Польша</li></ul><p><em>Диетическая добавка. Не является лекарственным средством. Не используйте как замену полноценного рациона. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -125445,14 +125445,14 @@
         <param name="Тип">Шейкер</param>
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
-      <offer id="3291634839" available="true">
-        <price>602</price>
-        <promo_price>505</promo_price>
+      <offer id="3291634839" available="false">
+        <price>716</price>
+        <promo_price>601</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4669267</categoryId>
         <picture>https://images.prom.ua/7926447328_espander-dopolnitelnoe-soprotivlenie.jpg</picture>
         <vendor>GymBeam</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Эспандер дополнительное сопротивление 2 GymBeam latex cross band</name>
         <name_ua>Еспандер додатковий опір 2 GymBeam latex cross band</name_ua>
         <description><![CDATA[<p><strong>Эспандер дополнительное сопротивление 2 GymBeam latex cross band</strong></p><p>Тренировочная лента (эспандер) из латекса бесшовного исполнения, уровень сопротивления 2, Германия.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Силовым тренировкам для развития мышечной силы и выносливости</li><li>Фитнесу и кроссфиту для регулировки интенсивности нагрузки</li><li>Гимнастике и растяжке как универсальный аксессуар</li><li>Разминке перед тренировками</li></ul><p><strong>Противопоказания:</strong> Не для детей, беременных и кормящих женщин. Индивидуальная непереносимость компонентов. При заболеваниях и приёме лекарств — проконсультируйтесь с врачом.</p><p><strong>Особенности:</strong></p><ul><li>Бесшовный латекс</li><li>Уровень сопротивления 2</li><li>Универсальность для различных тренировок</li></ul><p><strong>Свойства:</strong> Создаёт дополнительное сопротивление, позволяет регулировать интенсивность нагрузки, развивать мышечную силу и выносливость, прорабатывать различные группы мышц. Универсальный аксессуар для силовых тренировок, фитнеса, кроссфита, гимнастики, разминки и растяжки.</p><p><strong>Как принимать:</strong> Не применимо. Используется как аксессуар для тренировок (приседания, становая тяга, жим лежа, отжимания, подтягивания). Хранение в сухом месте.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: GymBeam</li><li>Линейка: latex cross band</li><li>Фасовка: уровень 2</li><li>Форма выпуска: тренировочная лента (эспандер)</li><li>Страна производителя: Германия</li></ul><p><em>Пищевой продукт, не лекарственное средство. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>

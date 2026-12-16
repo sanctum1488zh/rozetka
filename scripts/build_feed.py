@@ -498,6 +498,11 @@ PRICE_FLOOR_OVERRIDES = {
 }
 
 TARGET_MARGIN = 0.07  # 21.11.2026: owner chose 7% (was 5%)
+
+# 16.12.2026: owner asked to raise all Rozetka prices by 0.2% (RozetkaPay
+# fee goes from 1.5% to 1.7% on 18.12.2026). Applied last, after margin,
+# RRP floor, market cap and PRICE_FLOOR_OVERRIDES; rounded up to 1 UAH.
+PRICE_UPLIFT = 0.002
 K_PROM = (1 + TARGET_MARGIN) / ((1 - 0.16) * (1 - 0.1889))  # for back-solving implied cost from a Prom price
 
 # ---------------------------------------------------------------
@@ -1065,6 +1070,9 @@ def build_rozetka_feed(prom_offers, supplier_feed):
         floor = PRICE_FLOOR_OVERRIDES.get(final_id)
         if floor and promo_price < floor:
             promo_price = floor
+            base_price = math.ceil(promo_price / 0.84)
+        if PRICE_UPLIFT:
+            promo_price = math.ceil(round(promo_price * (1 + PRICE_UPLIFT), 6))
             base_price = math.ceil(promo_price / 0.84)
         resolved.append({
             # Offer id must stay exactly as first imported into Pricecreator

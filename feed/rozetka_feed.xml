@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-16 15:53">
+<yml_catalog date="2026-12-17 11:33">
   <shop>
     <name>ProteinPlus</name>
     <company>ProteinPlus</company>
@@ -2331,8 +2331,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950468" available="false">
-        <price>1158</price>
-        <promo_price>972</promo_price>
+        <price>1154</price>
+        <promo_price>969</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7876134004_l-karnitin-tartrat-l-carnitine.jpg</picture>
@@ -3902,7 +3902,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="0011407" available="true">
+      <offer id="0011407" available="false">
         <price>3153</price>
         <promo_price>2648</promo_price>
         <currencyId>UAH</currencyId>
@@ -3910,7 +3910,7 @@
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/84412e9a2f3e8278.jpg</picture>
         <vendor>Optimum Nutrition</vendor>
         <article>00114-07</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения Optimum 100% Whey Gold Standard 909 г клубника</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення Optimum 100% Whey Gold Standard 909 г полуниця</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения Optimum 100% Whey Gold Standard 909 г</strong></p><p>Сывороточный протеин Optimum Nutrition 100% Whey Gold Standard — американский сывороточный протеин, где главный компонент смеси — изолят сыворотки; 24 г белка на порцию.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет классический «золотой стандарт» сывороточного протеина из трёх форм белка: изолят, концентрат и гидролизат</li><li>тем, кто считает макросы: 120 ккал, 2 г углеводов и 1,5 г жиров на порцию</li><li>кроссфитерам и тем, кто тренируется в зале, — для коктейля через 30–60 минут после тренировки или как белковый перекус</li><li>100% Whey Gold Standard как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>100% Whey Gold Standard как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 30 г:</strong></p><ul><li>белок — 24 г</li><li>углеводы — 2 г, из них сахара — 1 г</li><li>жиры — 1,5 г, из них насыщенные — 1 г</li><li>натрий — 130 мг</li><li>смесь белков: изолят, концентрат и гидролизат сывороточного протеина</li><li>подсластители ацесульфам калия и сукралоза, лецитин</li></ul><p><strong>Особенности:</strong></p><ul><li>изолят сыворотки — первый компонент белковой смеси</li><li>три формы сывороточного белка в одной порции</li></ul><p><strong>Как принимать:</strong> Примерно 1 мерную ложку смешать с 240–280 мл холодной воды, молока или другого напитка. Оптимально — через 30–60 минут после тренировки или как перекус в рамках сбалансированного рациона.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Optimum Nutrition</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: 100% Whey Gold Standard</li><li>Фасовка: 909 г</li><li>Количество порций: ≈30</li><li>Вкусы в группе: шоколад, мороженое</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -15164,7 +15164,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3167292519" available="true">
+      <offer id="3167292519" available="false">
         <price>5874</price>
         <promo_price>4934</promo_price>
         <currencyId>UAH</currencyId>
@@ -15173,7 +15173,7 @@
         <picture>https://images.prom.ua/7882166763_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>Scitec Nutrition</vendor>
         <article>24870-11</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения Scitec Nutrition 100% Whey Protein Professional 1,8 кг шоколад-фундук</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення Scitec Nutrition 100% Whey Protein Professional 1,8 кг шоколад-фундук</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения Scitec Nutrition 100% Whey Protein Professional 1,8 кг</strong></p><p>Сывороточный протеин Scitec Nutrition 100% Whey Protein Professional — венгерский сывороточный протеин из концентрата и изолята сыворотки с добавленными аминокислотами и пищеварительными ферментами; 22 г белка на порцию 30 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто тренируется 3–5 раз в неделю и хочет стабильный источник белка после силовой тренировки или кроссфит-комплекса</li><li>тем, кому тяжело переносить «тяжёлые» коктейли: в формуле есть ферменты бромелайн и папаин</li><li>в период набора мышечной массы, а также на дефиците калорий при похудении — чтобы добрать белок, не добавляя много углеводов (в порции 1,4 г)</li><li>100% Whey Protein Professional как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>100% Whey Protein Professional как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто пьёт протеин ежедневно: 1,8 кг 100% Whey Protein Professional — это 60 порций, надолго без повторных заказов</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 30 г (¾ мерной ложки), для шоколадного вкуса:</strong></p><ul><li>белок — 22 г</li><li>углеводы — 1,4 г, из них сахара — 1,4 г</li><li>жиры — 2 г</li><li>таурин — ≈990 мг, L-аргинин — ≈510 мг, L-глютамин — ≈510 мг, L-лейцин — ≈90 мг</li><li>ферменты бромелайн и папаин</li><li>подсластители ацесульфам K и сукралоза</li></ul><p><strong>Особенности:</strong></p><ul><li>100% белка — из сыворотки (концентрат + изолят)</li><li>без глютена по нормам ЕС</li></ul><p><strong>Как принимать:</strong> 1 порцию (30 г, ¾ мерной ложки) смешать с 250 мл воды, молока или другой жидкости. В тренировочные дни — после тренировки, в дни отдыха — в любое время.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Scitec Nutrition (Скайтек)</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: 100% Whey Protein Professional</li><li>Фасовка: 1,8 кг</li><li>Количество порций: 60</li><li>Вкусы в группе: шоколад, лимон-чизкейк, ваниль, кофе, клубника, шоколад-фундук, кокос, соленая карамель, арахисовое масло, киви-банан</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -18016,8 +18016,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2217204" available="false">
-        <price>3295</price>
-        <promo_price>2767</promo_price>
+        <price>3367</price>
+        <promo_price>2828</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/7654713931_gejner-evolite-nutrition.jpg</picture>
@@ -18911,7 +18911,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7656556356_zhelezo-medlennogo-vysvobozhdeniya.jpg</picture>
         <picture>https://images.prom.ua/7886087613_zhelezo-medlennogo-vysvobozhdeniya.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>23972-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Железо медленного высвобождения в мини-таблетках (85 мг на 2 шт.) NaturesPlus Hema-Plex Iron 60 таблеток</name>
@@ -21447,7 +21447,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876098239_zhelezo-zhevatelnoe-85.jpg</picture>
         <picture>https://images.prom.ua/7886087611_zhelezo-zhevatelnoe-85.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>20670-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Железо жевательное 85 мг на порцию (3 шт.), с витамином C и B12 NaturesPlus Hema-Plex Iron 60 жевательных таблеток Ягодный микс</name>
@@ -22916,7 +22916,7 @@
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557800_berberin-750-mg.jpg</picture>
         <picture>https://images.prom.ua/7886087610_berberin-750-mg.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>23971-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Берберин 750 мг на порцию (2 капсулы) NaturesPlus PRO Berberine 750 60 капсул</name>
@@ -23804,7 +23804,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/3252115866_zhelezo-helat-85.jpg</picture>
         <picture>https://images.prom.ua/7886011374_zhelezo-helat-85.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19950-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Железо хелат 85 мг на порцию (3 капсулы), с витамином C и B12 NaturesPlus Hema-Plex 60 мягких капсул</name>
@@ -24262,7 +24262,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3169869367" available="true">
+      <offer id="3169869367" available="false">
         <price>1709</price>
         <promo_price>1435</promo_price>
         <currencyId>UAH</currencyId>
@@ -24271,7 +24271,7 @@
         <picture>https://images.prom.ua/7879618245_kollagen-pitevoj-zhidkij.jpg</picture>
         <vendor>MST</vendor>
         <article>11082-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Коллаген питьевой жидкий Verisol с биотином для женщин, кожи и ногтей MST Collagen Peptides + Biotin 1 л</name>
         <name_ua>Колаген питний рідкий Verisol з біотином для жінок, шкіри і нігтів MST Collagen Peptides + Biotin 1 л</name_ua>
         <description><![CDATA[<p><strong>Коллаген питьевой жидкий Verisol с биотином для женщин, кожи и ногтей MST Collagen Peptides + Biotin 1 л</strong></p><p>Коллаген питьевой жидкий с биотином MST Collagen Peptides + Biotin (Германия) — жидкость со вкусом апельсинового сока на гидролизате говяжьего коллагена Verisol B (9,3 % в составе), порция 25 мл.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто бегает или занимается в зале и не хочет размешивать порошок: порция — колпачок 25 мл; формула для кожи, волос, ногтей и суставов</li><li>тем, кто выбирает фасовку MST Collagen Peptides + Biotin: 1 л — ≈40 порций, 500 мл — ≈20; вкусы: апельсиновый сок</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав:</strong></p><ul><li>вода, фруктоза</li><li>гидролизат коллагена Verisol B из крупного рогатого скота — 9,3 %</li><li>концентрат сока — 5 %, ароматизатор, молочная кислота</li><li>витамин C, ниацин, витамин B2, цинк (цитрат), медь (глюконат), D-биотин</li><li>консерванты: бензоат натрия, сорбат калия</li></ul><p><strong>Особенности:</strong></p><ul><li>подсластитель — фруктоза, интенсивных подсластителей в составе нет</li></ul><p><strong>Свойства:</strong> Коллаген с биотином, цинком и витамином C, дополненный витамином B2 и медью.</p><p><strong>Как принимать:</strong> Порция — 25 мл (1 мерный колпачок). Разведение водой и число приемов в день — согласно инструкции на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: MST</li><li>Линейка: Collagen Peptides + Biotin</li><li>Фасовка: 500 мл или 1 л — выбор на странице товара</li><li>Количество порций: 500 мл — ≈20; 1 л — ≈40</li><li>Вкус: Апельсиновый сок</li><li>Форма выпуска: жидкость</li><li>Страна производителя: Германия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -26658,7 +26658,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875666995_zhelezo-zhidkoe-helat.jpg</picture>
         <picture>https://images.prom.ua/7886087609_zhelezo-zhidkoe-helat.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>24654-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Железо жидкое (хелат, 18 мг на 10 мл) NaturesPlus Hema-Plex Liquid Iron 250 мл Ягодный микс</name>
@@ -28883,7 +28883,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7656559922_zhelezo-85-mg.jpg</picture>
         <picture>https://images.prom.ua/7886087607_zhelezo-85-mg.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>24860-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Железо 85 мг медленного высвобождения с витамином C и B12 NaturesPlus Hema-Plex Iron 60 таблеток</name>
@@ -29026,7 +29026,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876094283_zhelezo-85-mg.jpg</picture>
         <picture>https://images.prom.ua/7886085654_zhelezo-85-mg.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>24600-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Железо 85 мг медленного высвобождения с витамином C и B12 NaturesPlus Hema-Plex Iron Tablets 10 таблеток</name>
@@ -33248,7 +33248,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3169870027" available="true">
+      <offer id="3169870027" available="false">
         <price>597</price>
         <promo_price>501</promo_price>
         <currencyId>UAH</currencyId>
@@ -33257,7 +33257,7 @@
         <picture>https://images.prom.ua/7886010335_vitaminy-dlya-glaz.jpg</picture>
         <vendor>My Nutri Week</vendor>
         <article>24196-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витамины для глаз с лютеином, зеаксантином и черникой My Nutri Week Vision Complex 60 таблеток</name>
         <name_ua>Вітаміни для очей з лютеїном, зеаксантином і чорницею My Nutri Week Vision Complex 60 таблеток</name_ua>
         <description><![CDATA[<p><strong>Витамины для глаз с лютеином, зеаксантином и черникой My Nutri Week Vision Complex 60 / 120 таблеток</strong></p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто весь день за монитором или после 40 ищет комплекс для глаз: дополнительный источник таурина, зеаксантина и лютеина</li><li>тем, кому нужен запас: 2 таблетки в сутки во время еды, 60 таблеток Vision Complex — ≈30 порций, 120 таблеток — ≈60</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 2 таблетки (суточная порция):</strong></p><ul><li>Лютеин — 40 мг</li><li>Зеаксантин — 16 мг</li><li>Экстракт плодов черники — 180 мг</li><li>L-таурин — 250 мг</li><li>Экстракт очанки — 220 мг</li><li>Экстракт семян тыквы — 200 мг</li><li>Витамин E — 15 мг (≈125% NRV)</li></ul><p><strong>Особенности:</strong></p><ul><li>Витамин E способствует защите клеток от окислительного стресса</li><li>Две фасовки — 60 и 120 таблеток, состав одинаковый</li></ul><p><strong>Свойства:</strong> Комплекс подходит для поддержки зрения.</p><p><strong>Как принимать:</strong> Взрослым по 2 таблетки в сутки во время еды.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: My Nutri Week</li><li>Линейка: Vision Complex</li><li>Фасовка: 60 или 120 таблеток — выбор на странице товара</li><li>Количество порций: 60 таблеток — ≈30; 120 таблеток — ≈60</li><li>Форма выпуска: таблетки</li><li>Страна производителя: Украина</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -35231,7 +35231,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426233_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23178-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г</name>
@@ -35252,7 +35252,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426234_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23811-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Кешью-клюква</name>
@@ -35273,7 +35273,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426236_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23271-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Двойной кокос</name>
@@ -35294,7 +35294,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426239_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23176-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Кешью с протеином</name>
@@ -35315,7 +35315,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426240_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>24254-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Мак-вишня</name>
@@ -35336,7 +35336,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426498_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23817-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Арахис-вишня</name>
@@ -35357,7 +35357,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426499_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23175-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Арахис-карамель</name>
@@ -35378,7 +35378,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426503_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23173-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Фундук с протеином</name>
@@ -35399,7 +35399,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426507_proteinovyj-batonchik-10.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>24481-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 10 г белка для перекуса к кофе TOM peanut butter 45 г Двойной кокос 2.0</name>
@@ -35832,7 +35832,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3173007209" available="true">
+      <offer id="3173007209" available="false">
         <price>109</price>
         <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
@@ -35841,7 +35841,7 @@
         <picture>https://images.prom.ua/7889258310_proteinovyj-batonchik-17.jpg</picture>
         <vendor>CODExFORM</vendor>
         <article>24796-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 17 г белка без добавленного сахара после тренировки CODEXFORM 34% Protein Bar 50 г Малиновый фьюжн</name>
         <name_ua>Протеїновий батончик 17 г білка без доданого цукру після тренування CODEXFORM 34% Protein Bar 50 г Малиновий ф'южн</name_ua>
         <description><![CDATA[<p><strong>Протеиновый батончик 17 г белка без добавленного сахара для перекуса после тренировки CODEXFORM 34% Protein Bar 50 г</strong></p><p>Протеиновый батончик CODEXFORM 34% Protein Bar — украинский батончик с 17,1 г белка на 50 г и всего 1 г сахаров.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто ищет высокую долю белка — 34% массы батончика</li><li>как перекус после тренировки без добавленного сахара</li><li>любителям десертных вкусов: клубничный чизкейк, вишня нуар, джандуйя</li></ul><p><strong>Состав (на 1 батончик 50 г):</strong></p><ul><li>белки — 17,1 г</li><li>жиры — 13,1 г</li><li>из них насыщенные — 6,5 г</li><li>углеводы — 12,4 г</li><li>из них сахара — 1 г</li><li>соль — 0,1 г</li></ul><p><strong>Особенности:</strong></p><ul><li>34% белка</li><li>без добавленного сахара</li><li>6 вкусов</li></ul><p><strong>Как употреблять:</strong> 1–2 батончика в день. Хранить до +25 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: CODEXFORM</li><li>Линейка: CODEXFORM 34% Protein Bar</li><li>Вес: 50 г</li><li>Вкусы: Энергетический арахис, Малиновый фьюжн, Бархатная джандуйя, Вишня нуар, Клубничный чизкейк, Сливочный кешью</li><li>Страна производителя: Украина</li></ul><p><em>Состав указан по данным производителя — сверяйте с этикеткой на упаковке. Не используйте как замену полноценного рациона.</em></p>]]></description>
@@ -35853,7 +35853,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3173007210" available="true">
+      <offer id="3173007210" available="false">
         <price>109</price>
         <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
@@ -35862,7 +35862,7 @@
         <picture>https://images.prom.ua/7895496528_proteinovyj-batonchik-17.jpg</picture>
         <vendor>CODExFORM</vendor>
         <article>24799-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 17 г белка без добавленного сахара после тренировки CODEXFORM 34% Protein Bar 50 г Бархатная джандуйя</name>
         <name_ua>Протеїновий батончик 17 г білка без доданого цукру після тренування CODEXFORM 34% Protein Bar 50 г Оксамитова джандуя</name_ua>
         <description><![CDATA[<p><strong>Протеиновый батончик 17 г белка без добавленного сахара для перекуса после тренировки CODEXFORM 34% Protein Bar 50 г</strong></p><p>Протеиновый батончик CODEXFORM 34% Protein Bar — украинский батончик с 17,1 г белка на 50 г и всего 1 г сахаров.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто ищет высокую долю белка — 34% массы батончика</li><li>как перекус после тренировки без добавленного сахара</li><li>любителям десертных вкусов: клубничный чизкейк, вишня нуар, джандуйя</li></ul><p><strong>Состав (на 1 батончик 50 г):</strong></p><ul><li>белки — 17,1 г</li><li>жиры — 13,1 г</li><li>из них насыщенные — 6,5 г</li><li>углеводы — 12,4 г</li><li>из них сахара — 1 г</li><li>соль — 0,1 г</li></ul><p><strong>Особенности:</strong></p><ul><li>34% белка</li><li>без добавленного сахара</li><li>6 вкусов</li></ul><p><strong>Как употреблять:</strong> 1–2 батончика в день. Хранить до +25 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: CODEXFORM</li><li>Линейка: CODEXFORM 34% Protein Bar</li><li>Вес: 50 г</li><li>Вкусы: Энергетический арахис, Малиновый фьюжн, Бархатная джандуйя, Вишня нуар, Клубничный чизкейк, Сливочный кешью</li><li>Страна производителя: Украина</li></ul><p><em>Состав указан по данным производителя — сверяйте с этикеткой на упаковке. Не используйте как замену полноценного рациона.</em></p>]]></description>
@@ -35895,7 +35895,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3173007212" available="true">
+      <offer id="3173007212" available="false">
         <price>109</price>
         <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
@@ -35904,7 +35904,7 @@
         <picture>https://images.prom.ua/7895467483_proteinovyj-batonchik-17.jpg</picture>
         <vendor>CODExFORM</vendor>
         <article>24795-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 17 г белка без добавленного сахара после тренировки CODEXFORM 34% Protein Bar 50 г Клубничный чизкейк</name>
         <name_ua>Протеїновий батончик 17 г білка без доданого цукру після тренування CODEXFORM 34% Protein Bar 50 г Полуничний чізкейк</name_ua>
         <description><![CDATA[<p><strong>Протеиновый батончик 17 г белка без добавленного сахара для перекуса после тренировки CODEXFORM 34% Protein Bar 50 г</strong></p><p>Протеиновый батончик CODEXFORM 34% Protein Bar — украинский батончик с 17,1 г белка на 50 г и всего 1 г сахаров.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто ищет высокую долю белка — 34% массы батончика</li><li>как перекус после тренировки без добавленного сахара</li><li>любителям десертных вкусов: клубничный чизкейк, вишня нуар, джандуйя</li></ul><p><strong>Состав (на 1 батончик 50 г):</strong></p><ul><li>белки — 17,1 г</li><li>жиры — 13,1 г</li><li>из них насыщенные — 6,5 г</li><li>углеводы — 12,4 г</li><li>из них сахара — 1 г</li><li>соль — 0,1 г</li></ul><p><strong>Особенности:</strong></p><ul><li>34% белка</li><li>без добавленного сахара</li><li>6 вкусов</li></ul><p><strong>Как употреблять:</strong> 1–2 батончика в день. Хранить до +25 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: CODEXFORM</li><li>Линейка: CODEXFORM 34% Protein Bar</li><li>Вес: 50 г</li><li>Вкусы: Энергетический арахис, Малиновый фьюжн, Бархатная джандуйя, Вишня нуар, Клубничный чизкейк, Сливочный кешью</li><li>Страна производителя: Украина</li></ul><p><em>Состав указан по данным производителя — сверяйте с этикеткой на упаковке. Не используйте как замену полноценного рациона.</em></p>]]></description>
@@ -38230,7 +38230,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3174375596" available="true">
+      <offer id="3174375596" available="false">
         <price>5342</price>
         <promo_price>4487</promo_price>
         <currencyId>UAH</currencyId>
@@ -38239,7 +38239,7 @@
         <picture>https://images.prom.ua/7886032860_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>BioTech</vendor>
         <article>24757-10</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения BioTech 100% Pure Whey 2 кг кокос-шоколад</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення BioTech 100% Pure Whey 2 кг кокос-шоколад</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения BioTech 100% Pure Whey 2 кг</strong></p><p>Сывороточный протеин BioTech USA 100% Pure Whey — венгерский сывороточный протеин из концентрата и изолята с добавленными BCAA, L-глютамином и L-аргинином: 22 г белка на порцию 28 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет классический сывороточный протеин с большим выбором десертных вкусов</li><li>кроссфитерам и тем, кто тренируется в зале, — как коктейль после тренировки или белковый перекус</li><li>Тем, кто следит за составом: без глютена, аспартама, пальмового масла и консервантов</li><li>100% Pure Whey как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>100% Pure Whey как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто пьёт протеин ежедневно: 2 кг 100% Pure Whey — это ≈71 порций, надолго без повторных заказов</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 28 г (1 мерная ложка), вкус «бурбонская ваниль»:</strong></p><ul><li>белок — 22 г; 108 ккал</li><li>углеводы — 1,4 г</li><li>BCAA — 4,6 г на порцию</li><li>концентрат и изолят сыворотки, добавлены L-глютамин, L-аргинин, BCAA</li><li>фермент бромелайн; подсластитель — сукралоза или стевия в зависимости от вкуса</li></ul><p><strong>Особенности:</strong></p><ul><li>78% белка в продукте</li><li>без глютена по нормам ЕС</li></ul><p><strong>Как принимать:</strong> 1 порцию (28 г, 1 мерная ложка) смешать с 200–300 мл воды или молока. После тренировки или как белковый перекус в течение дня.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: 100% Pure Whey</li><li>Фасовка: 2 кг</li><li>Количество порций: ≈71</li><li>Вкусы в группе: банан, соленая карамель, фундук, кокос, малина, шоколад, шоколадно-арахисовая паста, бурбонская ваниль, карамельный капучино, насыщенный шоколад, печенье с кремом, яблочный пирог, фисташка, молочный рис</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -38557,7 +38557,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3174375608" available="true">
+      <offer id="3174375608" available="false">
         <price>2430</price>
         <promo_price>2041</promo_price>
         <currencyId>UAH</currencyId>
@@ -38566,7 +38566,7 @@
         <picture>https://images.prom.ua/7886032860_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>BioTech</vendor>
         <article>24760-02</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения BioTech 100% Pure Whey 900 г кокос-шоколад</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення BioTech 100% Pure Whey 900 г кокос-шоколад</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения BioTech 100% Pure Whey 900 г</strong></p><p>Сывороточный протеин BioTech USA 100% Pure Whey — венгерский сывороточный протеин из концентрата и изолята с добавленными BCAA, L-глютамином и L-аргинином: 22 г белка на порцию 28 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет классический сывороточный протеин с большим выбором десертных вкусов</li><li>кроссфитерам и тем, кто тренируется в зале, — как коктейль после тренировки или белковый перекус</li><li>Тем, кто следит за составом: без глютена, аспартама, пальмового масла и консервантов</li><li>100% Pure Whey как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>100% Pure Whey как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 28 г (1 мерная ложка), вкус «бурбонская ваниль»:</strong></p><ul><li>белок — 22 г; 108 ккал</li><li>углеводы — 1,4 г</li><li>BCAA — 4,6 г на порцию</li><li>концентрат и изолят сыворотки, добавлены L-глютамин, L-аргинин, BCAA</li><li>фермент бромелайн; подсластитель — сукралоза или стевия в зависимости от вкуса</li></ul><p><strong>Особенности:</strong></p><ul><li>78% белка в продукте</li><li>без глютена по нормам ЕС</li></ul><p><strong>Как принимать:</strong> 1 порцию (28 г, 1 мерная ложка) смешать с 200–300 мл воды или молока. После тренировки или как белковый перекус в течение дня.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: 100% Pure Whey</li><li>Фасовка: 900 г</li><li>Количество порций: ≈32</li><li>Вкусы в группе: клубника, банан, фундук, шоколадно-арахисовая паста, соленая карамель, ваниль, карамель, кокос, шоколад молочный, шоколад, печенье с кремом, малина, пахлава, яблочный пирог, черное печенье</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -39225,15 +39225,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3174375630" available="false">
-        <price>3458</price>
-        <promo_price>2904</promo_price>
+      <offer id="3174375630" available="true">
+        <price>3466</price>
+        <promo_price>2911</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/2414869bf215f1e7.jpg</picture>
         <vendor>BioTech</vendor>
         <article>00629-13</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>Сывороточный изолят для рельефа и похудения BioTech Iso Whey Zero 908 г кофе-латте</name>
         <name_ua>Сироватковий ізолят для рельєфу і схуднення BioTech Iso Whey Zero 908 г кава-латте</name_ua>
         <description><![CDATA[<p><strong>Сывороточный изолят для рельефа и похудения BioTech Iso Whey Zero 908 г</strong></p><p>Сывороточный изолят BioTech USA Iso Whey Zero — венгерский сывороточный изолят без добавленного сахара: 21 г белка и всего 1,3 г углеводов на порцию 25 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто на «сушке» или на дефиците калорий при похудении считает каждый грамм углеводов: 1,3 г на порцию</li><li>Тем, кому концентрат даёт дискомфорт: при разведении порции в 350 мл воды готовый напиток не содержит лактозы</li><li>тем, кто тренируется дважды в день или утром: порция утром и сразу после тренировки</li><li>Iso Whey Zero как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>Iso Whey Zero как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 25 г (1 мерная ложка):</strong></p><ul><li>белок — 21 г; 93 ккал</li><li>углеводы — 1,3 г</li><li>насыщенные жиры — 0,3 г</li><li>соль — 0,18 г</li><li>изолят сывороточного белка — 87% состава</li><li>добавлены L-глютамин (2,5% состава, ≈625 мг), L-лейцин, L-изолейцин, L-валин; подсластитель сукралоза</li></ul><p><strong>Особенности:</strong></p><ul><li>чистый изолят, полученный микрофильтрацией в поперечном потоке</li><li>минимум углеводов и жиров</li></ul><p><strong>Как принимать:</strong> 1 порцию (25 г = 1 мерная ложка до верхней отметки = 2 столовые ложки с горкой) смешать с 200 или 350 мл воды в шейкере. В дни тренировок — 1 порция утром и 1 сразу после тренировки; в дни отдыха — утром и днём.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: сывороточный изолят — изолят протеина (протеин whey isolate)</li><li>Линейка: Iso Whey Zero</li><li>Фасовка: 908 г</li><li>Количество порций: ≈36</li><li>Вкусы в группе: кокос, банан, фундук, ананас-манго, клубника, тирамису, фисташка, шоколад, соленая карамель, печенье, карамель, ваниль, кофе</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -40479,7 +40479,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="1058302" available="true">
+      <offer id="1058302" available="false">
         <price>5520</price>
         <promo_price>4636</promo_price>
         <currencyId>UAH</currencyId>
@@ -40488,7 +40488,7 @@
         <picture>https://images.prom.ua/7880513313_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>Powerful Progress</vendor>
         <article>10583-02</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения Powerful Progress 100% Whey Protein 2 кг ваниль</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення Powerful Progress 100% Whey Protein 2 кг ваніль</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения Powerful Progress 100% Whey Protein 2 кг</strong></p><p>Сывороточный протеин Powerful Progress 100% Whey Protein — украинский сывороточный протеин на концентрате сывороточного белка WPC 80 (сырьё из Германии): 24 г белка на порцию 32 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто тренируется в зале или на кроссфите и хочет закрыть часть суточной нормы белка удобным коктейлем после тренировки</li><li>бегунам и велосипедистам, которым после длинной тренировки нужен белок, а не лишние углеводы: в порции всего 3 г углеводов</li><li>в период набора мышечной массы — как дополнительный белковый приём между едой</li><li>100% Whey Protein Instant как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>100% Whey Protein Instant как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто пьёт протеин ежедневно: 2 кг 100% Whey Protein Instant — это 66 порций, надолго без повторных заказов</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 32 г (1 мерная ложка):</strong></p><ul><li>белок — 24 г</li><li>углеводы — 3 г, из них сахар — менее 1 г (0,57 г)</li><li>жиры — 1 г</li><li>L-глютамин — около 4000 мг</li><li>L-лейцин — 2559 мг</li><li>состав: концентрат сывороточного белка, ароматизаторы, подсластитель сукралоза</li></ul><p><strong>Особенности:</strong></p><ul><li>сниженное содержание лактозы, без глютена</li><li>сырьё — концентрат WPC 80 с немецкого завода Sachsenmilch</li><li>пакет с ZIP-замком и металлизированными стенками</li></ul><p><strong>Как принимать:</strong> 1 мерную ложку (32 г) смешать в шейкере с 300 мл воды комнатной температуры или обезжиренного молока. В тренировочные дни — до 3 раз: за час до тренировки, в течение 40 минут после и вечером; в дни отдыха — 2–3 раза между приёмами пищи.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Powerful Progress</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: 100% Whey Protein Instant</li><li>Фасовка: 2 кг</li><li>Количество порций: 66</li><li>Вкусы в группе: банан, без вкуса, ваниль, капучино, кокос, лесные ягоды, мороженое, печенье с кремом, клубника, тирамису, фундук, черника, шоколад</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Украина</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -42165,7 +42165,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3174676352" available="true">
+      <offer id="3174676352" available="false">
         <price>1497</price>
         <promo_price>1257</promo_price>
         <currencyId>UAH</currencyId>
@@ -42174,7 +42174,7 @@
         <picture>https://images.prom.ua/7883023399_aminokisloty-bcaa-poroshok.jpg</picture>
         <vendor>MST</vendor>
         <article>23990-02</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аминокислоты BCAA порошок без сахара для восстановления мышц, набора массы и выносливости MST BCAA Zero 300 г Арбуз</name>
         <name_ua>Амінокислоти BCAA порошок без цукру для відновлення м'язів, набору маси і витривалості MST BCAA Zero 300 г Кавун</name_ua>
         <description><![CDATA[<p><strong>Аминокислоты BCAA порошок без сахара для восстановления мышц, набора массы и выносливости MST BCAA Zero 300 г</strong></p><p>Аминокислоты BCAA MST BCAA Zero — порошок без сахара, в котором на порцию 6,5 г приходится 5000 мг BCAA в классическом соотношении 2:1:1 и всего 18 ккал.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто на длинной тренировке или забеге хочет пить что-то вкусное и без сахара: BCAA Zero — низкокалорийный напиток, а BCAA помогают уменьшить ощущение усталости</li><li>Тем, кому важно восстановление мышц после тяжёлых сессий: BCAA снижали маркеры повреждения мышц</li><li>тем, кто набирает массу: BCAA дополняют белковый рацион и поддерживают синтез мышечного белка</li><li>тем, кто любит выбирать вкус: у MST BCAA Zero их пять — от вишни до огурца с лаймом, фасовки от 300 г до 1 кг, а банки 500 г хватает примерно на 76 порций</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на порцию 6,5 г (данные для фасовки 500 г):</strong></p><ul><li>L-лейцин — 2500 мг</li><li>L-изолейцин — 1250 мг</li><li>L-валин — 1250 мг</li><li>энергетическая ценность — 18 ккал; углеводы и сахар — менее 0,5 г</li></ul><p><strong>Особенности:</strong></p><ul><li>5000 мг BCAA 2:1:1 на порцию</li><li>без сахара, 18 ккал на порцию</li><li>≈76 порций в банке 500 г</li></ul><p><strong>Свойства:</strong> BCAA Zero — напиток без сахара с низкой калорийностью для приёма до, во время или после тренировки.</p><p><strong>Как принимать:</strong> 1 порцию (6,5 г) растворить в воде и пить до, во время или после тренировки; объём воды — согласно инструкции на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: MST</li><li>Линейка: BCAA Zero</li><li>Фасовка: 300 г</li><li>Вкусы: Зелёное яблоко, Арбуз, Клубника-киви, Вишня</li><li>Форма выпуска: порошок</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -42300,7 +42300,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="2414003" available="true">
+      <offer id="2414003" available="false">
         <price>3578</price>
         <promo_price>3005</promo_price>
         <currencyId>UAH</currencyId>
@@ -42309,7 +42309,7 @@
         <picture>https://images.prom.ua/7879585951_aminokisloty-bcaa-poroshok.jpg</picture>
         <vendor>MST</vendor>
         <article>24140-03</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аминокислоты BCAA порошок без сахара для восстановления мышц, набора массы и выносливости MST BCAA Zero 1 кг Клубника-киви</name>
         <name_ua>Амінокислоти BCAA порошок без цукру для відновлення м'язів, набору маси і витривалості MST BCAA Zero 1 кг Полуниця-ківі</name_ua>
         <description><![CDATA[<p><strong>Аминокислоты BCAA порошок без сахара для восстановления мышц, набора массы и выносливости MST BCAA Zero 1 кг</strong></p><p>Аминокислоты BCAA MST BCAA Zero — порошок без сахара, в котором на порцию 6,5 г приходится 5000 мг BCAA в классическом соотношении 2:1:1 и всего 18 ккал.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто на длинной тренировке или забеге хочет пить что-то вкусное и без сахара: BCAA Zero — низкокалорийный напиток, а BCAA помогают уменьшить ощущение усталости</li><li>Тем, кому важно восстановление мышц после тяжёлых сессий: BCAA снижали маркеры повреждения мышц</li><li>тем, кто набирает массу: BCAA дополняют белковый рацион и поддерживают синтез мышечного белка</li><li>тем, кто любит выбирать вкус: у MST BCAA Zero их пять — от вишни до огурца с лаймом, фасовки от 300 г до 1 кг, а банки 500 г хватает примерно на 76 порций</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на порцию 6,5 г (данные для фасовки 500 г):</strong></p><ul><li>L-лейцин — 2500 мг</li><li>L-изолейцин — 1250 мг</li><li>L-валин — 1250 мг</li><li>энергетическая ценность — 18 ккал; углеводы и сахар — менее 0,5 г</li></ul><p><strong>Особенности:</strong></p><ul><li>5000 мг BCAA 2:1:1 на порцию</li><li>без сахара, 18 ккал на порцию</li><li>≈76 порций в банке 500 г</li></ul><p><strong>Свойства:</strong> BCAA Zero — напиток без сахара с низкой калорийностью для приёма до, во время или после тренировки.</p><p><strong>Как принимать:</strong> 1 порцию (6,5 г) растворить в воде и пить до, во время или после тренировки; объём воды — согласно инструкции на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: MST</li><li>Линейка: BCAA Zero</li><li>Фасовка: 1 кг</li><li>Вкусы: Арбуз, Вишня, Клубника-киви, Зелёное яблоко</li><li>Форма выпуска: порошок</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -50030,7 +50030,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="1131301" available="false">
+      <offer id="1131301" available="true">
         <price>1414</price>
         <promo_price>1187</promo_price>
         <currencyId>UAH</currencyId>
@@ -50039,7 +50039,7 @@
         <picture>https://images.prom.ua/7879661688_magnij-zhidkij-s.jpg</picture>
         <vendor>NOW</vendor>
         <article>11313-01</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>Магний жидкий с микроэлементами для сна, нервной системы, сердца и мышц и от судорог и стресса NOW Liquid Magnesium 237 мл</name>
         <name_ua>Магній рідкий з мікроелементами для сну, нервової системи, серця і м'язів та від судом і стресу NOW Liquid Magnesium 237 мл</name_ua>
         <description><![CDATA[<p><strong>Магний жидкий с микроэлементами для сна, нервной системы, сердца и мышц и от судорог и стресса NOW Liquid Magnesium 237 мл</strong></p><p>Магний жидкий NOW Liquid Magnesium (США) — магний из концентрата ионных микроэлементов Большого Соленого озера, из которого удалено 99% натрия, вместе с другими природными микроэлементами.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Спортсменам, которые принимают магний против судорог в мышцах — во время тяжёлых тренировок и после них</li><li>Тем, кто много потеет на длинных тренировках и хочет поддержать мышцы и нервную систему: магний способствует электролитному балансу и нормальной работе мышц и нервной системы</li><li>тем, кого беспокоят судороги или кто думает о сердце: магний способствует нормальной работе мышц</li><li>тем, кто не любит капсулы: жидкость добавляют в сок или еду по 1/4 чайной ложки</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав:</strong></p><ul><li>магний из концентрата ионных микроэлементов (Большое Соленое озеро)</li><li>другие природные микроэлементы</li></ul><p><strong>Особенности:</strong></p><ul><li>жидкая форма — легко смешать с соком или едой</li><li>веган, кето, кошер, Non-GMO Project Verified, без глютена, молочных продуктов, яиц, орехов и сои</li><li>производство по стандартам GMP</li></ul><p><strong>Свойства:</strong> Продукт поддерживает нервную систему: магний и микроэлементы нужны для нормальных биохимических реакций, электролитного баланса и нервно-мышечной функции.</p><p><strong>Как принимать:</strong> Взболтать; по 1/4 чайной ложки 3 раза в день, смешав с соком или едой.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: NOW</li><li>Линейка: Liquid Magnesium</li><li>Фасовка: 237 мл</li><li>Форма выпуска: жидкость</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -54383,7 +54383,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672214900_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7895492650_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>22984-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Бутылка для воды спортивная с крышкой на резьбе и петлёй Casno Sport KXN-1242 800 мл Чёрный</name>
@@ -54444,7 +54444,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672214989_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7895492116_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>23121-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и откидной крышкой Casno KXN-1257 800 мл</name>
@@ -55176,7 +55176,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672215250_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886014240_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>22981-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1184 1,05 л</name>
@@ -55238,7 +55238,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672215254_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7895492114_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>22982-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1183 850 мл</name>
@@ -55761,7 +55761,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731320_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7895492117_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>23122-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и откидной крышкой Casno KXN-1257 800 мл Белый</name>
@@ -56197,7 +56197,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731349_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042249_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>21111-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды с трубочкой и крышкой на кнопке Casno Zebra KXN-1219 690 мл Зелёный</name>
@@ -56277,7 +56277,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731354_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042248_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>21110-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды с трубочкой и крышкой на кнопке Casno Pig KXN-1219 690 мл Розовый</name>
@@ -56953,7 +56953,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731409_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886014244_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>22979-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с крышкой на резьбе и петлёй Casno Sport KXN-1237 1,5 л Чёрный</name>
@@ -56994,7 +56994,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731411_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7895492648_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>20972-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1157 650 мл</name>
@@ -57259,7 +57259,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731427_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7895492649_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>23952-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1157 650 мл Зелёный</name>
@@ -57866,15 +57866,15 @@
         <param name="Колір">Білий</param>
         <param name="Стан">Новий</param>
       </offer>
-      <offer id="3177521423" available="false">
-        <price>205</price>
-        <promo_price>172</promo_price>
+      <offer id="3177521423" available="true">
+        <price>210</price>
+        <promo_price>176</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7672731467_shejker-dlya-proteina.jpg</picture>
         <vendor>Brave U</vendor>
         <article>24726-01</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>Шейкер для протеина и спортивного питания Brave U Shaker With Metal Ball 600 мл Чёрный</name>
         <name_ua>Шейкер для протеїну та спортивного харчування Brave U Shaker With Metal Ball 600 мл Чорний</name_ua>
         <description><![CDATA[<p><strong>Шейкер для протеина и спортивного питания Brave U Shaker With Metal Ball 600 мл</strong></p><p>Шейкер для протеина и спортивного питания Brave U Shaker With Metal Ball — стакан на 400 или 600 мл с металлическим шариком-пружиной и откидной крышкой с ушком.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто берёт на тренировку порцию протеина или другого спортивного питания: металлический шарик-пружина разбивает комки, пока вы встряхиваете стакан</li><li>тем, кто выбирает объём под порцию: 400 мл — на один коктейль в 250–300 мл воды, 600 мл — на большую порцию или гейнер с запасом для встряхивания</li><li>тем, кто носит шейкер в руке: на откидной крышке есть ушко, за которое его удобно нести; оба объёма выпускаются в нескольких цветах</li></ul><p><strong>Конструкция и материалы:</strong></p><ul><li>стакан на 400 или 600 мл (в зависимости от версии)</li><li>откидная крышка с ушком</li><li>металлический шарик-пружина в комплекте</li></ul><p><strong>Особенности:</strong></p><ul><li>два объёма: 400 и 600 мл</li><li>размешивает металлический шарик</li></ul><p><strong>Как пользоваться:</strong> Налейте воду, добавьте порошок, положите шарик, плотно закройте крышку и встряхните.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Brave U</li><li>Модель: Brave U Shaker With Metal Ball</li><li>Объём: 600 мл</li><li>Цвет: розовый, чёрный, фиолетовый, красный, оранжевый, синий, зелёный, прозрачный — выбор на странице товара</li><li>Комплектация: шейкер, металлический шарик</li></ul><p><em>Характеристики приведены по данным производителя и поставщика — сверяйте с маркировкой на упаковке.</em></p>]]></description>
@@ -58030,7 +58030,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7673418826_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042036_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24880-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и ручкой Casno Sport KXN-1312 880 мл</name>
@@ -58051,7 +58051,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7711664015_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042037_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24882-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и ручкой Casno Sport KXN-1312 880 мл Зелёный</name>
@@ -58072,7 +58072,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7711686329_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042246_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24881-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и ручкой Casno Sport KXN-1312 880 мл Белый</name>
@@ -58094,7 +58094,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7711680512_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042034_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24884-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и ручкой Casno Sport KXN-1319 880 мл</name>
@@ -58115,7 +58115,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7673418826_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042035_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24883-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и ручкой Casno Sport KXN-1319 880 мл Чёрный</name>
@@ -58135,7 +58135,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7711673921_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24885-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Бутылка для воды спортивная с трубочкой и ручкой Casno Sport KXN-1319 880 мл Белый</name>
@@ -58156,7 +58156,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7673417064_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24875-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1115 560 мл</name>
@@ -58177,7 +58177,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7711658105_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042031_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24888-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1115 560 мл Зелёный</name>
@@ -58198,7 +58198,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7711651617_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042032_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24876-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1115 560 мл Серый</name>
@@ -58220,7 +58220,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7711668334_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042033_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24887-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1115 560 мл Красный</name>
@@ -58242,7 +58242,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731474_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886042247_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>21027-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1183 850 мл Синий</name>
@@ -58264,7 +58264,7 @@
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7672731475_butylka-dlya-vody.jpg</picture>
         <picture>https://images.prom.ua/7886014243_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>22983-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с откидной крышкой на фиксаторе Casno KXN-1184 1,05 л Синий</name>
@@ -59570,8 +59570,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049955" available="false">
-        <price>1206</price>
-        <promo_price>1013</promo_price>
+        <price>1208</price>
+        <promo_price>1014</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876134993_multivitaminy-i-mineraly.jpg</picture>
@@ -59626,7 +59626,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680747823_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886086525_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>20416-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для детей от 2 лет для иммунитета NaturesPlus Animal Parade Gold 60 жевательных таблеток Вишня, апельсин и виноград</name>
@@ -64254,7 +64254,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680753691_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886085657_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>23206-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 90 жевательных таблеток</name>
@@ -64680,7 +64680,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182050148" available="true">
+      <offer id="3182050148" available="false">
         <price>609</price>
         <promo_price>511</promo_price>
         <currencyId>UAH</currencyId>
@@ -64689,7 +64689,7 @@
         <picture>https://images.prom.ua/7879591363_hrom-pikolinat-dlya.jpg</picture>
         <vendor>MST</vendor>
         <article>23009-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Хром пиколинат для мужчин, женщин и похудения и от тяги к сладкому MST Chromium Picolinate 100 mcg 100 капсул</name>
         <name_ua>Хром піколінат для чоловіків, жінок і схуднення та від тяги до солодкого MST Chromium Picolinate 100 mcg 100 капсул</name_ua>
         <description><![CDATA[<p><strong>Хром пиколинат для мужчин, женщин и похудения и от тяги к сладкому MST Chromium Picolinate 100 mcg 100 капсул</strong></p><p>Хром пиколинат MST Chromium Picolinate 100 mcg, произведенный в Германии, — 100 мкг хрома в капсуле (250% NRV), мягкая доза для ежедневного приема.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто переходит на чистый рацион и меньше сладкого перед сезоном: комплекс поддерживает нормальный обмен веществ, а хром способствует поддержанию нормального уровня глюкозы в крови</li><li>Для похудения: хром способствует нормальному метаболизму макронутриентов</li><li>женщинам и мужчинам, которым достаточно умеренной дозы: 100 мкг на капсулу, ≈100 дней (около 3 месяцев) из банки MST</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 1 капсулу (суточная доза):</strong></p><ul><li>Хром (из пиколината хрома) — 100 мкг (250% NRV)</li></ul><p><strong>Особенности:</strong></p><ul><li>умеренная доза 100 мкг хрома</li><li>≈100 дней по 1 капсуле</li></ul><p><strong>Свойства:</strong> Поддерживает нормальный уровень сахара в крови и обмен веществ.</p><p><strong>Как принимать:</strong> 1 капсула в день, запивая достаточным количеством жидкости, лучше во время еды.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: MST</li><li>Линейка: Chromium Picolinate 100 mcg</li><li>Фасовка: 100 капсул</li><li>Количество порций: ≈100</li><li>Форма выпуска: капсулы</li><li>Страна производителя: Германия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -64867,7 +64867,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182050155" available="true">
+      <offer id="3182050155" available="false">
         <price>1275</price>
         <promo_price>1071</promo_price>
         <currencyId>UAH</currencyId>
@@ -64876,7 +64876,7 @@
         <picture>https://images.prom.ua/7891335999_kolloidnye-mineraly-zhidkie.jpg</picture>
         <vendor>NOW</vendor>
         <article>18512-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Коллоидные минералы жидкие для мужчин, женщин, взрослых и спортсменов NOW Colloidal Minerals 946 мл Малина</name>
         <name_ua>Колоїдні мінерали рідкі для чоловіків, жінок, дорослих і спортсменів NOW Colloidal Minerals 946 мл Малина</name_ua>
         <description><![CDATA[<p><strong>Коллоидные минералы жидкие для мужчин, женщин, взрослых и спортсменов NOW Colloidal Minerals 946 мл Малина</strong></p><p>Коллоидные минералы жидкие NOW Colloidal Minerals — растительные минералы на фульвокислоте с малиновым вкусом: 30 мл (2 ст. ложки) в день, 10 ккал на порцию.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кому трудно глотать таблетки, а жидкую форму удобно добавить в сок или воду после тренировки: легкоусвояемые водорастворимые минералы из доисторических растительных залежей в Юте</li><li>взрослым женщинам и мужчинам, которым интересно разнообразие микроэлементов: в фульвокислоте естественно присутствуют бор, кальций, хром, медь, железо, магний, цинк, селен и другие</li><li>спортсменам, которые теряют минералы с потом</li><li>тем, кто не любит невкусные добавки: вкус: малина, подслащено фруктозой и стевией, 946 мл — ≈32 порции</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 30 мл (2 ст. ложки):</strong></p><ul><li>Энергетическая ценность — 10 ккал</li><li>Углеводы — 2 г, из них сахара — 2 г</li><li>Смесь жидких коллоидных минералов — 30 мл</li><li>состав: очищенная вода, фруктоза, фульвокислота, лимонная кислота, натуральные ароматизаторы, бензоат и сорбат калия, экстракт листьев стевии</li></ul><p><strong>Особенности:</strong></p><ul><li>жидкая форма — смешивается с соком или водой</li><li>пометки Vegan и Kosher; без молочных продуктов, яиц, глютена, орехов и сои</li><li>после вскрытия хранить в холодильнике</li></ul><p><strong>Свойства:</strong> Легкоусвояемые водорастворимые минералы растительного происхождения на фульвокислоте из доисторических залежей в штате Юта.</p><p><strong>Как принимать:</strong> По 2 ст. ложки (30 мл) в день в соке или воде; перед употреблением взбалтывать, после вскрытия хранить в холодильнике.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: NOW</li><li>Линейка: Colloidal Minerals</li><li>Фасовка: 946 мл</li><li>Количество порций: ≈32</li><li>Вкус: Малина</li><li>Форма выпуска: жидкость</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -65972,7 +65972,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680755670_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886086531_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19945-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для детей от 2 лет для иммунитета NaturesPlus Animal Parade Gold 120 жевательных таблеток Вишня, апельсин и виноград</name>
@@ -66809,7 +66809,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7681154868_kaltsij-helat-s.jpg</picture>
         <picture>https://images.prom.ua/7891335830_kaltsij-helat-s.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>23291-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Кальций хелат с магнием, без сахара для детей, костей и зубов NaturesPlus Animal Parade Calcium 90 жевательных таблеток Ваниль</name>
@@ -66822,7 +66822,7 @@
         <param name="Форма выпуска">Таблетки</param>
         <param name="Возрастная группа">Для детей</param>
         <param name="Применение препарата">для суставов и костей</param>
-        <param name="Назначение биодобавки">Детское здоровье|Суставы, кости и хрящи</param>
+        <param name="Назначение биодобавки">Суставы, кости и хрящи|Детское здоровье</param>
         <param name="Полезные вещества">кальций</param>
         <param name="Количество в упаковке">90</param>
         <param name="Тип">Таблетки</param>
@@ -66917,7 +66917,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/3252092224_magnij-tsitrat-bez.jpg</picture>
         <picture>https://images.prom.ua/7891335827_magnij-tsitrat-bez.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19944-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Магний цитрат без сахара для детей, сна и нервной системы NaturesPlus Animal Parade MagKidz 90 жевательных таблеток Вишня</name>
@@ -67133,7 +67133,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876098237_vitaminy-dlya-podrostkov.jpg</picture>
         <picture>https://images.prom.ua/7886086523_vitaminy-dlya-podrostkov.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19946-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для подростков для иммунитета и кожи NaturesPlus Power Teen for Her 60 жевательных таблеток Лесные ягоды</name>
@@ -67374,7 +67374,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876094282_vitaminy-dlya-podrostkov.jpg</picture>
         <picture>https://images.prom.ua/7886086521_vitaminy-dlya-podrostkov.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19952-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для подростков с метилфолатом и метилкобаламином для иммунитета и кожи NaturesPlus Power Teen 180 таблеток</name>
@@ -67849,7 +67849,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876098236_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886086519_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>23206-02</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 90 жевательных таблеток Вишня, виноград и апельсин</name>
@@ -67982,7 +67982,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876094280_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886086518_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19945-03</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для детей от 2 лет для иммунитета NaturesPlus Animal Parade Gold 120 жевательных таблеток Арбуз</name>
@@ -68302,7 +68302,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/3252106768_vitaminy-dlya-podrostkov.jpg</picture>
         <picture>https://images.prom.ua/7886086516_vitaminy-dlya-podrostkov.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19942-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для подростков для иммунитета и кожи NaturesPlus Power Teen for Him 60 жевательных таблеток Лесные ягоды</name>
@@ -68961,7 +68961,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876093542_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>19945-04</article>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для детей от 2 лет для иммунитета NaturesPlus Animal Parade Gold 120 жевательных таблеток Виноград</name>
@@ -70268,8 +70268,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050892" available="false">
-        <price>533</price>
-        <promo_price>447</promo_price>
+        <price>535</price>
+        <promo_price>449</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680760282_vitamin-d3-5000.jpg</picture>
@@ -71308,7 +71308,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876098235_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886086515_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>20417-02</article>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 180 жевательных таблеток Вишня, апельсин и виноград</name>
@@ -71552,7 +71552,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876093518_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886085660_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>20417-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 180 жевательных таблеток</name>
@@ -71581,7 +71581,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875648439_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886086514_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>20417-04</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 180 жевательных таблеток Апельсин</name>
@@ -71610,7 +71610,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876093539_vitaminy-dlya-detej.jpg</picture>
         <picture>https://images.prom.ua/7886085659_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>23206-03</article>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 90 жевательных таблеток Арбуз</name>
@@ -71690,7 +71690,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680753691_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>23206-04</article>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 90 жевательных таблеток Вишня</name>
@@ -71744,7 +71744,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680761519_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>20663-01</article>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для детей для иммунитета NaturesPlus Animal Parade Children's Multi-Vitamin &amp; Mineral 90 жевательных таблеток Виноград</name>
@@ -74264,7 +74264,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182217177" available="false">
+      <offer id="3182217177" available="true">
         <price>672</price>
         <promo_price>564</promo_price>
         <currencyId>UAH</currencyId>
@@ -74273,7 +74273,7 @@
         <picture>https://images.prom.ua/7879445382_gamk-gaba-500.jpg</picture>
         <vendor>NOW</vendor>
         <article>05703-01</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>ГАМК (GABA) 500 мг с витамином B6 для сна и спортсменов и от стресса NOW GABA 500 mg 100 капсул</name>
         <name_ua>ГАМК (GABA) 500 мг з вітаміном B6 для сну і спортсменів та від стресу NOW GABA 500 mg 100 капсул</name_ua>
         <description><![CDATA[<p><strong>ГАМК (GABA) 500 мг с витамином B6 для сна и спортсменов и от стресса NOW GABA 500 mg 100 капсул</strong></p><p>ГАМК (GABA) 500 мг с витамином B6 2 мг (118% NRV) в вегетарианской капсуле NOW GABA 500 mg.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто ищет средство от стресса перед стартом или в напряженную неделю: витамин B6 способствует нормальной работе нервной системы и нормальной психологической функции</li><li>Спортсменам, которым после вечерних WOD или интервалов трудно «снять напряжение»: B6 способствует уменьшению усталости</li><li>тем, кому удобна меньшая доза с B6: NOW GABA 500 mg — 1 капсула 2–3 раза в день по необходимости, натощак, 100 капсул ≈100 порций, 200 капсул ≈200 порций</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на 1 вегетарианскую капсулу):</strong></p><ul><li>ГАМК (гамма-аминомасляная кислота) — 500 мг</li><li>Витамин B6 (пиридоксина гидрохлорид) — 2 мг (118% NRV)</li><li>Прочие ингредиенты: гипромеллоза, рисовая мука, диоксид кремния, стеариновая кислота растительного происхождения</li></ul><p><strong>Особенности:</strong></p><ul><li>ГАМК в паре с витамином B6</li><li>Веганская капсула; Halal, Kosher, Non-GMO; произведено без кукурузы, молочных продуктов, яиц, глютена и сои</li></ul><p><strong>Свойства:</strong> Поддержка нейромедиаторов: ГАМК в центральной нервной системе способствует расслаблению и помогает снять нервное напряжение.</p><p><strong>Как принимать:</strong> По 1 капсуле 2–3 раза в день по необходимости, лучше натощак с соком или водой.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: NOW</li><li>Линейка: GABA 500 mg</li><li>Фасовка: 100 капсул</li><li>Количество порций: ≈100</li><li>Форма выпуска: капсулы</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -75016,7 +75016,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876093535_zhelezo-85-mg.jpg</picture>
         <picture>https://images.prom.ua/7886085652_zhelezo-85-mg.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>21566-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Железо 85 мг медленного высвобождения с витамином C и B12 NaturesPlus Hema-Plex Iron 30 таблеток</name>
@@ -75351,7 +75351,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182217216" available="true">
+      <offer id="3182217216" available="false">
         <price>597</price>
         <promo_price>501</promo_price>
         <currencyId>UAH</currencyId>
@@ -75360,7 +75360,7 @@
         <picture>https://images.prom.ua/7880154175_hondroprotektor-dlya-sustavov.jpg</picture>
         <vendor>Sporter</vendor>
         <article>24345-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Хондропротектор для суставов, коленей, позвоночника, связок и спортсменов Sporter Joint Mobility 60 таблеток</name>
         <name_ua>Хондропротектор для суглобів, колін, хребта, зв'язок і спортсменів Sporter Joint Mobility 60 таблеток</name_ua>
         <description><![CDATA[<p><strong>Хондропротектор для суставов, коленей, позвоночника, связок и спортсменов Sporter Joint Mobility 60 таблеток</strong></p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто много бегает, приседает или тянет становую и хочет добавить комплекс для суставов и коленей к режиму восстановления; боль, отёк или ограничение движения — повод обратиться к ортопеду</li><li>спортсменам, которым удобнее проглотить таблетку, чем разводить порошок: Joint Mobility — таблетированная форма, 60 штук; сколько таблеток в сутки — по инструкции производителя</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Особенности:</strong></p><ul><li>форма — таблетки, 60 шт. в упаковке</li><li>количество таблеток на порцию и состав — по этикетке</li></ul><p><strong>Как принимать:</strong> Согласно инструкции на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Sporter</li><li>Линейка: Joint Mobility</li><li>Фасовка: 60 таблеток</li><li>Форма выпуска: таблетки</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -76738,7 +76738,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7681027537_zhelezo-85-mg.jpg</picture>
         <picture>https://images.prom.ua/7886011373_zhelezo-85-mg.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <article>21146-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Железо 85 мг на порцию (2 капсулы), с витамином C и B12 NaturesPlus Hema-Plex Iron 60 капсул</name>
@@ -76860,7 +76860,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182218506" available="true">
+      <offer id="3182218506" available="false">
         <price>1024</price>
         <promo_price>860</promo_price>
         <currencyId>UAH</currencyId>
@@ -76869,7 +76869,7 @@
         <picture>https://images.prom.ua/7882468401_omega-3-6-9-1200.jpg</picture>
         <vendor>Puritan's Pride</vendor>
         <article>21891-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Омега 3-6-9 1200 мг для мужчин, женщин и волос Puritan's Pride Triple Omega 3-6-9 Fish, Flax &amp; Borage Oils 120 мягких капсул</name>
         <name_ua>Омега 3-6-9 1200 мг для чоловіків, жінок і волосся Puritan's Pride Triple Omega 3-6-9 Fish, Flax &amp; Borage Oils 120 м'яких капсул</name_ua>
         <description><![CDATA[<p><strong>Омега 3-6-9 1200 мг для мужчин, женщин и волос Puritan's Pride Triple Omega 3-6-9 Fish, Flax & Borage Oils 120 мягких капсул</strong></p><p>Омега 3-6-9 Puritan's Pride Triple Omega 3-6-9 из трех масел — рыбьего жира Ester-Omega, органического льняного масла и масла огуречника: 3 капсулы дают 3600 мг смеси, из них 1360 мг омега-3, 328 мг омега-6 и 268 мг омега-9.</p><p><strong>Кому подойдёт:</strong></p><ul><li>женщинам и мужчинам, которые тренируются и редко едят рыбу: формула одинакова для всех взрослых</li><li>тем, кому удобна схема 3 капсулы в день с едой: банка на 120 капсул — ≈40 дней</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 3 капсулы (суточная порция):</strong></p><ul><li>смесь масел (органическое льняное, рыбий жир, огуречника) — 3600 мг</li><li>омега-3 (EPA, DHA, ALA) — 1360 мг</li><li>омега-6 (линолевая, GLA) — 328 мг</li><li>омега-9 (олеиновая) — 268 мг</li><li>40 ккал</li></ul><p><strong>Особенности:</strong></p><ul><li>три источника жирных кислот: рыба, лен и огуречник</li><li>очищен от ртути (по этикетке)</li><li>без сахара, глютена, молока и натрия</li></ul><p><strong>Свойства:</strong> Поддержка здоровья сердца.</p><p><strong>Как принимать:</strong> Взрослым 3 капсулы в день, желательно с едой.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Puritan's Pride</li><li>Линейка: Triple Omega 3-6-9 Fish, Flax & Borage Oils</li><li>Фасовка: 120 мягких капсул</li><li>Количество порций: ≈40</li><li>Форма выпуска: мягкие капсулы</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -77910,7 +77910,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182245189" available="true">
+      <offer id="3182245189" available="false">
         <price>2098</price>
         <promo_price>1762</promo_price>
         <currencyId>UAH</currencyId>
@@ -77918,7 +77918,7 @@
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/1401b59c6c6042b9.jpg</picture>
         <vendor>Optimum Nutrition</vendor>
         <article>03850-03</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аминокислоты с кофеином для энергии и концентрации на тренировке Optimum Nutrition Amino Energy 585 г апельсиновый кулер</name>
         <name_ua>Амінокислоти з кофеїном для енергії та концентрації на тренуванні Optimum Nutrition Amino Energy 585 г апельсиновий кулер</name_ua>
         <description><![CDATA[<p><strong>Аминокислоты с кофеином для энергии и концентрации на тренировке Optimum Nutrition Amino Energy 585 г апельсиновый кулер</strong></p><p>Аминокислоты с кофеином Optimum Nutrition Amino Energy (США) — порошок, вкус «апельсиновый кулер», 585 г: в порции 9 г — 5 г смеси 14 аминокислот и 100 мг кофеина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кому утром на тренировке нужны энергия и концентрация: кофеин поддерживает энергию</li><li>Тем, кому хватит бодрости как от чашки кофе: 100 мг — это 1,4 мг/кг при весе 70 кг, а результат улучшают 3–6 мг/кг</li><li>тем, кто пьёт его перед залом вместо кофе: банки хватает на 65 порций; 5 г смеси не замена протеину — сначала еда, белок в тарелке, вода и сон</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 9 г):</strong></p><ul><li>смесь аминокислот — 5 г: таурин, глутамин, аргинин, лейцин, бета-аланин, цитруллин, изолейцин, валин, тирозин, гистидин, лизин, фенилаланин, треонин, метионин</li><li>кофеин — 100 мг (из листьев чая и/или кофейных зёрен)</li><li>экстракты: зелёный чай — 50 мг, зелёный кофе — 10 мг</li><li>5 ккал, сахар 0 г; сукралоза; лецитин (подсолнечный и/или соевый), содержит сою</li><li>красители — E102, E110 и E129; они могут отрицательно влиять на активность и внимание детей</li></ul><p><strong>Свойства:</strong> Кофеин поддерживает энергию, а аминокислоты — восстановление мышц после тренировки.</p><p><strong>Как принимать:</strong> 2 мерные ложки (9 г) на 300–350 мл воды; 2/4/6 ложек — 100/200/300 мг кофеина. До 8 ложек (400 мг) в сутки. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Optimum Nutrition</li><li>Линейка: Amino Energy</li><li>Фасовка: 585 г</li><li>Количество порций: 65</li><li>Вкус: апельсиновый кулер</li><li>Форма выпуска: порошок</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -79965,7 +79965,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182245274" available="true">
+      <offer id="3182245274" available="false">
         <price>1630</price>
         <promo_price>1369</promo_price>
         <currencyId>UAH</currencyId>
@@ -79973,7 +79973,7 @@
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/2f81d5823b99aaee.jpg</picture>
         <vendor>Scitec Nutrition</vendor>
         <article>21241-02</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Аминокислоты EAA 7,2 г без сахара Scitec Nutrition EAA Xpress 400 г Розовый лимонад</name>
         <name_ua>Амінокислоти EAA 7,2 г без цукру Scitec Nutrition EAA Xpress 400 г Рожевий лимонад</name_ua>
         <description><![CDATA[<p><strong>Аминокислоты EAA 7,2 г без сахара Scitec Nutrition EAA Xpress 400 г Розовый лимонад</strong></p><p>Аминокислоты EAA Scitec Nutrition EAA Xpress (Венгрия) — 7160 мг незаменимых аминокислот в порции 10 г, 29 ккал, без сахара.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет все 9 EAA перед тренировкой в лёгком напитке</li><li>тем, кто на дефиците калорий: 29 ккал, 0 г сахара на порцию</li><li>тем, кому важна экономичность — 40 порций в банке</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 10 г):</strong></p><ul><li>L-лейцин — 1560 мг, L-изолейцин — 800 мг, L-валин — 1040 мг</li><li>L-лизин — 1200 мг, L-фенилаланин — 1000 мг, L-треонин — 600 мг</li><li>L-метионин — 400 мг, L-гистидин — 400 мг, L-триптофан — 160 мг</li><li>29 ккал, углеводы 0 г, сахара 0 г</li><li>подсластители: сукралоза, ацесульфам K</li></ul><p><strong>Особенности:</strong></p><ul><li>все 9 незаменимых аминокислот — 7160 мг на порцию</li><li>без сахара, лактозы и глютена</li><li>40 порций в банке</li></ul><p><strong>Как принимать:</strong> 10 г (¾ мерной ложки) на 400 мл воды за 15 минут до тренировки. В дни отдыха — 1 порция между приёмами пищи.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Scitec Nutrition</li><li>Линейка: EAA Xpress</li><li>Фасовка: 400 г</li><li>Количество порций: 40</li><li>Вкус: розовый лимонад</li><li>Форма выпуска: порошок для напитка</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -82050,8 +82050,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245361" available="false">
-        <price>1129</price>
-        <promo_price>948</promo_price>
+        <price>1131</price>
+        <promo_price>950</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7874620961_aminokisloty-eaa-s.jpg</picture>
@@ -87859,7 +87859,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4624914</categoryId>
         <picture>https://images.prom.ua/7684359184_perchatki-dlya-zala.jpg</picture>
-        <vendor>Power Play</vendor>
+        <vendor>PowerPlay</vendor>
         <article>20934-02</article>
         <stock_quantity>0</stock_quantity>
         <name>Перчатки для зала и фитнеса без пальцев PowerPlay 1953 Чёрные M</name>
@@ -89492,7 +89492,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7684371323_butylka-dlya-vody.jpg</picture>
-        <vendor>CASNO</vendor>
+        <vendor>Casno</vendor>
         <article>24886-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Бутылка для воды спортивная с крышкой на резьбе и петлёй Casno Sport KXN-1237 1,5 л Зелёный</name>
@@ -90142,7 +90142,7 @@
         <param name="Состояние">Новое</param>
         <param name="Тип">Спортивна пляшка</param>
       </offer>
-      <offer id="2342301" available="true">
+      <offer id="2342301" available="false">
         <price>1381</price>
         <promo_price>1160</promo_price>
         <currencyId>UAH</currencyId>
@@ -90150,7 +90150,7 @@
         <picture>https://images.prom.ua/7684371922_butylka-dlya-vody.jpg</picture>
         <vendor>Uzspace</vendor>
         <article>23423-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Бутылка для воды спортивная из тритана с крышкой на кнопке и ремешком UZSPACE Tamish Frosted 3038 1 л Чёрный</name>
         <name_ua>Пляшка для води спортивна з тритану з кришкою на кнопці та ремінцем UZSPACE Tamish Frosted 3038 1 л Чорний</name_ua>
         <description><![CDATA[<p><strong>Бутылка для воды спортивная из тритана с крышкой на кнопке и ремешком UZSPACE Tamish Frosted 3038 1 л</strong></p><p>Бутылка для воды спортивная UZSPACE Frosted 3038 — 1 л, корпус из тритана, автоматическая крышка на кнопке с пружиной и замком, ситечко и сменный нейлоновый ремешок.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто ставит литр воды на рабочий стол или берёт его на долгую тренировку: крышка на кнопке откидывается одним нажатием, и возиться с резьбой каждый раз не нужно</li><li>тем, кто следит, сколько выпил за день: 1 л в корпусе из тритана с делениями — две такие бутылки дают 2 л, и считать стаканы не приходится</li><li>тем, кто носит бутылку отдельно от сумки: высота 281 мм и диаметр 78 мм — сверьте с карманом рюкзака; в руке её несут за сменный нейлоновый ремешок, а замок поверх кнопки не даёт крышке открыться от случайного нажатия</li></ul><p><strong>Конструкция и материалы:</strong></p><ul><li>Корпус — тритан (Tritan Eastman) без BPA; уплотнитель — силикон</li><li>автоматическая крышка на кнопке с пружиной, поверх кнопки — замок</li><li>ситечко в комплекте, деления на корпусе</li><li>сменный нейлоновый ремешок</li><li>высота 281 мм, диаметр 78 мм; вес 0,28 кг</li></ul><p><strong>Особенности:</strong></p><ul><li>литровый объём с крышкой, которая открывается кнопкой</li></ul><p><strong>Свойства:</strong> От протекания бутылку защищают силиконовые уплотнители.</p><p><strong>Уход:</strong> Корпус выдерживает от −10 до +96 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: UZSPACE</li><li>Модель: UZSPACE Tamish Frosted 3038</li><li>Объём: 1 л</li><li>Цвет: бордовый, синий, зелёный, чёрный — выбор на странице товара</li><li>Материал корпуса: тритан</li><li>Размеры: высота 281 мм, диаметр 78 мм</li><li>Комплектация: бутылка, ситечко, ремешок</li></ul><p><em>Характеристики приведены по данным производителя и поставщика — сверяйте с маркировкой на упаковке.</em></p>]]></description>
@@ -90313,7 +90313,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684461995_kombucha-fermentirovannyj-gazirovannyj.jpg</picture>
         <picture>https://images.prom.ua/7888288994_kombucha-fermentirovannyj-gazirovannyj.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23818-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Комбуча ферментированный газированный напиток на культуре чайного гриба в банке TOM Томбуча 330 мл</name>
@@ -91155,7 +91155,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684463997_kombucha-fermentirovannyj-gazirovannyj.jpg</picture>
         <picture>https://images.prom.ua/7888288995_kombucha-fermentirovannyj-gazirovannyj.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23814-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Комбуча ферментированный газированный напиток на культуре чайного гриба в банке TOM Томбуча 330 мл Голубика</name>
@@ -91394,7 +91394,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684465041_kombucha-fermentirovannyj-gazirovannyj.jpg</picture>
         <picture>https://images.prom.ua/7888288996_kombucha-fermentirovannyj-gazirovannyj.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23813-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Комбуча ферментированный газированный напиток на культуре чайного гриба в банке TOM Томбуча 330 мл Манго</name>
@@ -91614,7 +91614,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684465056_kombucha-fermentirovannyj-gazirovannyj.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <article>23815-01</article>
         <stock_quantity>100</stock_quantity>
         <name>Комбуча ферментированный газированный напиток на культуре чайного гриба в банке TOM Томбуча 330 мл Классическая</name>
@@ -101273,15 +101273,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3230659511" available="false">
-        <price>1417</price>
-        <promo_price>1190</promo_price>
+      <offer id="3230659511" available="true">
+        <price>1259</price>
+        <promo_price>1057</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874613381_syvorotochnyj-protein-dlya.jpg</picture>
         <picture>https://images.prom.ua/7784764420_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>BioTech</vendor>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения BioTech 100% Pure Whey 400 г насыщенный шоколад</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення BioTech 100% Pure Whey 400 г насичений шоколад</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения BioTech 100% Pure Whey 400 г</strong></p><p>Сывороточный протеин BioTech USA 100% Pure Whey — венгерский сывороточный протеин из концентрата и изолята с добавленными BCAA, L-глютамином и L-аргинином: 22 г белка на порцию 28 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет классический сывороточный протеин с большим выбором десертных вкусов</li><li>кроссфитерам и тем, кто тренируется в зале, — как коктейль после тренировки или белковый перекус</li><li>Тем, кто следит за составом: без глютена, аспартама, пальмового масла и консервантов</li><li>100% Pure Whey как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>100% Pure Whey как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто впервые знакомится с 100% Pure Whey: банка 400 г (≈14 порций) — чтобы проверить вкус и переносимость</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 28 г (1 мерная ложка), вкус «бурбонская ваниль»:</strong></p><ul><li>белок — 22 г; 108 ккал</li><li>углеводы — 1,4 г</li><li>BCAA — 4,6 г на порцию</li><li>концентрат и изолят сыворотки, добавлены L-глютамин, L-аргинин, BCAA</li><li>фермент бромелайн; подсластитель — сукралоза или стевия в зависимости от вкуса</li></ul><p><strong>Особенности:</strong></p><ul><li>78% белка в продукте</li><li>без глютена по нормам ЕС</li></ul><p><strong>Как принимать:</strong> 1 порцию (28 г, 1 мерная ложка) смешать с 200–300 мл воды или молока. После тренировки или как белковый перекус в течение дня.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: 100% Pure Whey</li><li>Фасовка: 400 г</li><li>Количество порций: ≈14</li><li>Вкусы в группе: соленая карамель, банан, ваниль, карамель, печенье с кремом, печенье, малина, шоколад, насыщенный шоколад, шоколад-арахис, фундук</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -102423,8 +102423,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230671170" available="true">
-        <price>603</price>
-        <promo_price>506</promo_price>
+        <price>521</price>
+        <promo_price>437</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7784789248_kreatin-monogidrat-poroshok.jpg</picture>
@@ -102450,8 +102450,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230671171" available="true">
-        <price>603</price>
-        <promo_price>506</promo_price>
+        <price>521</price>
+        <promo_price>437</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7784789249_kreatin-monogidrat-poroshok.jpg</picture>
@@ -102477,8 +102477,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230671172" available="true">
-        <price>603</price>
-        <promo_price>506</promo_price>
+        <price>521</price>
+        <promo_price>437</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7874064120_kreatin-monogidrat-poroshok.jpg</picture>
@@ -102504,8 +102504,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230671173" available="true">
-        <price>585</price>
-        <promo_price>491</promo_price>
+        <price>521</price>
+        <promo_price>437</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7895527313_kreatin-monogidrat-poroshok.jpg</picture>
@@ -102795,8 +102795,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230675678" available="true">
-        <price>459</price>
-        <promo_price>385</promo_price>
+        <price>447</price>
+        <promo_price>375</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7784805544_kollagen-morskoj-tipa.jpg</picture>
@@ -103105,7 +103105,7 @@
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876093520_vitaminy-dlya-podrostkov.jpg</picture>
         <picture>https://images.prom.ua/7886011371_vitaminy-dlya-podrostkov.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Витамины для подростков с метилфолатом и метилкобаламином для иммунитета и кожи NaturesPlus Power Teen 90 таблеток</name>
         <name_ua>Вітаміни для підлітків з метилфолатом і метилкобаламіном для імунітету і шкіри NaturesPlus Power Teen 90 таблеток</name_ua>
@@ -103763,15 +103763,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3235097215" available="true">
-        <price>579</price>
-        <promo_price>486</promo_price>
+      <offer id="3235097215" available="false">
+        <price>661</price>
+        <promo_price>555</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017047_l-arginin-poroshok-3000.jpg</picture>
         <picture>https://images.prom.ua/7891367245_l-arginin-poroshok-3000.jpg</picture>
         <vendor>OstroVit</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>L-аргинин порошок 3000 мг на порцию OstroVit Arginine 210 г</name>
         <name_ua>L-аргінін порошок 3000 мг на порцію OstroVit Arginine 210 г</name_ua>
         <description><![CDATA[<p><strong>L-аргинин порошок 3000 мг на порцию OstroVit Arginine 210 г</strong></p><p>L-аргинин порошок OstroVit Arginine со вкусом: 3000 мг L-аргинина на порцию 5,45 г, в банке 210 г ≈38 порций, вкусы апельсин и лимон.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кому не нравится чистый аргинин: у этой версии есть ароматизатор и подсластители, хотя производитель предупреждает о горьковатом вкусе</li><li>тем, кто следит за сахаром: без добавленного сахара, подслащено сукралозой и ацесульфамом K; продукт веганский</li><li>тем, кто пьет добавки не каждый день: 210 г хватает на ≈38 порций, растворять в 200 мл воды или сока</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 5,45 г):</strong></p><ul><li>L-аргинин — 3000 мг</li><li>Лимонная кислота, ароматизаторы, сукралоза, ацесульфам K</li><li>Вкусы: апельсин, лимон — выбор на странице товара; состав одинаковый</li></ul><p><strong>Особенности:</strong></p><ul><li>3 г L-аргинина на порцию</li><li>Без добавленного сахара, с подсластителями</li><li>210 г = 38 порций</li></ul><p><strong>Свойства:</strong> Источник L-аргинина без добавленного сахара, с лабораторным контролем тяжелых металлов.</p><p><strong>Как принимать:</strong> 5,45 г (порцию отмерьте по инструкции на упаковке) растворить в 200 мл воды или сока; в дни тренировок — 1 порция за 30 мин до тренировки. Не превышать рекомендуемую дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: OstroVit</li><li>Линейка: Arginine</li><li>Фасовка: 210 г</li><li>Количество порций: ≈38</li><li>Вкусы: Апельсин, Лимон — выбор на странице товара</li><li>Форма выпуска: порошок</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -103818,8 +103818,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097217" available="true">
-        <price>592</price>
-        <promo_price>497</promo_price>
+        <price>579</price>
+        <promo_price>486</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017049_arginin-alfa-ketoglutarat-aakg.jpg</picture>
@@ -103871,8 +103871,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097219" available="true">
-        <price>592</price>
-        <promo_price>497</promo_price>
+        <price>579</price>
+        <promo_price>486</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875633343_arginin-alfa-ketoglutarat-aakg.jpg</picture>
@@ -104291,7 +104291,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017128_arahisovaya-pasta-tom.jpg</picture>
         <picture>https://images.prom.ua/7895498468_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Арахисовая паста TOM 500 г</name>
         <name_ua>Арахісова паста TOM 500 г</name_ua>
@@ -104314,7 +104314,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017131_arahisovaya-pasta-tom.jpg</picture>
         <picture>https://images.prom.ua/7895498469_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Арахисовая паста TOM 500 г Кранч</name>
         <name_ua>Арахісова паста TOM 500 г Кранч</name_ua>
@@ -104337,7 +104337,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017132_arahisovaya-pasta-tom.jpg</picture>
         <picture>https://images.prom.ua/7888123897_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Арахисовая паста TOM 500 г Кранч с финиками и белым шоколадом</name>
         <name_ua>Арахісова паста TOM 500 г Кранч з фініками та білим шоколадом</name_ua>
@@ -104360,7 +104360,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017134_arahisovaya-pasta-tom.jpg</picture>
         <picture>https://images.prom.ua/7895498470_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Арахисовая паста TOM 500 г С черным шоколадом</name>
         <name_ua>Арахісова паста TOM 500 г З чорним шоколадом</name_ua>
@@ -104382,7 +104382,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017136_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Арахисовая паста TOM 500 г С черным шоколадом и вишней</name>
         <name_ua>Арахісова паста TOM 500 г З чорним шоколадом та вишнею</name_ua>
@@ -104404,7 +104404,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017138_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Арахисовая паста TOM 500 г Кранч с черным шоколадом и солью</name>
         <name_ua>Арахісова паста TOM 500 г Кранч з чорним шоколадом та сіллю</name_ua>
@@ -104426,7 +104426,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017140_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Арахисовая паста TOM 1 кг</name>
         <name_ua>Арахісова паста TOM 1 кг</name_ua>
@@ -104448,7 +104448,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017143_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Арахисовая паста TOM 1 кг Кранч</name>
         <name_ua>Арахісова паста TOM 1 кг Кранч</name_ua>
@@ -104470,7 +104470,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017146_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Арахисовая паста TOM 1 кг Кранч с финиками и белым шоколадом</name>
         <name_ua>Арахісова паста TOM 1 кг Кранч з фініками та білим шоколадом</name_ua>
@@ -104492,7 +104492,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017218_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Арахисовая паста TOM 1 кг С черным шоколадом</name>
         <name_ua>Арахісова паста TOM 1 кг З чорним шоколадом</name_ua>
@@ -104514,7 +104514,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017219_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Арахисовая паста TOM 1 кг Кранч с черным шоколадом и солью</name>
         <name_ua>Арахісова паста TOM 1 кг Кранч з чорним шоколадом та сіллю</name_ua>
@@ -104536,7 +104536,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017221_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Арахисовая паста TOM 1 кг С черным шоколадом и вишней</name>
         <name_ua>Арахісова паста TOM 1 кг З чорним шоколадом та вишнею</name_ua>
@@ -106602,8 +106602,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097328" available="true">
-        <price>425</price>
-        <promo_price>357</promo_price>
+        <price>417</price>
+        <promo_price>350</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017876_l-teanin-200-mg.jpg</picture>
@@ -107104,8 +107104,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097348" available="true">
-        <price>425</price>
-        <promo_price>357</promo_price>
+        <price>417</price>
+        <promo_price>350</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875657965_vitamin-d3-.jpg</picture>
@@ -107385,7 +107385,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3235097359" available="true">
+      <offer id="3235097359" available="false">
         <price>597</price>
         <promo_price>501</promo_price>
         <currencyId>UAH</currencyId>
@@ -107393,7 +107393,7 @@
         <picture>https://images.prom.ua/7875632989_multivitaminy-ostrovit-vit-and-min.jpg</picture>
         <picture>https://images.prom.ua/7886006883_multivitaminy-ostrovit-vit-and-min.jpg</picture>
         <vendor>OstroVit</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Мультивитамины OstroVit Vit&amp;Min Forte 90 таблеток</name>
         <name_ua>Мультивітаміни OstroVit Vit&amp;Min Forte 90 таблеток</name_ua>
         <description><![CDATA[<p><strong>Мультивитамины OstroVit Vit&Min Forte 90 таблеток</strong></p><p>Мультивитамины OstroVit Vit&Min Forte — витаминно-минеральный комплекс в таблетках из линейки «professional vitamins line», в банках на 90 и 120 таблеток.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет держать под рукой базовый комплекс витаминов и минералов на период плотных тренировок или загруженного графика</li><li>тем, кто уже знает OstroVit и выбирает продукты бренда</li><li>тем, кто покупает надолго: Vit&Min Forte есть в двух фасовках — 90 и 120 таблеток</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав:</strong></p><ul><li>Витамины и минералы — полный перечень и дозы указаны на упаковке</li></ul><p><strong>Особенности:</strong></p><ul><li>Две фасовки: 90 и 120 таблеток</li><li>Линейка OstroVit «professional vitamins line»</li></ul><p><strong>Как принимать:</strong> Согласно инструкции на упаковке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: OstroVit</li><li>Линейка: Vit&Min Forte</li><li>Фасовка: 90 таблеток</li><li>Форма выпуска: таблетки</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -107999,7 +107999,7 @@
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794018213_arahisovaya-pasta-tom.jpg</picture>
         <picture>https://images.prom.ua/7887710682_arahisovaya-pasta-tom.jpg</picture>
-        <vendor>TOM</vendor>
+        <vendor>ТОМ</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Арахисовая паста TOM Protein Power 1 кг С протеином</name>
         <name_ua>Арахісова паста TOM Protein Power 1 кг З протеїном</name_ua>
@@ -109493,8 +109493,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3236065135" available="true">
-        <price>630</price>
-        <promo_price>529</promo_price>
+        <price>608</price>
+        <promo_price>510</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875677058_cla-konyugirovannaya-linolevaya.jpg</picture>
@@ -109634,15 +109634,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3237539490" available="true">
-        <price>1258</price>
-        <promo_price>1056</promo_price>
+      <offer id="3237539490" available="false">
+        <price>1497</price>
+        <promo_price>1257</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874584529_veganskij-protein-dlya.jpg</picture>
         <picture>https://images.prom.ua/7800258940_veganskij-protein-dlya.jpg</picture>
         <vendor>BioTech</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Веганский протеин для роста мышц BioTech Vegan Protein 500 г без вкуса</name>
         <name_ua>Веганський протеїн для росту м'язів BioTech Vegan Protein 500 г без смаку</name_ua>
         <description><![CDATA[<p><strong>Веганский протеин для роста мышц BioTech Vegan Protein 500 г</strong></p><p>Веганский протеин BioTech USA Vegan Protein — растительный протеин из гороха и риса с суперфудами (киноа, годжи, асаи): 19 г белка на порцию 25 г, без молочного белка.</p><p><strong>Кому подойдёт:</strong></p><ul><li>веганам и вегетарианцам, которые тренируются и добирают белок без продуктов животного происхождения</li><li>тем, кто не переносит лактозу или молочные белки</li><li>тем, кто хочет протеин без сахара: менее 0,5 г на порцию</li><li>Vegan Protein как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>Vegan Protein как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто впервые знакомится с Vegan Protein: банка 500 г (20 порций) — чтобы проверить вкус и переносимость</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 25 г (≈3 ровные столовые ложки):</strong></p><ul><li>белок — 19 г; 106 ккал</li><li>углеводы — 3,3 г, из них сахара — менее 0,5 г; клетчатка — 0,8 г</li><li>жиры — 2 г</li><li>L-глютамин — 1390 мг, L-аргинин — 650 мг</li><li>изолят горохового белка 39%, рисовый белок 32%, мука киноа, порошок ягод годжи и асаи</li></ul><p><strong>Особенности:</strong></p><ul><li>горох + рис — взаимодополняющий аминокислотный профиль</li><li>без лактозы, глютена, консервантов и искусственных красителей</li></ul><p><strong>Как принимать:</strong> 1 порцию (25 г) смешать с 250 мл воды в шейкере. В дни тренировок — сразу после тренировки, в дни отдыха — днём между приёмами пищи.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: растительный протеин</li><li>Линейка: Vegan Protein</li><li>Фасовка: 500 г</li><li>Количество порций: 20</li><li>Вкусы в группе: шоколад, ваниль, фундук, лесные ягоды, банан, без вкуса</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -110388,8 +110388,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539516" available="true">
-        <price>106</price>
-        <promo_price>89</promo_price>
+        <price>109</price>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581236_syvorotochnyj-protein-dlya.jpg</picture>
@@ -110416,8 +110416,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539517" available="true">
-        <price>106</price>
-        <promo_price>89</promo_price>
+        <price>109</price>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581237_syvorotochnyj-protein-dlya.jpg</picture>
@@ -110444,8 +110444,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539518" available="true">
-        <price>106</price>
-        <promo_price>89</promo_price>
+        <price>109</price>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581925_syvorotochnyj-protein-dlya.jpg</picture>
@@ -110472,8 +110472,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539520" available="true">
-        <price>106</price>
-        <promo_price>89</promo_price>
+        <price>109</price>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581927_syvorotochnyj-protein-dlya.jpg</picture>
@@ -110500,8 +110500,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539521" available="true">
-        <price>106</price>
-        <promo_price>89</promo_price>
+        <price>109</price>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875675852_syvorotochnyj-protein-dlya.jpg</picture>
@@ -110527,8 +110527,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539522" available="true">
-        <price>106</price>
-        <promo_price>89</promo_price>
+        <price>109</price>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875676299_syvorotochnyj-protein-dlya.jpg</picture>
@@ -110856,15 +110856,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3238779344" available="true">
-        <price>81</price>
-        <promo_price>68</promo_price>
+      <offer id="3238779344" available="false">
+        <price>97</price>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7804143261_proteinovyj-batonchik-27.jpg</picture>
         <picture>https://images.prom.ua/7887709632_proteinovyj-batonchik-27.jpg</picture>
         <vendor>Power Pro</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Протеиновый батончик 27% белка с начинкой без добавленного сахара для перекуса Power Pro Filled Bar 50 г Фисташка-малина</name>
         <name_ua>Протеїновий батончик 27% білка з начинкою без доданого цукру для перекусу Power Pro Filled Bar 50 г Фісташка-малина</name_ua>
         <description><![CDATA[<p><strong>Протеиновый батончик 27% белка с начинкой без добавленного сахара для перекуса Power Pro Filled Bar 50 г</strong></p><p>Протеиновый батончик Power Pro Filled Bar (Украина) весит 50 г, внутри мягкая начинка, сверху глазурь. На упаковке написано «27% PROTEIN» и стоит штамп «NO ADDED SUGAR» (без добавленного сахара).</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кому нужен перекус после тренировки или в дороге: батончик 50 г помещается в карман сумки, а белок в нём из концентрата сывороточного белка и молочного белка</li><li>тем, кто ищет замену сладкому к чаю: начинка и глазурь делают батончик похожим на десерт.</li><li>Тем, кто считает белок за день: 27% от 50 г дают ≈13,5 г белка в батончике.</li><li>тем, кто любит выбирать вкус: шоколадный трюфель, пуар бель (груша), шоколад-ваниль, дубайская фисташка, фисташка-малина, пломбир-смородина — выбор на странице товара</li></ul><p><strong>Состав:</strong></p><ul><li>Белок — 27% (на упаковке), ≈13,5 г в батончике 50 г</li><li>Источник белка — концентрат сывороточного белка и молочный белок</li><li>мягкая начинка и глазурь; есть углеводы и пищевые волокна</li><li>штамп «NO ADDED SUGAR» на упаковке; подсластители — по этикетке</li></ul><p><strong>Особенности:</strong></p><ul><li>шесть вкусов с начинкой в одной линейке</li><li>белковая основа из сыворотки и молока</li><li>50 г — одна порция на перекус</li></ul><p><strong>Как принимать:</strong> Согласно инструкции на упаковке. Удобно съесть после тренировки, в дороге или между приёмами пищи.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Power Pro</li><li>Линейка: Filled Protein Bar 27%</li><li>Вес: 50 г</li><li>Вкусы: шоколадный трюфель, пуар бель, шоколад-ваниль, дубайская фисташка, фисташка-малина, пломбир-смородина — выбор на странице товара</li><li>Форма выпуска: батончик</li><li>Страна производителя: Украина</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -111829,7 +111829,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876093519_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для детей от 2 лет NaturesPlus Animal Parade Children's Multivitamin 180 жевательных таблеток Вишня</name>
         <name_ua>Вітаміни для дітей від 2 років NaturesPlus Animal Parade Children's Multivitamin 180 жувальних таблеток Вишня</name_ua>
@@ -111855,7 +111855,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876093517_vitaminy-dlya-detej.jpg</picture>
-        <vendor>Nature's Plus</vendor>
+        <vendor>NaturesPlus</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Витамины для детей от 2 лет для иммунитета NaturesPlus Animal Parade Gold 60 жевательных таблеток Вишня</name>
         <name_ua>Вітаміни для дітей від 2 років для імунітету NaturesPlus Animal Parade Gold 60 жувальних таблеток Вишня</name_ua>
@@ -112822,9 +112822,9 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3242448557" available="true">
-        <price>1205</price>
-        <promo_price>1012</promo_price>
+      <offer id="3242448557" available="false">
+        <price>1434</price>
+        <promo_price>1204</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874616715_syvorotochnyj-protein-dlya.jpg</picture>
@@ -112833,7 +112833,7 @@
         <picture>https://images.prom.ua/7874064098_syvorotochnyj-protein-dlya.jpg</picture>
         <picture>https://images.prom.ua/7874064099_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>Scitec Nutrition</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения Scitec Nutrition 100% Whey Protein Professional 400 г шоколад</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення Scitec Nutrition 100% Whey Protein Professional 400 г шоколад</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения Scitec Nutrition 100% Whey Protein Professional 400 г</strong></p><p>Сывороточный протеин Scitec Nutrition 100% Whey Protein Professional — венгерский сывороточный протеин из концентрата и изолята сыворотки с добавленными аминокислотами и пищеварительными ферментами; 22 г белка на порцию 30 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто тренируется 3–5 раз в неделю и хочет стабильный источник белка после силовой тренировки или кроссфит-комплекса</li><li>тем, кому тяжело переносить «тяжёлые» коктейли: в формуле есть ферменты бромелайн и папаин</li><li>в период набора мышечной массы, а также на дефиците калорий при похудении — чтобы добрать белок, не добавляя много углеводов (в порции 2,5 г)</li><li>100% Whey Protein Professional как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>100% Whey Protein Professional как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 30 г (¾ мерной ложки):</strong></p><ul><li>энергетическая ценность — 114 ккал</li><li>белок — 22 г</li><li>углеводы — 2,5 г, из них сахара — 1,8 г</li><li>жиры — 1,8 г, из них насыщенные — 1,0 г</li><li>таурин — ≈990 мг, L-аргинин — ≈510 мг, L-глютамин — ≈510 мг, L-лейцин — ≈90 мг</li><li>ферменты бромелайн и папаин</li><li>во вкусовых версиях — подсластители ацесульфам K и сукралоза</li></ul><p>Таблица пищевой ценности на сайте Scitec приведена для линейки в целом, без привязки ко вкусу; у других вкусов значения могут отличаться.</p><p><strong>Особенности:</strong></p><ul><li>100% белка — из сыворотки (концентрат + изолят)</li><li>во вкусе лимонный чизкейк есть обезжиренный творог (кварк) и йогуртовый порошок</li><li>во вкусе ваниль с ягодами есть красители кармуазин и бриллиантовый голубой FCF; кармуазин может отрицательно влиять на активность и внимание детей</li></ul><p><strong>Как принимать:</strong> 1 порцию (30 г, ¾ мерной ложки) смешать с 250 мл воды, молока или другой жидкости. В тренировочные дни — после тренировки, в дни отдыха — в любое время.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Scitec Nutrition (Скайтек)</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: 100% Whey Protein Professional</li><li>Фасовка: 400 г</li><li>Количество порций: ≈13</li><li>Вкусы: без вкуса, лимонный чизкейк, ваниль с ягодами, киви-банан — выбор на странице товара</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -114992,14 +114992,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3242448645" available="true">
+      <offer id="3242448645" available="false">
         <price>597</price>
         <promo_price>501</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809298_vitamin-c-s.jpg</picture>
         <vendor>GymBeam</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витамин C с цинком в таблетках для кожи GymBeam Vitamin C + Zinc 120 таблеток</name>
         <name_ua>Вітамін C з цинком у таблетках для шкіри GymBeam Vitamin C + Zinc 120 таблеток</name_ua>
         <description><![CDATA[<p><strong>Витамин C с цинком в таблетках для кожи GymBeam Vitamin C + Zinc 120 таблеток</strong></p><p>GymBeam Vitamin C + Zinc — обычные (не шипучие и не жевательные) таблетки: 500 мг витамина C (L-аскорбиновая кислота) и 15 мг цинка (глюконат) в одной таблетке. Одна таблетка в день.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто следит за кожей и мало ест свежих овощей и фруктов: витамин C способствует нормальному образованию коллагена для функции кожи, цинк — нормальному состоянию кожи.</li><li>Тем, кто хочет иммунную пару в одной таблетке: витамин C и цинк способствуют нормальной работе иммунной системы. Простуду таблетка не отменяет — при болезни решения принимает специалист.</li><li>Тем, кто много тренируется и устаёт: витамин C способствует снижению усталости и защите клеток от окислительного стресса.</li><li>Тем, кто хочет простой состав и длинный курс: кроме активных веществ только стеарат магния, 120 таблеток — на 120 дней.</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 1 таблетка):</strong></p><ul><li>Витамин C (L-аскорбиновая кислота) — 500 мг</li><li>Цинк (глюконат) — 15 мг</li><li>Прочие ингредиенты: стеарат магния</li></ul><p><strong>Особенности:</strong></p><ul><li>500 мг витамина C и 15 мг цинка в одной таблетке</li><li>Короткий состав без подсластителей и ароматизаторов</li><li>Банка на 4 месяца при 1 таблетке в день</li></ul><p><strong>Свойства:</strong> Поддержка иммунитета, защита клеток от окислительного стресса, образование коллагена, снижение усталости, нормальное состояние кожи, волос и ногтей.</p><p><strong>Как принимать:</strong> 1 таблетка в день.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: GymBeam</li><li>Линейка: Vitamin C + Zinc</li><li>Фасовка: 120 таблеток</li><li>Количество порций: 120</li><li>Форма выпуска: таблетки</li><li>Страна производителя: Германия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -116095,8 +116095,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448693" available="true">
-        <price>65</price>
-        <promo_price>54</promo_price>
+        <price>66</price>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7814809851_l-karnitin-l-carnitine-shot.jpg</picture>
@@ -116717,15 +116717,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3243728642" available="true">
-        <price>2311</price>
-        <promo_price>1941</promo_price>
+      <offer id="3243728642" available="false">
+        <price>2579</price>
+        <promo_price>2166</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7817431132_syvorotochnyj-protein-dlya.jpg</picture>
         <picture>https://images.prom.ua/7886022668_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>Mutant</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения Mutant Whey 908 г Печенье с кремом</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення Mutant Whey 908 г Печиво з кремом</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения Mutant Whey 908 г Печенье с кремом</strong></p><p>Mutant Whey New Formula — сывороточный протеин из Канады на основе четырёх видов сыворотки: 22 г белка в порции 36 г. Банка 908 г — 25 порций, вкус печенье с кремом.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто тренируется на рост мышц: 22 г белка из концентрата, изолята, гидролизата и фосфолипидов сыворотки помогают наращивать мышечную массу и ускоряют восстановление.</li><li>Тем, кто худеет: коктейль надолго утоляет голод, помогает сохранить мышцы на дефиците калорий и заменяет сладкий перекус. Протеин для похудения со вкусом печенья с кремом и 3 г сахара в порции.</li><li>Тем, кто набирает массу: каждый из 1–3 коктейлей в день добавляет 22 г белка и 140 ккал между основными приёмами пищи.</li><li>Тем, кому важен проверенный состав: протеин протестирован в лаборатории и сертифицирован Informed Choice; банки хватает на 25 дней при одной порции в день.</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 36 г — 1 мерная ложка):</strong></p><ul><li>Энергетическая ценность — 140 ккал</li><li>Белок — 22 г</li><li>Жиры — 2,5 г, из них насыщенные 1,5 г, трансжиры 0 г</li><li>Сахар — 3 г, клетчатка — менее 1 г</li><li>Холестерин — 75 мг</li><li>Натрий — 130 мг</li><li>Ингредиенты: смесь 4 видов сывороточного протеина (концентрат, концентрат фосфолипидов сыворотки, изолят, гидролизат; из молока), МСТ (мальтодекстрин, кокосовое масло), гуаровая камедь, натуральные и искусственные ароматизаторы, лецитин (подсолнечник/соя), соль, подсластители (сукралоза, ацесульфам калия, экстракт листьев стевии), диоксид кремния, цитрат калия, корица, ферменты (лактаза, протеаза)</li><li>Содержит молоко, сою, кокос. Без аспартама</li></ul><p><strong>Особенности:</strong></p><ul><li>Четыре вида сыворотки в формуле, включая гидролизат и концентрат фосфолипидов</li><li>Ферменты лактаза и протеаза прямо в порошке</li><li>Сертификат Informed Choice; подсластители — сукралоза, ацесульфам калия и стевия, без аспартама</li></ul><p><strong>Свойства:</strong> Mutant Whey поддерживает азотистый баланс, помогает наращивать мышечную массу и ускоряет восстановление после тренировок. Белок способствует росту и сохранению мышечной массы. Весь белок в формуле — из сыворотки, порошок легко размешивается, а гурманский вкус печенья с кремом превращает коктейль в десерт.</p><p><strong>Как принимать:</strong> 1 мерную ложку (36 г) смешайте с 250–500 мл холодной воды. Принимайте 1–3 порции в день по необходимости. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Mutant</li><li>Линейка: Mutant Whey (New Formula)</li><li>Вид протеина: сывороточный — концентрат, изолят, гидролизат, концентрат фосфолипидов сыворотки</li><li>Фасовка: 908 г (2 lb)</li><li>Количество порций: 25</li><li>Вкус: печенье с кремом</li><li>Форма выпуска: порошок</li><li>Страна производителя: Канада</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -119833,8 +119833,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3260548443" available="true">
-        <price>602</price>
-        <promo_price>505</promo_price>
+        <price>611</price>
+        <promo_price>513</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7855815255_eritritol-erythritol-zamenitel.jpg</picture>
@@ -119881,15 +119881,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3260548445" available="true">
-        <price>1312</price>
-        <promo_price>1102</promo_price>
+      <offer id="3260548445" available="false">
+        <price>1561</price>
+        <promo_price>1311</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876100065_kvertsetin-digidrat-s.jpg</picture>
         <picture>https://images.prom.ua/7886011630_kvertsetin-digidrat-s.jpg</picture>
         <vendor>Solaray</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Кверцетин дигидрат с витамином C и бромелайном для иммунитета Solaray Mega Quercetin 600 mg 60 веганских капсул</name>
         <name_ua>Кверцетин дигідрат з вітаміном C і бромелайном для імунітету Solaray Mega Quercetin 600 mg 60 веганських капсул</name_ua>
         <description><![CDATA[<p><strong>Кверцетин дигидрат с витамином C и бромелайном для иммунитета Solaray Mega Quercetin 600 mg 60 веганских капсул</strong></p><p>Solaray Mega Quercetin 600 mg — кверцетин дигидрат с витамином C, биофлавоноидами и бромелайном в веганских капсулах. В одной капсуле 600 мг кверцетина и 125 мг витамина C. Произведено в США, в Огдене (штат Юта).</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто хочет поддержать иммунитет: кверцетин вместе с витамином C (125 мг в капсуле) поддерживает иммунную систему.</li><li>Тем, кто хочет поддержать здоровье пазух носа: формула Sinus Support создана именно для этого.</li><li>Тем, кто ищет антиоксидантную поддержку: кверцетин, гесперидин, рутин и витамин C действуют в синергии.</li><li>Веганам: растительные капсулы с отметкой Vegan, при 2 капсулах в день банки хватает на 30 дней.</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 1 капсула):</strong></p><ul><li>Кверцетин дигидрат — 600 мг</li><li>Витамин C (аскорбиновая кислота) — 125 мг (139% суточной нормы)</li><li>Бромелайн — 50 мг</li><li>Концентрат биофлавоноидов — 20 мг</li><li>Концентрат гесперидина — 20 мг</li><li>Концентрат рутина — 20 мг</li><li>Прочие ингредиенты: капсула из растительной целлюлозы, мальтодекстрин (из не-ГМО кукурузы), стеарат магния, диоксид кремния</li></ul><p><strong>Особенности:</strong></p><ul><li>Высокая порция — 600 мг кверцетина в одной капсуле.</li><li>Биофлавоноиды, гесперидин, рутин и бромелайн дополняют кверцетин в одной формуле.</li><li>Отметка Lab Verified.</li></ul><p><strong>Свойства:</strong> Кверцетин с витамином C дают синергичную антиоксидантную поддержку. Комплекс поддерживает иммунную систему и здоровье пазух носа, а витамин C способствует нормальной работе иммунитета.</p><p><strong>Как принимать:</strong> По 1 капсуле 2 раза в день во время еды или со стаканом воды. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Solaray</li><li>Линейка: Mega Quercetin 600 mg</li><li>Фасовка: 60 капсул</li><li>Количество порций: 60</li><li>Форма выпуска: веганские капсулы</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -120012,8 +120012,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3260548450" available="true">
-        <price>1053</price>
-        <promo_price>884</promo_price>
+        <price>1025</price>
+        <promo_price>861</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7855815271_multivitaminy-50-dlya.jpg</picture>
@@ -121137,14 +121137,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3265942502" available="false">
-        <price>5402</price>
-        <promo_price>4537</promo_price>
+      <offer id="3265942502" available="true">
+        <price>4708</price>
+        <promo_price>3954</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7867153245_syvorotochnyj-protein-dlya.jpg</picture>
         <vendor>USN</vendor>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>Сывороточный протеин для роста мышц и похудения USN Blue Lab 100% Whey 2 кг печенье с кремом</name>
         <name_ua>Сироватковий протеїн для росту м'язів і схуднення USN Blue Lab 100% Whey 2 кг печиво з кремом</name_ua>
         <description><![CDATA[<p><strong>Сывороточный протеин для роста мышц и похудения USN Blue Lab 100% Whey 2 кг</strong></p><p>Сывороточный протеин USN Blue Lab 100% Whey — сывороточный протеин из трёх форм сывороточного белка с добавленной pH-стабильной лактазой: 24 г белка на мерную ложку 34 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет насыщенный десертный вкус и готов к чуть большей калорийности (132 ккал на порцию)</li><li>атлетам с высокой потребностью в белке: производитель допускает 1–5 порций в день в зависимости от цели</li><li>тем, кому от молочного бывает некомфортно: в составе фермент Tolerase® L</li><li>Blue Lab 100% Whey как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>Blue Lab 100% Whey как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто пьёт протеин ежедневно: 2 кг Blue Lab 100% Whey — это 58 порций, надолго без повторных заказов</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 34 г (1 мерная ложка), вкус «печенье с кремом»:</strong></p><ul><li>белок — 24 г; 132 ккал</li><li>углеводы — 3 г, из них сахара — 2,1 г; клетчатка — 1,3 г</li><li>жиры — 2 г</li><li>L-лейцин — 2,8 г, L-изолейцин — 1,7 г, L-валин — 1,6 г, глютамин — 4,6 г</li><li>белковая смесь: концентрат, изолят и гидролизат сыворотки</li><li>лактаза Tolerase® L, подсластитель сукралоза</li></ul><p><strong>Особенности:</strong></p><ul><li>три формы сывороточного белка</li><li>добавлена лактаза</li></ul><p><strong>Как принимать:</strong> 1 порцию (1 мерная ложка, 34 г) смешать со 150–200 мл холодной воды, встряхивать 30 секунд, дать постоять 60 секунд и ещё раз взболтать. 1–5 порций в день в зависимости от цели и потребности в белке.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: USN</li><li>Вид протеина: сывороточный протеин (протеин whey)</li><li>Линейка: Blue Lab 100% Whey</li><li>Фасовка: 2 кг</li><li>Количество порций: 58</li><li>Вкусы в группе: тропический, клубника, шоколад, карамель, банан</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Великобритания</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -122620,15 +122620,15 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3277279231" available="true">
-        <price>4324</price>
-        <promo_price>3632</promo_price>
+      <offer id="3277279231" available="false">
+        <price>4961</price>
+        <promo_price>4167</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016104_kompleksnyj-protein-dlya.jpg</picture>
         <picture>https://images.prom.ua/7882135537_kompleksnyj-protein-dlya.jpg</picture>
         <vendor>BioTech</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Комплексный протеин для роста мышц и похудения BioTech Protein Power 4 кг белый шоколад</name>
         <name_ua>Комплексний протеїн для росту м'язів і схуднення BioTech Protein Power 4 кг білий шоколад</name_ua>
         <description><![CDATA[<p><strong>Комплексный протеин для роста мышц и похудения BioTech Protein Power 4 кг</strong></p><p>Комплексный протеин BioTech USA Protein Power — комплексный протеин из соевого, сывороточного белка и казеината с добавленным креатином: 26 г белка и 1500 мг креатина на порцию 30 г.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто хочет протеин и креатин в одной банке и не хочет покупать их отдельно</li><li>для силовых тренировок и кроссфита, где важны короткие интенсивные усилия</li><li>тем, кому нужен белок с разной скоростью усвоения: сыворотка + казеин + соя</li><li>Protein Power как протеин для набора массы — дополнительный белок между приёмами пищи при профиците калорий</li><li>Protein Power как протеин для похудения: белковый коктейль надолго утоляет голод, помогает сохранить мышцы при дефиците калорий и может заменить сладкий перекус, а на переваривание белка организм тратит больше энергии, чем на углеводы и жиры. Протеин помогает выдержать дефицит калорий и контролировать аппетит</li><li>тем, кто пьёт протеин ежедневно: 4 кг Protein Power — это 133 порций, надолго без повторных заказов</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав на порцию 30 г (1 мерная ложка с горкой):</strong></p><ul><li>белок — 26 г; 113 ккал</li><li>углеводы — 1,1 г</li><li>жиры — 0,5 г</li><li>креатин — 1500 мг (из 1706 мг микронизированного моногидрата)</li><li>белковая смесь: изолят соевого белка, концентрат сывороточного белка, казеинат кальция</li><li>подсластители сукралоза и ацесульфам K</li></ul><p><strong>Особенности:</strong></p><ul><li>креатин моногидрат в составе каждой порции</li><li>три источника белка</li></ul><p><strong>Как принимать:</strong> 1 порцию (1 мерная ложка с горкой = 3 столовые ложки = 30 г) смешать с 300–350 мл воды, два раза в день. В дни тренировок — 1 порция в течение 45 минут после тренировки и 1 между приёмами пищи; в дни отдыха — утром и вечером.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: BioTech USA (Биотеч)</li><li>Вид протеина: комплексный протеин (смесь белков)</li><li>Линейка: Protein Power</li><li>Фасовка: 4 кг</li><li>Количество порций: 133</li><li>Вкусы в группе: ваниль, шоколад, банан и клубника</li><li>Форма выпуска: порошок для приготовления коктейля</li><li>Страна производителя: Венгрия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав указан по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -123793,14 +123793,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3291634768" available="false">
-        <price>665</price>
-        <promo_price>558</promo_price>
+      <offer id="3291634768" available="true">
+        <price>583</price>
+        <promo_price>489</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/7926446304_gejner-activlab-mass.jpg</picture>
         <vendor>Activlab</vendor>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>100</stock_quantity>
         <name>Гейнер Activlab Mass Up порошок для набора мышечной массы с креатином и таурином 1.2 кг Люкс кремовый фадж</name>
         <name_ua>Гейнер Activlab Mass Up порошок для набору м'язової маси з креатином та таврином 1.2 кг Люкс вершковий фадж</name_ua>
         <description><![CDATA[<p><strong>Гейнер Activlab Mass Up порошок для набора мышечной массы с креатином и таурином 1.2 кг</strong></p><p>Гейнер Activlab Mass Up — порошок для набора мышечной массы от польского бренда, 1,2 кг (12 порций по 100 г). В порции: 10 г белка (концентрат сыворотки), 88 г углеводов, 2 г креатина и 1 г таурина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Мужчинам и женщинам, которые хотят набрать мышечную массу и им нужен высокоуглеводный гейнер с креатином и таурином в одной порции.</li><li>Людям с эктоморфным типом телосложения, которым сложно получить избыток калорий из обычной еды — гейнер обеспечивает 397 ккал и 88 г углеводов.</li><li>Тем, кто тренируется интенсивно и нуждается в быстром восстановлении: коктейль удобно брать с собой и выпивать сразу после занятий.</li><li>Спортсменам, которые хотят получить эффект креатина и таурина без покупки лишних банок — здесь эти компоненты уже добавлены в рабочую формулу.</li></ul><p><strong>Противопоказания:</strong> Не для детей, беременных и кормящих женщин. Индивидуальная непереносимость компонентов. При заболеваниях и приёме лекарств — проконсультируйтесь с врачом.</p><p><strong>Состав (на порцию 100 г):</strong></p><ul><li>Энергетическая ценность — 397 ккал</li><li>Белок — 10 г</li><li>Углеводы — 88 г (в т.ч. сахара — 5 г)</li><li>Жиры — 0,6 г (в т.ч. насыщенные — 0,4 г)</li><li>Соль — 0,1 г</li><li>Креатин моногидрат — 2 г</li><li>Таурин — 1 г</li><li>Ингредиенты: мальтодекстрин, концентрат сывороточного протеина (из молока), креатин моногидрат, таурин, ароматизаторы, регулятор кислотности — лимонная кислота, загуститель — ксантановая камедь, подсластители: сукралоза и ацесульфам К, красители</li></ul><p><strong>Особенности:</strong></p><ul><li>12 порций в фасовке 1,2 кг</li><li>Креатин 2 г и таурин 1 г в каждой порции</li><li>Матрица: концентрат сыворотки + мальтодекстрин</li><li>5 вкусов: банан, ваниль, клубника, соленая карамель, люкс кремовый фадж</li><li>Хорошая растворимость в воде и молоке</li></ul><p><strong>Свойства:</strong> Белок способствует росту и поддержанию мышечной массы. Углеводы восстанавливают запасы гликогена после интенсивных тренировок. Креатин повышает физическую работоспособность при коротких интенсивных нагрузках. Таурин участвует в транспорте креатина в мышцы.</p><p><strong>Как принимать:</strong> Растворить 100 г (4 мерные ложки) в 200 мл воды или молока. Принимать 1 раз в день, желательно между едой или после тренировки. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Activlab</li><li>Линейка: Mass Up</li><li>Фасовка: 1,2 кг</li><li>Количество порций: 12</li><li>Вкус/Цвет: выбор на странице товара</li><li>Форма выпуска: порошок</li><li>Страна производителя: Польша</li></ul><p><em>Диетическая добавка. Не является лекарственным средством. Не используйте как замену полноценного рациона. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -127469,14 +127469,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3299850636" available="true">
-        <price>1178</price>
-        <promo_price>989</promo_price>
+      <offer id="3299850636" available="false">
+        <price>1328</price>
+        <promo_price>1115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7945656214_vitaminy-gruppy-b.jpg</picture>
         <vendor>Thorne Research</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витамины группы B с активными формами B12 и фолата для нервной системы Thorne B-Complex #6 60 капсул</name>
         <name_ua>Вітаміни групи B з активними формами B12 та фолату для нервової системи Thorne B-Complex #6 60 капсул</name_ua>
         <description><![CDATA[<p><strong>Витамины группы B с активными формами B12 и фолата для нервной системы Thorne B-Complex #6 60 капсул</strong></p><p>Комплекс витаминов группы B Thorne B-Complex #6 (США) в растительных капсулах: активные формы B12 (метилкобаламин) и фолата (L-5-метилтетрагидрофолат), витамин B6 — 100 мг на порцию.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто хочет витамины группы B в активных формах: B12 — как метилкобаламин, фолат — как L-5-метилтетрагидрофолат, без дрожжевой основы.</li><li>Тем, у кого плотный график тренировок и работы: комплекс поддерживает нормальную работу нервной системы, когнитивную функцию и энергетический обмен.</li><li>Тем, кто следит за синтезом белка и аминокислотным обменом: комплекс поддерживает метаболизм аминокислот и синтез белка, а также превращение в креатин для клеточной энергии.</li><li>Тем, кто хочет проверенный состав: продукт протестирован третьей стороной на точность состава и загрязнители.</li></ul><p><strong>Противопоказания:</strong> Не для детей, беременных и кормящих женщин. Индивидуальная непереносимость компонентов. При заболеваниях и приёме лекарств — проконсультируйтесь с врачом.</p><p><strong>Состав (на порцию 1 капсула):</strong></p><ul><li>витамин B1 (тиамина гидрохлорид) — 40 мг (3333% от нормы)</li><li>витамин B2 (рибофлавин + рибофлавин-5'-фосфат натрия) — 30 мг (2308%)</li><li>витамин B3 (ниацин, ниацинамид) — 80 мг (500%)</li><li>витамин B6 (пиридоксина гидрохлорид + пиридоксаль-5-фосфат) — 100 мг (5882%)</li><li>фолат (L-5-метилтетрагидрофолат) — 334 мкг DFE (84%)</li><li>витамин B12 (метилкобаламин) — 100 мкг (4167%)</li><li>биотин — 80 мкг (267%)</li><li>пантотеновая кислота (кальция пантотенат) — 45 мг (900%)</li><li>холин (холина цитрат) — 14 мг (3%)</li><li>прочие ингредиенты: гипромеллоза (капсула), целлюлоза, диоксид кремния, лаурат кальция</li></ul><p><strong>Особенности:</strong></p><ul><li>активные формы B12 и фолата, не на дрожжевой основе</li><li>растительная капсула (гипромеллоза)</li><li>протестировано третьей стороной на тяжёлые металлы, пестициды и микроорганизмы</li></ul><p><strong>Свойства:</strong> Комплекс поддерживает нормальную работу нервной системы, когнитивную функцию, энергетический обмен и работу иммунной системы. Витамины группы B поддерживают превращение в креатин для клеточной энергии, а также метаболизм аминокислот и синтез белка.</p><p><strong>Как принимать:</strong> 1 капсула от 1 до 3 раз в день. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Thorne Research</li><li>Линейка: B-Complex #6</li><li>Фасовка: 60 капсул</li><li>Количество порций: 60</li><li>Форма выпуска: растительные капсулы</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не является лекарственным средством. Не используйте как замену полноценного рациона. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -128530,8 +128530,8 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="3315231650" available="true">
-        <price>672</price>
-        <promo_price>564</promo_price>
+        <price>664</price>
+        <promo_price>557</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983150083_shejker-dlya-proteina.jpg</picture>
@@ -128549,8 +128549,8 @@
         <param name="Цвет">Черный</param>
       </offer>
       <offer id="3315231651" available="true">
-        <price>672</price>
-        <promo_price>564</promo_price>
+        <price>664</price>
+        <promo_price>557</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983150085_shejker-dlya-proteina.jpg</picture>
@@ -128569,8 +128569,8 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="3315231652" available="true">
-        <price>672</price>
-        <promo_price>564</promo_price>
+        <price>664</price>
+        <promo_price>557</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983150087_shejker-dlya-proteina.jpg</picture>
@@ -128589,8 +128589,8 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="3315231653" available="true">
-        <price>672</price>
-        <promo_price>564</promo_price>
+        <price>664</price>
+        <promo_price>557</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983150088_shejker-dlya-proteina.jpg</picture>
@@ -128608,8 +128608,8 @@
         <param name="Колір">Синій</param>
       </offer>
       <offer id="3315231654" available="true">
-        <price>672</price>
-        <promo_price>564</promo_price>
+        <price>664</price>
+        <promo_price>557</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983150090_shejker-dlya-proteina.jpg</picture>
@@ -128626,8 +128626,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231655" available="true">
-        <price>672</price>
-        <promo_price>564</promo_price>
+        <price>664</price>
+        <promo_price>557</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983150092_shejker-dlya-proteina.jpg</picture>
@@ -128645,8 +128645,8 @@
         <param name="Колір">Рожевий</param>
       </offer>
       <offer id="3315231659" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154744_shejker-dlya-proteina.jpg</picture>
@@ -128663,8 +128663,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231660" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154745_shejker-dlya-proteina.jpg</picture>
@@ -128681,8 +128681,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231661" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154746_shejker-dlya-proteina.jpg</picture>
@@ -128700,8 +128700,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231662" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154747_shejker-dlya-proteina.jpg</picture>
@@ -128718,8 +128718,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231663" available="true">
-        <price>460</price>
-        <promo_price>386</promo_price>
+        <price>454</price>
+        <promo_price>381</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154748_shejker-dlya-proteina.jpg</picture>
@@ -128736,8 +128736,8 @@
         <param name="Материал">Пластик</param>
       </offer>
       <offer id="3315231664" available="true">
-        <price>460</price>
-        <promo_price>386</promo_price>
+        <price>454</price>
+        <promo_price>381</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154749_shejker-dlya-proteina.jpg</picture>
@@ -128754,8 +128754,8 @@
         <param name="Материал">Пластик</param>
       </offer>
       <offer id="3315231665" available="true">
-        <price>460</price>
-        <promo_price>386</promo_price>
+        <price>454</price>
+        <promo_price>381</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154750_shejker-dlya-proteina.jpg</picture>
@@ -128772,8 +128772,8 @@
         <param name="Материал">Пластик</param>
       </offer>
       <offer id="3315231666" available="true">
-        <price>460</price>
-        <promo_price>386</promo_price>
+        <price>454</price>
+        <promo_price>381</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983154752_shejker-dlya-proteina.jpg</picture>
@@ -128878,8 +128878,8 @@
         <param name="Розмір">XS</param>
       </offer>
       <offer id="3315231674" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983157029_shejker-dlya-proteina.jpg</picture>
@@ -128896,8 +128896,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231675" available="true">
-        <price>464</price>
-        <promo_price>389</promo_price>
+        <price>458</price>
+        <promo_price>384</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983157031_shejker-dlya-proteina.jpg</picture>
@@ -128915,8 +128915,8 @@
         <param name="Материал">Пластик</param>
       </offer>
       <offer id="3315231676" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983157034_shejker-dlya-proteina.jpg</picture>
@@ -128933,8 +128933,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231677" available="true">
-        <price>1300</price>
-        <promo_price>1092</promo_price>
+        <price>1271</price>
+        <promo_price>1067</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983157036_termobutylka-dlya-vody.jpg</picture>
@@ -128952,8 +128952,8 @@
         <param name="Колір">Білий</param>
       </offer>
       <offer id="3315231678" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983160107_shejker-dlya-proteina.jpg</picture>
@@ -128970,8 +128970,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231679" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983160109_shejker-dlya-proteina.jpg</picture>
@@ -129371,8 +129371,8 @@
         <param name="Материал">Хлопок</param>
       </offer>
       <offer id="3315231702" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983165085_shejker-dlya-proteina.jpg</picture>
@@ -129389,8 +129389,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231703" available="true">
-        <price>456</price>
-        <promo_price>383</promo_price>
+        <price>447</price>
+        <promo_price>375</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4669351</categoryId>
         <picture>https://images.prom.ua/7983165086_zhidkaya-magneziya-dlya.jpg</picture>
@@ -129407,8 +129407,8 @@
         <param name="Форма випуску">Рідка</param>
       </offer>
       <offer id="3315231704" available="true">
-        <price>656</price>
-        <promo_price>551</promo_price>
+        <price>645</price>
+        <promo_price>541</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983165087_butyl-gidrator-dlya-vody.jpg</picture>
@@ -129426,8 +129426,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231705" available="true">
-        <price>1147</price>
-        <promo_price>963</promo_price>
+        <price>1125</price>
+        <promo_price>945</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983165088_butylka-dlya-vody.jpg</picture>
@@ -129446,8 +129446,8 @@
         <param name="Колір">Червоний</param>
       </offer>
       <offer id="3315231706" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983165089_shejker-dlya-proteina.jpg</picture>
@@ -129466,8 +129466,8 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="3315231707" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983165090_shejker-dlya-proteina.jpg</picture>
@@ -129485,8 +129485,8 @@
         <param name="Цвет">Красный</param>
       </offer>
       <offer id="3315231708" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983167740_shejker-dlya-proteina.jpg</picture>
@@ -129503,8 +129503,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231709" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983167741_shejker-dlya-proteina.jpg</picture>
@@ -129521,8 +129521,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231710" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983167742_shejker-dlya-proteina.jpg</picture>
@@ -129539,8 +129539,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231711" available="true">
-        <price>1187</price>
-        <promo_price>997</promo_price>
+        <price>1166</price>
+        <promo_price>979</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983167744_butylka-dlya-vody.jpg</picture>
@@ -129558,8 +129558,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231712" available="true">
-        <price>1187</price>
-        <promo_price>997</promo_price>
+        <price>1166</price>
+        <promo_price>979</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983167745_butylka-dlya-vody.jpg</picture>
@@ -129639,8 +129639,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3315231716" available="true">
-        <price>910</price>
-        <promo_price>764</promo_price>
+        <price>893</price>
+        <promo_price>750</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983167749_butyl-gidrator-dlya-vody.jpg</picture>
@@ -129658,8 +129658,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231717" available="true">
-        <price>910</price>
-        <promo_price>764</promo_price>
+        <price>893</price>
+        <promo_price>750</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983167750_butyl-gidrator-dlya-vody.jpg</picture>
@@ -129677,8 +129677,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231718" available="true">
-        <price>910</price>
-        <promo_price>764</promo_price>
+        <price>898</price>
+        <promo_price>754</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983169810_butyl-gidrator-dlya-vody.jpg</picture>
@@ -129696,8 +129696,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231719" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169811_shejker-dlya-proteina.jpg</picture>
@@ -129714,8 +129714,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231720" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169813_shejker-dlya-proteina.jpg</picture>
@@ -129732,8 +129732,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231721" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169814_shejker-dlya-proteina.jpg</picture>
@@ -129750,8 +129750,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231722" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169817_shejker-dlya-proteina.jpg</picture>
@@ -129768,8 +129768,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231723" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169818_shejker-dlya-proteina.jpg</picture>
@@ -129786,8 +129786,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231724" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169820_shejker-dlya-proteina.jpg</picture>
@@ -129804,8 +129804,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231725" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169822_shejker-dlya-proteina.jpg</picture>
@@ -129822,8 +129822,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231726" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169824_shejker-dlya-proteina.jpg</picture>
@@ -129841,8 +129841,8 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="3315231727" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983169826_shejker-dlya-proteina.jpg</picture>
@@ -129859,8 +129859,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231728" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172012_shejker-dlya-proteina.jpg</picture>
@@ -129877,8 +129877,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231729" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172014_shejker-dlya-proteina.jpg</picture>
@@ -129895,8 +129895,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231730" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172017_shejker-dlya-proteina.jpg</picture>
@@ -129913,8 +129913,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231731" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172018_shejker-dlya-proteina.jpg</picture>
@@ -129931,8 +129931,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231732" available="true">
-        <price>924</price>
-        <promo_price>776</promo_price>
+        <price>914</price>
+        <promo_price>767</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172019_shejker-termos-dlya-proteina.jpg</picture>
@@ -129949,8 +129949,8 @@
         <param name="Объем">750</param>
       </offer>
       <offer id="3315231733" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172020_shejker-dlya-proteina.jpg</picture>
@@ -129968,8 +129968,8 @@
         <param name="Цвет">Золотистый</param>
       </offer>
       <offer id="3315231734" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172021_shejker-dlya-proteina.jpg</picture>
@@ -129986,8 +129986,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231735" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172022_shejker-dlya-proteina.jpg</picture>
@@ -130004,8 +130004,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231736" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172023_shejker-dlya-proteina.jpg</picture>
@@ -130022,8 +130022,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231737" available="true">
-        <price>902</price>
-        <promo_price>757</promo_price>
+        <price>891</price>
+        <promo_price>748</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4656294</categoryId>
         <picture>https://images.prom.ua/7983172024_shejker-dlya-proteina.jpg</picture>
@@ -130040,8 +130040,8 @@
         <param name="Объем">900</param>
       </offer>
       <offer id="3315231738" available="true">
-        <price>1800</price>
-        <promo_price>1512</promo_price>
+        <price>1756</price>
+        <promo_price>1475</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173777_termobutylka-dlya-vody.jpg</picture>
@@ -130058,8 +130058,8 @@
         <param name="Цвет">Черный</param>
       </offer>
       <offer id="3315231739" available="true">
-        <price>1800</price>
-        <promo_price>1512</promo_price>
+        <price>1756</price>
+        <promo_price>1475</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173779_termobutylka-dlya-vody.jpg</picture>
@@ -130075,8 +130075,8 @@
         <param name="Тип">Термобутылка</param>
       </offer>
       <offer id="3315231740" available="true">
-        <price>1800</price>
-        <promo_price>1512</promo_price>
+        <price>1756</price>
+        <promo_price>1475</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173780_termobutylka-dlya-vody.jpg</picture>
@@ -130093,8 +130093,8 @@
         <param name="Цвет">Зелёный</param>
       </offer>
       <offer id="3315231741" available="true">
-        <price>1800</price>
-        <promo_price>1512</promo_price>
+        <price>1756</price>
+        <promo_price>1475</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173781_termobutylka-dlya-vody.jpg</picture>
@@ -130110,8 +130110,8 @@
         <param name="Тип">Термобутылка</param>
       </offer>
       <offer id="3315231742" available="true">
-        <price>1309</price>
-        <promo_price>1099</promo_price>
+        <price>1278</price>
+        <promo_price>1073</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173782_termobutylka-dlya-vody.jpg</picture>
@@ -130128,8 +130128,8 @@
         <param name="Цвет">Черный</param>
       </offer>
       <offer id="3315231743" available="true">
-        <price>1022</price>
-        <promo_price>858</promo_price>
+        <price>1004</price>
+        <promo_price>843</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173783_termobutylka-sportivnaya-dlya.jpg</picture>
@@ -130147,8 +130147,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231744" available="true">
-        <price>1022</price>
-        <promo_price>858</promo_price>
+        <price>1004</price>
+        <promo_price>843</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173784_termobutylka-sportivnaya-dlya.jpg</picture>
@@ -130167,8 +130167,8 @@
         <param name="Колір">Рожевий</param>
       </offer>
       <offer id="3315231745" available="true">
-        <price>1022</price>
-        <promo_price>858</promo_price>
+        <price>1004</price>
+        <promo_price>843</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173785_termobutylka-sportivnaya-dlya.jpg</picture>
@@ -130186,8 +130186,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231746" available="true">
-        <price>1187</price>
-        <promo_price>997</promo_price>
+        <price>1166</price>
+        <promo_price>979</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173786_termobutylka-sportivnaya-dlya.jpg</picture>
@@ -130205,8 +130205,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231747" available="true">
-        <price>1187</price>
-        <promo_price>997</promo_price>
+        <price>1166</price>
+        <promo_price>979</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983173787_termobutylka-sportivnaya-dlya.jpg</picture>
@@ -130224,8 +130224,8 @@
         <param name="Тип">Спортивна пляшка</param>
       </offer>
       <offer id="3315231748" available="true">
-        <price>716</price>
-        <promo_price>601</promo_price>
+        <price>699</price>
+        <promo_price>587</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983175700_termobutylka-velosipednaya-dlya.jpg</picture>
@@ -130243,8 +130243,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231749" available="true">
-        <price>716</price>
-        <promo_price>601</promo_price>
+        <price>699</price>
+        <promo_price>587</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983175701_termobutylka-velosipednaya-dlya.jpg</picture>
@@ -130262,8 +130262,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231750" available="true">
-        <price>716</price>
-        <promo_price>601</promo_price>
+        <price>699</price>
+        <promo_price>587</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983175703_termobutylka-velosipednaya-dlya.jpg</picture>
@@ -130282,8 +130282,8 @@
         <param name="Колір">Синій</param>
       </offer>
       <offer id="3315231751" available="true">
-        <price>716</price>
-        <promo_price>601</promo_price>
+        <price>699</price>
+        <promo_price>587</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983175706_termobutylka-velosipednaya-dlya.jpg</picture>
@@ -130301,8 +130301,8 @@
         <param name="Материал">Нержавеющая сталь</param>
       </offer>
       <offer id="3315231752" available="true">
-        <price>716</price>
-        <promo_price>601</promo_price>
+        <price>699</price>
+        <promo_price>587</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653745</categoryId>
         <picture>https://images.prom.ua/7983175708_termobutylka-velosipednaya-dlya.jpg</picture>
@@ -130648,8 +130648,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3315231771" available="true">
-        <price>512</price>
-        <promo_price>430</promo_price>
+        <price>502</price>
+        <promo_price>421</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4670126</categoryId>
         <picture>https://images.prom.ua/7983178562_kistevye-binty-dlya.jpg</picture>
@@ -130665,8 +130665,8 @@
         <param name="Стан">Новий</param>
       </offer>
       <offer id="3315231772" available="true">
-        <price>365</price>
-        <promo_price>306</promo_price>
+        <price>360</price>
+        <promo_price>302</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4669267</categoryId>
         <picture>https://images.prom.ua/7983178563_rezinka-dlya-fitnesa.jpg</picture>
@@ -130683,8 +130683,8 @@
         <param name="Колір">Рожевий</param>
       </offer>
       <offer id="3315231773" available="true">
-        <price>512</price>
-        <promo_price>430</promo_price>
+        <price>506</price>
+        <promo_price>425</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4669267</categoryId>
         <picture>https://images.prom.ua/7983178564_rezinka-dlya-fitnesa.jpg</picture>

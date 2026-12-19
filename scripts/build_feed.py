@@ -107,6 +107,17 @@ try:
 except FileNotFoundError:
     FLAVOUR_PICTURES = {}
 
+# 19.12.2026: fixes for products Rozetka moderation rejected on 20-21.11.2026
+# (duplicate / extra photos, photo of another flavour, pack count, flavour or
+# size in the description). Keyed by offer id; "pictures" replaces the offer's
+# photo list, "description"/"description_ua" replace the cleaned Prom text.
+_MOD_PATH = os.path.join(os.path.dirname(__file__), "..", "references", "moderation_fixes.json")
+try:
+    with open(_MOD_PATH, encoding="utf-8") as _f:
+        MODERATION_FIXES = json.load(_f)
+except FileNotFoundError:
+    MODERATION_FIXES = {}
+
 # Lowest price of the same product on Rozetka (snapshot, see the file's _note).
 # When our margin price is more than 5% under it, we raise to ~1.5% under it.
 _MKT_PATH = os.path.join(os.path.dirname(__file__), "..", "references", "market_prices.json")
@@ -1134,6 +1145,13 @@ def build_rozetka_feed(prom_offers, supplier_feed):
             # завантажуються"), so such offers keep their Prom photos.
             # Extra Prom photos may show another flavour -> only this one.
             r["pictures"] = [mirrored(flav)]
+        mod_pics = MODERATION_FIXES.get("pictures", {}).get(r["id"])
+        if mod_pics:
+            r["pictures"] = mod_pics
+        if MODERATION_FIXES.get("description", {}).get(r["id"]):
+            r["description"] = MODERATION_FIXES["description"][r["id"]]
+        if MODERATION_FIXES.get("description_ua", {}).get(r["id"]):
+            r["description_ua"] = MODERATION_FIXES["description_ua"][r["id"]]
         offer = etree.SubElement(offers_el, "offer", id=r["id"],
                                   available="true" if r["available"] else "false")
         etree.SubElement(offer, "price").text = str(r["base_price"])

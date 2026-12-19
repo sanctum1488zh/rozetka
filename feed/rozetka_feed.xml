@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-19 16:28">
+<yml_catalog date="2026-12-19 20:15">
   <shop>
     <name>ProteinPlus</name>
     <company>ProteinPlus</company>
@@ -997,8 +997,7 @@
         <promo_price>1002</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
-        <picture>https://images.prom.ua/2349423552_l-karnitin-zhidkij-bez.jpg</picture>
-        <picture>https://images.prom.ua/7889264858_l-karnitin-zhidkij-bez.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3160950400.jpg</picture>
         <vendor>Extrifit</vendor>
         <article>07782-07</article>
         <stock_quantity>0</stock_quantity>
@@ -6753,8 +6752,7 @@
         <promo_price>106</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7652015806_syvorotochnyj-protein-dlya.jpg</picture>
-        <picture>https://images.prom.ua/7882166780_syvorotochnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3167292232.jpg</picture>
         <vendor>Scitec Nutrition</vendor>
         <article>02757-17</article>
         <stock_quantity>100</stock_quantity>
@@ -9872,7 +9870,7 @@
         <promo_price>4124</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/3460201221_syvorotochnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3167292336.jpg</picture>
         <vendor>Nutrend</vendor>
         <article>20621-15</article>
         <stock_quantity>0</stock_quantity>
@@ -40003,8 +40001,7 @@
         <promo_price>2455</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7665477842_syvorotochnyj-protein-dlya.jpg</picture>
-        <picture>https://images.prom.ua/7880513313_syvorotochnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3174377477.jpg</picture>
         <vendor>Powerful Progress</vendor>
         <article>06771-10</article>
         <stock_quantity>100</stock_quantity>
@@ -40405,8 +40402,7 @@
         <promo_price>4636</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7665478821_syvorotochnyj-protein-dlya.jpg</picture>
-        <picture>https://images.prom.ua/7880514417_syvorotochnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3174377490.jpg</picture>
         <vendor>Powerful Progress</vendor>
         <article>10583-09</article>
         <stock_quantity>100</stock_quantity>
@@ -40498,8 +40494,7 @@
         <promo_price>4636</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7665478821_syvorotochnyj-protein-dlya.jpg</picture>
-        <picture>https://images.prom.ua/7880513313_syvorotochnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_1058311.jpg</picture>
         <vendor>Powerful Progress</vendor>
         <article>10583-11</article>
         <stock_quantity>100</stock_quantity>
@@ -40529,8 +40524,7 @@
         <promo_price>4636</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7665478821_syvorotochnyj-protein-dlya.jpg</picture>
-        <picture>https://images.prom.ua/7880514417_syvorotochnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3174377494.jpg</picture>
         <vendor>Powerful Progress</vendor>
         <article>10583-06</article>
         <stock_quantity>100</stock_quantity>
@@ -49876,7 +49870,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="0797201" available="true">
+      <offer id="0797201" available="false">
         <price>1777</price>
         <promo_price>1492</promo_price>
         <currencyId>UAH</currencyId>
@@ -49885,7 +49879,7 @@
         <picture>https://images.prom.ua/7669254722_magnij-tsitrat-dlya.jpg</picture>
         <vendor>NOW</vendor>
         <article>07972-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Магний цитрат для мужчин, сна, нервной системы, сердца и мышц и от судорог и стресса NOW Magnesium Citrate 200 mg 250 таблеток</name>
         <name_ua>Магній цитрат для чоловіків, сну, нервової системи, серця і м'язів та від судом і стресу NOW Magnesium Citrate 200 mg 250 таблеток</name_ua>
         <description><![CDATA[<p><strong>Магний цитрат для мужчин, сна, нервной системы, сердца и мышц и от судорог и стресса NOW Magnesium Citrate 200 mg 250 таблеток</strong></p><p>Магний цитрат в таблетках NOW Magnesium Citrate 200 mg (США): 200 мг элементарного магния в каждой таблетке, 400 мг на суточную порцию из 2 таблеток.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Спортсменам, которые принимают магний против судорог в мышцах — во время тяжёлых тренировок и после них</li><li>Тем, кто тренируется 5–6 раз в неделю и хочет простой магний без лишних добавок: магний участвует в выработке энергии и работе ферментов, способствует нормальной работе мышц и электролитному балансу</li><li>Мужчинам с большим тренировочным объемом: магний способствует нормальному энергетическому обмену</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 2 таблетки (суточная порция):</strong></p><ul><li>Магний (элементарный, из цитрата магния) — 400 мг (95% DV)</li></ul><p><strong>Особенности:</strong></p><ul><li>200 мг магния в 1 таблетке — дозу легко регулировать</li><li>веганский состав; банка из 100% переработанного пластика</li></ul><p><strong>Свойства:</strong> Магний поддерживает выработку энергии и работу ферментов, важен для обмена веществ, мышц, нервов и костей.</p><p><strong>Как принимать:</strong> 2 таблетки в день во время еды.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: NOW</li><li>Линейка: Magnesium Citrate 200 mg</li><li>Фасовка: 250 таблеток</li><li>Количество порций: ≈50</li><li>Форма выпуска: таблетки</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -63000,7 +62994,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182050093" available="true">
+      <offer id="3182050093" available="false">
         <price>597</price>
         <promo_price>501</promo_price>
         <currencyId>UAH</currencyId>
@@ -63009,7 +63003,7 @@
         <picture>https://images.prom.ua/7886022663_vitamin-d3-2000.jpg</picture>
         <vendor>Puritan's Pride</vendor>
         <article>08840-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витамин D3 2000 МЕ в масле для мужчин, женщин, взрослых, беременных и волос Puritan's Pride Vitamin D3 100 мягких капсул</name>
         <name_ua>Вітамін D3 2000 МО в олії для чоловіків, жінок, дорослих, вагітних і волосся Puritan's Pride Vitamin D3 100 м'яких капсул</name_ua>
         <description><![CDATA[<p><strong>Витамин D3 2000 МЕ в масле для мужчин, женщин, взрослых, беременных и волос Puritan's Pride Vitamin D3 100 мягких капсул</strong></p><p>Витамин D3 2000 МЕ Puritan's Pride Vitamin D3 — 50 мкг холекальциферола в мягкой капсуле на масле, 100 капсул: компактная банка на курс ≈ 3 месяца.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто впервые пробует D3 на зимний блок тренировок: D3 поддерживает кости, зубы и иммунитет и способствует нормальному усвоению кальция и фосфора</li><li>Тем, кто думает об иммунитете: витамин D способствует нормальной работе иммунной системы</li><li>тем, кто ищет один ежедневный D3 для взрослых — мужчин и женщин: 1 капсула с едой, 100 капсул ≈ на 100 дней, без молока, глютена и сахара</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 1 мягкую капсулу (суточная доза):</strong></p><ul><li>Витамин D3 (холекальциферол) — 50 мкг / 2000 МЕ (250% DV)</li><li>соевое масло, желатин, растительный глицерин, кукурузное масло</li></ul><p><strong>Особенности:</strong></p><ul><li>без молока, лактозы, глютена, пшеницы, дрожжей, рыбы, сахара и натрия</li><li>без искусственных красителей, ароматизаторов, подсластителей и консервантов</li><li>≈100 дней приема в банке</li></ul><p><strong>Свойства:</strong> D3 поддерживает кости и зубы, помогает усвоению кальция, поддерживает иммунитет и является более сильной и биодоступной формой, чем D2.</p><p><strong>Как принимать:</strong> 1 капсула в день, лучше с едой.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Puritan's Pride</li><li>Линейка: Vitamin D3</li><li>Фасовка: 100 мягких капсул</li><li>Количество порций: ≈100</li><li>Форма выпуска: мягкие капсулы</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -66269,7 +66263,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182050753" available="true">
+      <offer id="3182050753" available="false">
         <price>597</price>
         <promo_price>501</promo_price>
         <currencyId>UAH</currencyId>
@@ -66278,7 +66272,7 @@
         <picture>https://images.prom.ua/7891367674_tsink-pikolinat-dlya.jpg</picture>
         <vendor>Sport Generation</vendor>
         <article>23968-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Цинк пиколинат для мужчин, женщин, волос, кожи, иммунитета и тестостерона Sport Generation Zinc Picolinate 60 капсул</name>
         <name_ua>Цинк піколінат для чоловіків, жінок, волосся, шкіри, імунітету і тестостерону Sport Generation Zinc Picolinate 60 капсул</name_ua>
         <description><![CDATA[<p><strong>Цинк пиколинат для мужчин, женщин, волос, кожи, иммунитета и тестостерона Sport Generation Zinc Picolinate 60 капсул</strong></p><p>Цинк пиколинат Sport Generation Zinc Picolinate (Польша): 25 мг цинка из пиколината в одной капсуле (250% суточной нормы), принимают 1–2 капсулы во второй половине дня.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто после вечерних тренировок хочет поддержать иммунитет и восстановление организма: цинк способствует нормальной работе иммунной системы и нормальному метаболизму макроэлементов и участвует в синтезе коллагена</li><li>Тем, кто берет цинк для мужчин и тестостерона: цинк способствует поддержанию нормального уровня тестостерона в крови</li><li>Тем, кто ищет цинк для женщин, волос и кожи: цинк способствует нормальному состоянию кожи, волос и ногтей</li><li>тем, кому нужна гибкая доза: 1 капсула — 25 мг, 2 капсулы — 50 мг; в банке 60 капсул — ≈60 дней по одной или ≈30 по две</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на 1 капсулу):</strong></p><ul><li>Цинк (пиколинат цинка) — 25 мг (250% суточной нормы)</li><li>Прочие ингредиенты: оболочка капсулы (желатин), мальтодекстрин, антислеживающие агенты (магниевые соли жирных кислот, диоксид кремния), краситель карбонат кальция</li></ul><p><strong>Особенности:</strong></p><ul><li>пиколинатная форма цинка</li><li>доза 25 или 50 мг в день — на выбор, ≈30–60 порций</li></ul><p><strong>Свойства:</strong> Поддерживает иммунитет, состояние кожи и работу сальных желез, волосы и ногти, кости, гормональную и репродуктивную системы, синтез коллагена и заживление ран.</p><p><strong>Как принимать:</strong> 1–2 капсулы в день во второй половине дня (25–50 мг цинка); отдельно от железа и кальция.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Sport Generation</li><li>Линейка: Zinc Picolinate</li><li>Фасовка: 60 капсул</li><li>Количество порций: ≈30–60</li><li>Форма выпуска: капсулы</li><li>Страна производителя: Польша</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -66617,7 +66611,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182050766" available="true">
+      <offer id="3182050766" available="false">
         <price>1636</price>
         <promo_price>1374</promo_price>
         <currencyId>UAH</currencyId>
@@ -66626,7 +66620,7 @@
         <picture>https://images.prom.ua/7880885097_multivitaminy-i-mineraly.jpg</picture>
         <vendor>Life Extension</vendor>
         <article>18709-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Мультивитамины и минералы с метилфолатом и лютеином для мужчин и женщин Life Extension Two-Per-Day Capsules 120 капсул</name>
         <name_ua>Мультивітаміни і мінерали з метилфолатом і лютеїном для чоловіків і жінок Life Extension Two-Per-Day Capsules 120 капсул</name_ua>
         <description><![CDATA[<p><strong>Мультивитамины и минералы с метилфолатом и лютеином для мужчин и женщин Life Extension Two-Per-Day Capsules 120 капсул</strong></p><p>Мультивитамины и минералы Life Extension Two-Per-Day Capsules (США) — 2 капсулы в день без железа: D3 2000 МЕ, метилфолат 680 мкг DFE, метилкобаламин 300 мкг, цинк 25 мг, селен 200 мкг, лютеин.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, у кого тренировка между завтраком и обедом: капсулу утром, капсулу днем; витамины группы B способствуют высвобождению энергии</li><li>Женщинам без потребности в железе: фолат в форме 5-MTHF, витамин D способствует состоянию костей; беременным и кормящим — только с разрешения специалиста</li><li>Мужчинам: цинк 25 мг способствует нормальному уровню тестостерона в крови, селен — сперматогенезу</li><li>тем, кто предпочитает капсулы: растительная целлюлоза, 60 капсул ≈ 30 дней, 120 ≈ 60</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 2 капсулы (суточная доза):</strong></p><ul><li>Витамин A — 1500 мкг RAE (бета-каротин + ретинилацетат)</li><li>Витамин D3 — 50 мкг (2000 МЕ)</li><li>Витамин C — 470 мг</li><li>Витамин B6 (с P-5-P) — 75 мг</li><li>Фолат (L-5-MTHF) — 680 мкг DFE</li><li>Витамин B12 (метилкобаламин) — 300 мкг</li><li>Биотин — 300 мкг</li><li>Цинк — 25 мг</li><li>Селен — 200 мкг</li><li>Йод — 150 мкг</li><li>Магний (оксид) — 100 мг</li><li>Лютеин — 5 мг; зеаксантин — 155 мкг</li><li>а также: E, B1, B2, ниацинамид, B5, хром, марганец, молибден, бор, альфа-липоевая кислота, кверцетин, ликопин</li></ul><p><strong>Особенности:</strong></p><ul><li>Капсула из растительной целлюлозы</li><li>Без железа, глютена, ГМО и сои</li></ul><p><strong>Свойства:</strong> Поддерживает клетки, сосуды, сердце, мозг, иммунитет и глаза (лютеин).</p><p><strong>Как принимать:</strong> По 2 капсулы в день в несколько приемов во время еды.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Life Extension</li><li>Линейка: Two-Per-Day Capsules</li><li>Фасовка: 120 капсул</li><li>Количество порций: ≈60</li><li>Форма выпуска: капсулы</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -74753,7 +74747,7 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3182217204" available="true">
+      <offer id="3182217204" available="false">
         <price>792</price>
         <promo_price>665</promo_price>
         <currencyId>UAH</currencyId>
@@ -74761,7 +74755,7 @@
         <picture>https://images.prom.ua/7875670901_alfa-lipoevaya-kislota-300.jpg</picture>
         <vendor>Puritan's Pride</vendor>
         <article>09189-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Альфа-липоевая кислота 300 мг для похудения Puritan's Pride Alpha Lipoic Acid 300 mg 60 капсул</name>
         <name_ua>Альфа-ліпоєва кислота 300 мг для схуднення Puritan's Pride Alpha Lipoic Acid 300 mg 60 капсул</name_ua>
         <description><![CDATA[<p><strong>Альфа-липоевая кислота 300 мг для похудения Puritan's Pride Alpha Lipoic Acid 300 mg 60 капсул</strong></p><p>Альфа-липоевая кислота 300 мг Puritan's Pride Alpha Lipoic Acid 300 mg — 300 мг альфа-липоевой кислоты в одной капсуле быстрого высвобождения (Rapid Release), без других активных веществ.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кому удобна схема производителя: 2 капсулы в день дают ≈600 мг</li><li>тем, кому нужна простая банка на месяц: 60 капсул Alpha Lipoic Acid 300 mg — это ≈60 порций, или 30 дней по схеме «1 капсула дважды в день с едой»</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на 1 капсулу (1 порция):</strong></p><ul><li>Альфа-липоевая кислота — 300 мг</li><li>Вспомогательные вещества: рисовая мука, желатин, растительный стеарат магния, диоксид кремния</li></ul><p><strong>Особенности:</strong></p><ul><li>капсулы Rapid Release; 60 штук — запас на 30 дней по схеме производителя</li><li>без искусственных красителей, ароматизаторов и подсластителей, без консервантов, глютена, лактозы и сои</li></ul><p><strong>Свойства:</strong> Добавка поддерживает антиоксидантную защиту и обмен сахара; альфа-липоевая кислота — «универсальный антиоксидант», который нейтрализует свободные радикалы.</p><p><strong>Как принимать:</strong> Взрослым по 1 капсуле 2 раза в день, лучше с едой.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Puritan's Pride</li><li>Линейка: Alpha Lipoic Acid 300 mg</li><li>Фасовка: 60 капсул</li><li>Количество порций: ≈60</li><li>Форма выпуска: капсулы</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -78554,8 +78548,7 @@
         <promo_price>1236</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
-        <picture>https://images.prom.ua/7875674752_zhidkie-aminokisloty-s.jpg</picture>
-        <picture>https://images.prom.ua/7882132200_zhidkie-aminokisloty-s.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182245228.jpg</picture>
         <vendor>BioTech</vendor>
         <article>00464-02</article>
         <stock_quantity>0</stock_quantity>
@@ -79845,8 +79838,7 @@
         <promo_price>1502</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
-        <picture>https://images.prom.ua/7681070699_aminokisloty-s-kofeinom.jpg</picture>
-        <picture>https://images.prom.ua/7882131436_aminokisloty-s-kofeinom.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182245281.jpg</picture>
         <vendor>BioTech</vendor>
         <article>11639-01</article>
         <stock_quantity>100</stock_quantity>
@@ -84526,7 +84518,7 @@
         <promo_price>23</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
-        <picture>https://images.prom.ua/7681247198_izotonik-s-elektrolitami.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321754.jpg</picture>
         <vendor>Activlab</vendor>
         <article>24524-16</article>
         <stock_quantity>100</stock_quantity>
@@ -84626,7 +84618,7 @@
         <promo_price>23</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
-        <picture>https://images.prom.ua/7681247198_izotonik-s-elektrolitami.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321758.jpg</picture>
         <vendor>Activlab</vendor>
         <article>24524-13</article>
         <stock_quantity>0</stock_quantity>
@@ -84651,8 +84643,7 @@
         <promo_price>73</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
-        <picture>https://images.prom.ua/7681246872_predtren-shot-s.jpg</picture>
-        <picture>https://images.prom.ua/7886029660_predtren-shot-s.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321759.jpg</picture>
         <vendor>Kevin Levrone</vendor>
         <article>18602-06</article>
         <stock_quantity>100</stock_quantity>
@@ -89788,7 +89779,7 @@
         <param name="Состояние">Новое</param>
         <param name="Тип">Спортивна пляшка</param>
       </offer>
-      <offer id="3183719250" available="true">
+      <offer id="3183719250" available="false">
         <price>1381</price>
         <promo_price>1160</promo_price>
         <currencyId>UAH</currencyId>
@@ -89796,7 +89787,7 @@
         <picture>https://images.prom.ua/7684371928_butylka-dlya-vody.jpg</picture>
         <vendor>Uzspace</vendor>
         <article>23429-01</article>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Бутылка для воды спортивная из тритана с крышкой на кнопке и ремешком UZSPACE Tamish Frosted 3038 1 л</name>
         <name_ua>Пляшка для води спортивна з тритану з кришкою на кнопці та ремінцем UZSPACE Tamish Frosted 3038 1 л</name_ua>
         <description><![CDATA[<p><strong>Бутылка для воды спортивная из тритана с крышкой на кнопке и ремешком UZSPACE Tamish Frosted 3038 1 л</strong></p><p>Бутылка для воды спортивная UZSPACE Frosted 3038 — 1 л, корпус из тритана, автоматическая крышка на кнопке с пружиной и замком, ситечко и сменный нейлоновый ремешок.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто ставит литр воды на рабочий стол или берёт его на долгую тренировку: крышка на кнопке откидывается одним нажатием, и возиться с резьбой каждый раз не нужно</li><li>тем, кто следит, сколько выпил за день: 1 л в корпусе из тритана с делениями — две такие бутылки дают 2 л, и считать стаканы не приходится</li><li>тем, кто носит бутылку отдельно от сумки: высота 281 мм и диаметр 78 мм — сверьте с карманом рюкзака; в руке её несут за сменный нейлоновый ремешок, а замок поверх кнопки не даёт крышке открыться от случайного нажатия</li></ul><p><strong>Конструкция и материалы:</strong></p><ul><li>Корпус — тритан (Tritan Eastman) без BPA; уплотнитель — силикон</li><li>автоматическая крышка на кнопке с пружиной, поверх кнопки — замок</li><li>ситечко в комплекте, деления на корпусе</li><li>сменный нейлоновый ремешок</li><li>высота 281 мм, диаметр 78 мм; вес 0,28 кг</li></ul><p><strong>Особенности:</strong></p><ul><li>литровый объём с крышкой, которая открывается кнопкой</li></ul><p><strong>Свойства:</strong> От протекания бутылку защищают силиконовые уплотнители.</p><p><strong>Уход:</strong> Корпус выдерживает от −10 до +96 °C.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: UZSPACE</li><li>Модель: UZSPACE Tamish Frosted 3038</li><li>Объём: 1 л</li><li>Цвет: бордовый, синий, зелёный, чёрный — выбор на странице товара</li><li>Материал корпуса: тритан</li><li>Размеры: высота 281 мм, диаметр 78 мм</li><li>Комплектация: бутылка, ситечко, ремешок</li></ul><p><em>Характеристики приведены по данным производителя и поставщика — сверяйте с маркировкой на упаковке.</em></p>]]></description>
@@ -102435,14 +102426,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3230675679" available="true">
-        <price>981</price>
-        <promo_price>824</promo_price>
+      <offer id="3230675679" available="false">
+        <price>1167</price>
+        <promo_price>980</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681030636_kollagen-morskoj-pitevoj.jpg</picture>
         <vendor>Sport Generation</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Коллаген морской питьевой порошок для женщин, кожи и суставов Sport Generation Beauty Line Collagen 210 г Манго-ежевика</name>
         <name_ua>Колаген морський питний порошок для жінок, шкіри і суглобів Sport Generation Beauty Line Collagen 210 г Манго-ожина</name_ua>
         <description><![CDATA[<p><strong>Коллаген морской питьевой порошок для женщин, кожи и суставов Sport Generation Beauty Line Collagen 210 г</strong></p><p>Коллаген морской питьевой в порошке Sport Generation Beauty Line Collagen: гидролизованный морской коллаген с витамином C и гиалуроновой кислотой, 210 г на 30 порций; порция 7 г даёт 5 г коллагена.</p><p><strong>Кому подойдёт:</strong></p><ul><li>тем, кто выбирает коллаген для женщин: с возрастом собственная выработка коллагена снижается, поэтому его и добавляют в рацион</li><li>тем, кто не ест говядину или свинину и хочет напиток со вкусом: коллаген рыбный, на выбор пять вкусов; 7 г размешивают в 250 мл воды</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав, на порцию 7 г:</strong></p><ul><li>Гидролизованный морской (рыбный) коллаген — 5000 мг</li><li>Витамин C — 100 мг (125% NRV)</li><li>Гиалуроновая кислота (гиалуронат натрия) — 100 мг</li><li>Во вкусе малина-клубника также: лимонная кислота, краситель свекольный красный, ароматизатор, подсластители ацесульфам K и сукралоза, спирулина</li></ul><p><strong>Особенности:</strong></p><ul><li>Банка 210 г — ≈30 порций по 7 г, то есть месяц при одной порции в день</li><li>Вкусы: чёрная смородина-ананас, вишня, манго-маракуйя, пина колада, малина-клубника, манго-ежевика</li></ul><p><strong>Свойства:</strong> Гидролизованный морской коллаген, витамин C и гиалуроновая кислота для поддержки волос, кожи и ногтей.</p><p><strong>Как принимать:</strong> 1 порцию (7 г) размешать в 250 мл воды и пить раз в день натощак. Суточную порцию не превышать.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: Sport Generation</li><li>Линейка: Beauty Line Collagen</li><li>Фасовка: 210 г</li><li>Количество порций: ≈30</li><li>Вкусы: Черная смородина-ананас, Вишня, Манго-маракуйя, Пина колада, Малина-клубника, Манго-ежевика — выбор на странице товара</li><li>Форма выпуска: порошок</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -103066,7 +103057,7 @@
         <promo_price>90</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
-        <picture>https://images.prom.ua/7670961884_energeticheskij-gel-s.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3230677540.jpg</picture>
         <vendor>Nutrend</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Энергетический гель с таурином и глицином для бега, велосипедистов и марафона Nutrend Carbo Snack 55 г Горький лимон</name>
@@ -111624,7 +111615,7 @@
         <promo_price>1744</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7814805873_kompleksnyj-protein-s.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3242448526.jpg</picture>
         <vendor>GymBeam</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Комплексный протеин с креатином для роста мышц и похудения GymBeam Anabolic Whey 1 кг Клубника</name>
@@ -114689,14 +114680,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3242448649" available="true">
-        <price>659</price>
-        <promo_price>553</promo_price>
+      <offer id="3242448649" available="false">
+        <price>784</price>
+        <promo_price>658</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809302_multivitaminy-i-mineraly.jpg</picture>
         <vendor>GymBeam</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Мультивитамины и минералы веганские в таблетках для энергии GymBeam Vitality Complex 120 таблеток</name>
         <name_ua>Мультивітаміни та мінерали веганські в таблетках для енергії GymBeam Vitality Complex 120 таблеток</name_ua>
         <description><![CDATA[<p><strong>Мультивитамины и минералы веганские в таблетках для энергии GymBeam Vitality Complex 120 таблеток</strong></p><p>GymBeam Vitality Complex в большой банке на 120 таблеток: 24 активных компонента — витамины, минералы, коэнзим Q10, альфа-липоевая кислота и экстракты шиповника, эхинацеи и виноградных косточек. Порция — 2 таблетки, без кофеина.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто работает, тренируется и плохо успевает есть по режиму: витамины B1, B2, B6, B12, ниацин, пантотеновая кислота, C и магний способствуют нормальному энергетическому обмену.</li><li>Тем, кто питается по растительной схеме: комплекс подходит для веганов, а B12, железо, цинк и селен как раз те нутриенты, о которых стоит думать без продуктов животного происхождения.</li><li>Тем, кто уже знает, что формат подходит: 120 таблеток по 2 в день — 60 дней, выгоднее брать на два месяца сразу.</li></ul><p><strong>Ограничения:</strong> Не для детей, беременных и кормящих женщин. Не принимайте при индивидуальной непереносимости компонентов. Если у вас есть вопросы о здоровье, перед приёмом посоветуйтесь со специалистом.</p><p><strong>Состав (на порцию 2 таблетки):</strong></p><ul><li>Витамин C — 500 мг; витамин E — 24 мг; витамин A — 400 мкг</li><li>B1 — 2,2 мг; B2 — 2,8 мг; ниацин — 32 мг; пантотеновая кислота — 12 мг; B6 — 2,8 мг</li><li>Биотин — 100 мкг; фолиевая кислота — 400 мкг; B12 (метилкобаламин) — 5 мкг</li><li>Магний (оксид) — 120 мг; цинк (глюконат) — 15 мг; железо (фумарат) — 7 мг; хром (пиколинат) — 125 мкг; селен (селенированные дрожжи) — 100 мкг</li><li>Холина битартрат — 50 мг; гесперидин — 50 мг; альфа-липоевая кислота — 40 мг; коэнзим Q10 — 10 мг; DigeZyme® — 40 мг</li><li>Экстракт виноградных косточек 35:1 — 50 мг; экстракт шиповника 10:1 — 40 мг; экстракт эхинацеи 10:1 — 40 мг</li><li>Прочие ингредиенты: микрокристаллическая целлюлоза, фосфат кальция, стеарат магния</li></ul><p><strong>Особенности:</strong></p><ul><li>Витамины, минералы и антиоксиданты Q10 и альфа-липоевая кислота в одной таблетке</li><li>Подходит для веганов</li><li>Двухмесячный запас — 60 порций</li></ul><p><strong>Свойства:</strong> Комплекс поддерживает энергетический обмен, нервную систему и иммунитет, образование коллагена и гемоглобина, состояние волос и ногтей и помогает снизить усталость.</p><p><strong>Как принимать:</strong> 2 таблетки в день.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: GymBeam</li><li>Линейка: Vitality Complex</li><li>Фасовка: 120 таблеток</li><li>Количество порций: 60</li><li>Форма выпуска: таблетки</li><li>Страна производителя: Германия</li></ul><p><em>Диетическая добавка. Не используйте как замену полноценного рациона. Не превышайте рекомендованную суточную порцию. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -122146,8 +122137,7 @@
         <promo_price>3632</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7652016104_kompleksnyj-protein-dlya.jpg</picture>
-        <picture>https://images.prom.ua/7882135537_kompleksnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3277279230.jpg</picture>
         <vendor>BioTech</vendor>
         <stock_quantity>100</stock_quantity>
         <name>Комплексный протеин для роста мышц и похудения BioTech Protein Power 4 кг фисташка</name>
@@ -122174,8 +122164,7 @@
         <promo_price>4167</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7652016104_kompleksnyj-protein-dlya.jpg</picture>
-        <picture>https://images.prom.ua/7882135537_kompleksnyj-protein-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3277279231.jpg</picture>
         <vendor>BioTech</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Комплексный протеин для роста мышц и похудения BioTech Protein Power 4 кг белый шоколад</name>
@@ -125630,14 +125619,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3291634867" available="true">
-        <price>648</price>
-        <promo_price>544</promo_price>
+      <offer id="3291634867" available="false">
+        <price>772</price>
+        <promo_price>648</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447631_vitamin-c-1000.jpg</picture>
         <vendor>GymBeam</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витамин C 1000 мг таблетки GymBeam 180 tab — поддержка иммунитета и синтез коллагена</name>
         <name_ua>Вітамін C 1000 мг таблетки GymBeam 180 tab — підтримка імунітету та синтез коллагена</name_ua>
         <description><![CDATA[<p><strong>Витамин C 1000 мг таблетки GymBeam 180 tab — поддержка иммунитета и синтез коллагена</strong></p><p>Витамин C GymBeam, Германия, 1000 мг на порцию</p><p><strong>Кому подойдёт:</strong></p><ul><li>Поддерживает нормальное функционирование иммунной системы</li><li>Помогает снижать усталость и укреплять нервную систему</li><li>Участвует в образовании коллагена для кожи, костей и суставов</li><li>Помогает усваивать железо</li></ul><p><strong>Противопоказания:</strong> Не для детей, беременных и кормящих женщин. Индивидуальная непереносимость компонентов. При заболеваниях и приёме лекарств — проконсультируйтесь с врачом.</p><p><strong>Состав (на порцию 1 таблетка): Витамин C (L-аскорбиновая кислота) — 1000 мг; Экстракт плодов шиповника 4:1 (Rosa canina) — 50 мг. Наполнитель: микрокристаллическая целлюлоза; антислеживающий агент: стеарат магния.:</strong></p><ul><li>Витамин C (L-аскорбиновая кислота) — 1000 мг</li><li>Экстракт плодов шиповника 4:1 (Rosa canina) — 50 мг</li><li>Наполнитель: микрокристаллическая целлюлоза</li><li>Антислеживающий агент: стеарат магния</li></ul><p><strong>Особенности:</strong></p><ul><li>1000 мг витамина C на порцию</li><li>добавлен экстракт шиповника 4:1</li><li>поддержка синтеза коллагена и иммунитета</li></ul><p><strong>Свойства:</strong> Поддерживает иммунитет, снижение усталости и синтез коллагена.</p><p><strong>Как принимать:</strong> По 1 таблетке в день. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: GymBeam</li><li>Линейка: —</li><li>Фасовка: 180 tab</li><li>Количество порций: 180</li><li>Форма выпуска: таблетки</li><li>Страна производителя: Германия</li></ul><p><em>Диетическая добавка. Не является лекарственным средством. Не используйте как замену полноценного рациона. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>
@@ -132143,6 +132132,7 @@
         <param name="Упаковка">Пластиковая банка</param>
         <param name="Форма выпуска">Таблетки</param>
         <param name="Количество в упаковке">90</param>
+        <param name="Тип">Шиповник</param>
         <param name="Форма випуску">Таблетки</param>
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
@@ -132404,14 +132394,14 @@
         <param name="Стать">Чоловічий, Жіночий</param>
         <param name="Вікова група">Від 18 років</param>
       </offer>
-      <offer id="3325865410" available="true">
-        <price>861</price>
-        <promo_price>723</promo_price>
+      <offer id="3325865410" available="false">
+        <price>1024</price>
+        <promo_price>860</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656560332_kollagen-gidrolizovannyj-govyazhij.jpg</picture>
         <vendor>NOW</vendor>
-        <stock_quantity>100</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Коллаген гидролизованный говяжий пептиды I и III типа порошок без вкуса для суставов и костей NOW Collagen Peptides 227 г</name>
         <name_ua>Колаген гідролізований яловичий пептиди I і III типу порошок без смаку для суглобів і кісток NOW Collagen Peptides 227 г</name_ua>
         <description><![CDATA[<p><strong>Коллаген гидролизованный говяжий пептиды I и III типа порошок без вкуса для суставов и костей NOW Collagen Peptides 227 г</strong></p><p>Коллаген гидролизованный NOW Collagen Peptides — говяжьи коллагеновые пептиды I и III типа в порошке без вкуса, США. В порции 11 г — 10 г коллагена и 40 ккал, других ингредиентов в банке нет.</p><p><strong>Кому подойдёт:</strong></p><ul><li>Тем, кто бережёт суставы и кости при регулярных тренировках или с возрастом: гидролизованный коллаген поддерживает крепкие кости и здоровые суставы.</li><li>Тем, кто ухаживает за кожей изнутри: пептиды коллагена I и III типа поддерживают гладкость и увлажнённость кожи.</li><li>Тем, кому нужен коллаген без вкуса и без добавок: порошок размешивают в воде, соке или любимом напитке, он не меняет его вкус.</li><li>Тем, кто хочет попробовать коллаген в порошке: 227 г — около 21 порции по 2 ровные столовые ложки в день.</li></ul><p><strong>Противопоказания:</strong> Не для детей, беременных и кормящих женщин. Индивидуальная непереносимость компонентов. При заболеваниях и приёме лекарств — проконсультируйтесь с врачом.</p><p><strong>Состав (на порцию 11 г — 2 ровные столовые ложки):</strong></p><ul><li>Калорийность — 40 ккал</li><li>Белок — 10 г</li><li>Гидролизованный коллаген (без BSE) — 10 г</li><li>Других ингредиентов нет</li></ul><p><strong>Особенности:</strong></p><ul><li>Пептиды коллагена I и III типа из говяжьего сырья</li><li>Один ингредиент: без ароматизаторов, подсластителей и наполнителей</li><li>Halal, Non-GMO; без глютена, сои, кукурузы и молока</li></ul><p><strong>Свойства:</strong> Коллаген составляет около 30% белка в организме. Пептиды коллагена I и III типа поддерживают крепкие кости и здоровые суставы, а также гладкость и увлажнённость кожи. В одной порции 10 г коллагенового белка.</p><p><strong>Как принимать:</strong> 2 ровные столовые ложки (11 г) в день размешать в воде, соке или другом напитке. Продукт продаётся по весу, а не по объёму, поэтому порошок в банке может осесть. Не превышайте рекомендуемую суточную дозу.</p><p><strong>Характеристики:</strong></p><ul><li>Бренд: NOW</li><li>Линейка: Collagen Peptides</li><li>Фасовка: 227 г</li><li>Количество порций: около 21</li><li>Вкус: без вкуса</li><li>Форма выпуска: порошок</li><li>Страна производителя: США</li></ul><p><em>Диетическая добавка. Не является лекарственным средством. Не используйте как замену полноценного рациона. Состав приведён по данным производителя — сверяйте с этикеткой на упаковке.</em></p>]]></description>

@@ -1168,7 +1168,10 @@ def build_rozetka_feed(prom_offers, supplier_feed):
             FLOORED.append(final_id)
         # Rozetka sells at <price> (promo_price is ignored), so the test adds a
         # crossed-out <price_old> = price / 0.70 and leaves <price> as is.
-        price_old = math.ceil(base_price / STIM_DIVISOR) if is_stim(o["name"], o["category_id"]) else None
+        # 27.12.2026 (owner): like on Prom - every offer shows a crossed-out
+        # <price_old> = price / 0.84 (-16%); test products -30% (STIM_DIVISOR).
+        # <price> (what the buyer pays) is not changed by this.
+        price_old = math.ceil(base_price / (STIM_DIVISOR if is_stim(o["name"], o["category_id"]) else 0.84))
         resolved.append({
             # Offer id must stay exactly as first imported into Pricecreator
             # (15.09): Pricecreator/Rozetka match items by offer id, so it is

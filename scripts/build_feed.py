@@ -70,6 +70,7 @@ except FileNotFoundError:
     ID_TO_ARTICLE_EXTRA = {}
 UNMATCHED = []
 FLOORED = []
+COD_ADDED = []
 
 # Frozen supplier article -> offer id exactly as imported into Pricecreator
 # on 2026-09-15. Never change these ids: Rozetka links items by offer id.
@@ -180,6 +181,10 @@ MANUAL_PICTURE_OVERRIDES = {
 # single servings, bars, accessories and meal replacers (jams, pastes,
 # syrups). New products are covered automatically.
 SALE_FLOOR = 500
+# 27.12.2026 (owner): cheap offers (sale price below 122 UAH) get the cash-on-
+# delivery transfer fee (20 UAH + 2%) added to the sale price, so a single
+# cheap item paid on delivery does not lose money.
+COD_ADD_BELOW = 122
 AUTO_FLOOR_SKIP_CATS = {"4653703"}   # meal replacers
 AUTO_FLOOR_SKIP_RE = re.compile(
     r"батончик|\bbar\b|\bbars\b|печень|печив|cookie|вафл|"
@@ -1171,6 +1176,10 @@ def build_rozetka_feed(prom_offers, supplier_feed):
         # 27.12.2026 (owner): like on Prom - every offer shows a crossed-out
         # <price_old> = price / 0.84 (-16%); test products -30% (STIM_DIVISOR).
         # <price> (what the buyer pays) is not changed by this.
+        if base_price < COD_ADD_BELOW:
+            base_price = base_price + int(20 + 0.02 * base_price)
+            promo_price = math.ceil(base_price * 0.84)
+            COD_ADDED.append(final_id)
         price_old = math.ceil(base_price / (STIM_DIVISOR if is_stim(o["name"], o["category_id"]) else 0.84))
         resolved.append({
             # Offer id must stay exactly as first imported into Pricecreator
@@ -1295,6 +1304,7 @@ def main():
     etree.ElementTree(root).write(OUTPUT_PATH, xml_declaration=True, encoding="UTF-8", pretty_print=True)
     print(f"Wrote {n_written}/{n_total} offers to {OUTPUT_PATH}")
     print(f"Sale floor {SALE_FLOOR} UAH applied to {len(FLOORED)} offers")
+    print(f"COD fee added to {len(COD_ADDED)} offers cheaper than {COD_ADD_BELOW} UAH")
     if UNMATCHED:
         # Not fatal, but must be visible: these offers are priced from a cost
         # guessed from the Prom price, without the supplier RRP floor.

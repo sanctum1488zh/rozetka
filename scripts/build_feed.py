@@ -542,6 +542,20 @@ TARGET_MARGIN = 0.07  # 21.11.2026: owner chose 7% (was 5%)
 # fee goes from 1.5% to 1.7% on 18.12.2026). Applied last, after margin,
 # RRP floor, market cap and PRICE_FLOOR_OVERRIDES; rounded up to 1 UAH.
 PRICE_UPLIFT = 0.002
+# 27.12.2026: owner's order - stimulating discount test. For protein (273294)
+# and joint products the crossed-out price shows -30% instead of -16%;
+# promo_price (what the buyer pays) and margin are unchanged. The test ends
+# by itself after STIM_UNTIL (old -16% comes back).
+STIM_DIVISOR = 0.70
+STIM_UNTIL = "2027-01-10"
+STIM_CATEGORIES = {"273294"}
+STIM_NAME_RE = re.compile(r"хондро|глюкозамин|глюкозамін|суглоб|сустав|коллаген|колаген|collagen", re.I)
+
+
+def is_stim(name, category_id):
+    if datetime.now().strftime("%Y-%m-%d") > STIM_UNTIL:
+        return False
+    return category_id in STIM_CATEGORIES or bool(STIM_NAME_RE.search(name or ""))
 K_PROM = (1 + TARGET_MARGIN) / ((1 - 0.16) * (1 - 0.1889))  # for back-solving implied cost from a Prom price
 
 # ---------------------------------------------------------------
@@ -1113,6 +1127,8 @@ def build_rozetka_feed(prom_offers, supplier_feed):
         if PRICE_UPLIFT:
             promo_price = math.ceil(round(promo_price * (1 + PRICE_UPLIFT), 6))
             base_price = math.ceil(promo_price / 0.84)
+        if is_stim(o["name"], o["category_id"]):
+            base_price = math.ceil(promo_price / STIM_DIVISOR)
         resolved.append({
             # Offer id must stay exactly as first imported into Pricecreator
             # (15.09): Pricecreator/Rozetka match items by offer id, so it is

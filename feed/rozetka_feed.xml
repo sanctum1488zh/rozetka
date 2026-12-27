@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-27 13:55">
+<yml_catalog date="2026-12-27 13:59">
   <shop>
     <name>ProteinPlus</name>
     <company>ProteinPlus</company>
@@ -1093,8 +1093,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950404" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7638655702_hitozan-s-hromom.jpg</picture>
@@ -1143,8 +1143,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950406" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3160950406.png</picture>
@@ -1168,8 +1168,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950407" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/2563339627_l-karnitin-shipuchie-tabletki.jpg</picture>
@@ -1834,8 +1834,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950444" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875677057_cla-konyugirovannaya-linolevaya.jpg</picture>
@@ -2882,8 +2882,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950495" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7638657765_atsetil-l-karnitin-acetyl-l-carnitine.jpg</picture>
@@ -2907,8 +2907,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950498" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875632201_kompleks-s-l-karnitinom.jpg</picture>
@@ -15788,8 +15788,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167792636" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7638658000_yablochnyj-uksus-california.jpg</picture>
@@ -15813,8 +15813,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167850985" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7653314816_l-karnitin-tartrat-l-carnitine.jpg</picture>
@@ -18741,9 +18741,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868836" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656555981_kollagenovye-tripeptidy-5000.jpg</picture>
@@ -19084,8 +19084,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868853" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7874622717_biotin-5000-mkg.jpg</picture>
@@ -19139,8 +19139,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868855" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656556238_spirulina-v-kapsulah.jpg</picture>
@@ -20015,8 +20015,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868896" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875652326_chesnok-v-kapsulah.jpg</picture>
@@ -20662,8 +20662,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868921" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656556828_kompleks-rastitelnyh-ekstraktov.jpg</picture>
@@ -22030,8 +22030,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868980" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7874621309_spirulina-organicheskaya-v.jpg</picture>
@@ -22244,8 +22244,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868991" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875642293_kastorovoe-maslo-kosmeticheskoe.jpg</picture>
@@ -22266,8 +22266,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868992" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557389_kelp-laminariya-v.jpg</picture>
@@ -22724,8 +22724,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0914901" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557555_mindalnoe-maslo-kosmeticheskoe.jpg</picture>
@@ -22799,8 +22799,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869017" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7875638753_omega-3-rybij-zhir.jpg</picture>
@@ -22908,8 +22908,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869023" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557630_fermenty-dlya-pischevareniya.jpg</picture>
@@ -23066,8 +23066,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869029" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875641084_chesnok-v-kapsulah.jpg</picture>
@@ -23246,8 +23246,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869043" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875678316_spirulina-v-tabletkah.jpg</picture>
@@ -23563,8 +23563,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869064" available="true">
-        <price>483</price>
-        <promo_price>405</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875639206_rastoropsha-ekstrakt-150.jpg</picture>
@@ -23695,8 +23695,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869072" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557973_gotu-kola-ekstrakt.jpg</picture>
@@ -23960,8 +23960,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869337" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7656558082_ekstrakt-zelenogo-chaya.jpg</picture>
@@ -24196,8 +24196,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869348" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875668625_spirulina-v-tabletkah.jpg</picture>
@@ -24325,9 +24325,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869353" available="false">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656558201_yantarnaya-kislota-dlya.jpg</picture>
@@ -24722,8 +24722,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869370" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656558311_biotin-5000-mkg.jpg</picture>
@@ -25299,8 +25299,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1177201" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7656558437_melissa-ekstrakt-320.jpg</picture>
@@ -25686,8 +25686,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169868951" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557108_kajenskij-perets-500.jpg</picture>
@@ -26723,9 +26723,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1891901" available="false">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656558896_kurkuma-v-kapsulah.jpg</picture>
@@ -26825,8 +26825,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869467" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7720671789_lyutserna-ekstrakt-v.jpg</picture>
@@ -27871,8 +27871,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869509" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875665697_spirulina-v-tabletkah.jpg</picture>
@@ -28051,8 +28051,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869516" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656559489_spirulina-v-tabletkah.jpg</picture>
@@ -28506,8 +28506,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869534" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7656559653_omega-3-rybij-zhir.jpg</picture>
@@ -28895,8 +28895,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869550" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875666992_ekstrakt-artishoka-250.jpg</picture>
@@ -29131,8 +29131,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869559" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875633624_ashvaganda-ekstrakt-kornya.jpg</picture>
@@ -29420,8 +29420,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869573" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876094283_zhelezo-85-mg.jpg</picture>
@@ -29471,8 +29471,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869575" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656559993_biotin-10000-mkg.jpg</picture>
@@ -29661,8 +29661,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2080201" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875647268_maka-peruanskaya-ekstrakt.jpg</picture>
@@ -29714,8 +29714,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869860" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656560083_kompleks-dlya-pecheni.jpg</picture>
@@ -29947,8 +29947,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869870" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656560128_kompleks-ot-stressa.jpg</picture>
@@ -30125,8 +30125,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869877" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7656560209_kompleks-dlya-immuniteta.jpg</picture>
@@ -30229,8 +30229,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869881" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875677060_berberin-10-mg.jpg</picture>
@@ -30389,8 +30389,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869888" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875633341_ashvaganda-ekstrakt-kornya.jpg</picture>
@@ -30714,8 +30714,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869904" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7874574395_kompleks-dlya-pecheni.jpg</picture>
@@ -31539,8 +31539,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869941" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653724</categoryId>
         <picture>https://images.prom.ua/7681030617_probiotiki-v-shipuchih.jpg</picture>
@@ -31594,8 +31594,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869943" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7668530071_spirulina-organicheskaya-v.jpg</picture>
@@ -32669,9 +32669,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869983" available="false">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681031018_kollagen-morskoj-v.jpg</picture>
@@ -33304,8 +33304,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169870008" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875634105_dzhimnema-400-mg.jpg</picture>
@@ -33327,8 +33327,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169870009" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681032479_kelp-laminariya-i.jpg</picture>
@@ -33541,8 +33541,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169870018" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875634115_maka-peruanskaya-ekstrakt.jpg</picture>
@@ -33724,8 +33724,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169870028" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875634108_biotin-5000-mkg.jpg</picture>
@@ -33778,8 +33778,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169870031" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681032815_kompleks-dlya-sna.jpg</picture>
@@ -34192,8 +34192,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169870048" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875707317_biotin-5000-mkg.jpg</picture>
@@ -43651,8 +43651,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676382" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770057_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -43705,8 +43705,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1001810" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/ba1b044ebebb7e02.png</picture>
@@ -43731,8 +43731,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1001801" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/39899d54f80585c3.png</picture>
@@ -43757,8 +43757,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1001805" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/b70be080d3308019.png</picture>
@@ -43783,8 +43783,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1001804" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/19ca518e11ea2cc2.png</picture>
@@ -43809,8 +43809,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676388" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/50921895d3b60555.png</picture>
@@ -48298,8 +48298,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738410" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618407_kreatin-monogidrat-shipuchie.jpg</picture>
@@ -48722,8 +48722,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3175738425" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7668618407_kreatin-monogidrat-shipuchie.jpg</picture>
@@ -50121,8 +50121,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2437501" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669254657_magnij-s-vitaminom.jpg</picture>
@@ -50174,8 +50174,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0209001" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875651187_tsink-bisglitsinat-dlya.jpg</picture>
@@ -50201,8 +50201,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0716001" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669254660_tsink-glyukonat-dlya.jpg</picture>
@@ -50309,8 +50309,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0798901" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875649019_multivitaminy-v-shipuchih.jpg</picture>
@@ -50636,8 +50636,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1009501" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669254808_kompleks-magniya-karbonat.jpg</picture>
@@ -50800,8 +50800,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1098801" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669254814_kompleks-magniya-karbonat.jpg</picture>
@@ -50910,8 +50910,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1090601" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875653702_tsink-glyukonat-dlya.jpg</picture>
@@ -51241,8 +51241,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2385401" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255403_tsink-tsitrat-s.jpg</picture>
@@ -51298,8 +51298,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2305501" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875646594_magnij-tsitrat-dlya.jpg</picture>
@@ -51494,8 +51494,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1874801" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255480_tsink-pikolinat-dlya.jpg</picture>
@@ -51682,8 +51682,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2028101" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255569_kompleks-magniya-karbonat.jpg</picture>
@@ -51710,8 +51710,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2322301" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255572_zhelezo-glitsinat-dlya.jpg</picture>
@@ -51808,8 +51808,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1932101" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255580_tsink-pikolinat-v.jpg</picture>
@@ -51829,8 +51829,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2344901" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255582_tsink-tsitrat-v.jpg</picture>
@@ -51850,8 +51850,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2441701" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255671_magnij-glitsinat-v.jpg</picture>
@@ -51914,8 +51914,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2110201" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255674_kompleks-magniya-hlorid.jpg</picture>
@@ -52023,8 +52023,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2182101" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875633621_magnij-tsitrat-s.jpg</picture>
@@ -52090,8 +52090,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2429701" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255712_magnij-tsitrat-s.jpg</picture>
@@ -52177,8 +52177,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2234901" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255718_magnij-tsitrat-v.jpg</picture>
@@ -52220,8 +52220,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1062301" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255720_tsink-v-tabletkah.jpg</picture>
@@ -52240,8 +52240,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2268001" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255721_tsink-glyukonat-v.jpg</picture>
@@ -52261,8 +52261,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2250601" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255723_magnij-tsitrat-s.jpg</picture>
@@ -52325,8 +52325,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2225001" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255779_tsink-tsitrat-v.jpg</picture>
@@ -52540,8 +52540,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2351101" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255929_kompleks-magniya-tsitrat.jpg</picture>
@@ -52584,8 +52584,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2364901" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255931_tsink-v-tabletkah.jpg</picture>
@@ -52646,8 +52646,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2400001" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255934_magnij-tsitrat-s.jpg</picture>
@@ -52782,8 +52782,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2441801" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255963_magnij-tsitrat-v.jpg</picture>
@@ -52845,8 +52845,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2241501" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7669255966_zhelezo-bisglitsinat-helat.jpg</picture>
@@ -52891,8 +52891,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0674901" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7670961825_kofein-v-kapsulah.jpg</picture>
@@ -52912,8 +52912,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3176911687" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875652325_guarana-ekstrakt-v.jpg</picture>
@@ -53188,8 +53188,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3176911698" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875664527_kofein-v-kapsulah.jpg</picture>
@@ -53383,8 +53383,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3177008902" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7671039899_tsink-ostrovit-zinc.jpg</picture>
@@ -54209,8 +54209,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1939301" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875651805_izotonik-s-elektrolitami.jpg</picture>
@@ -59292,8 +59292,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2236901" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7676443457_tsink-tsitrat-dlya.jpg</picture>
@@ -59566,8 +59566,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049930" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876159639_vitamin-a-10000.jpg</picture>
@@ -59835,8 +59835,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049941" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680747522_kaltsij-karbonat-s.jpg</picture>
@@ -59889,8 +59889,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049943" available="true">
-        <price>498</price>
-        <promo_price>418</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7874622720_vitamin-b1-tiamin.jpg</picture>
@@ -60042,8 +60042,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049949" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876159064_vitamin-b6-piridoksin.jpg</picture>
@@ -60094,8 +60094,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0605501" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680747818_vitamin-b12-tsianokobalamin.jpg</picture>
@@ -60837,8 +60837,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049980" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875670903_tsink-glyukonat-dlya.jpg</picture>
@@ -60865,8 +60865,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049981" available="true">
-        <price>498</price>
-        <promo_price>418</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875651185_hrom-pikolinat-dlya.jpg</picture>
@@ -60892,8 +60892,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049982" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7874621176_hrom-pikolinat-dlya.jpg</picture>
@@ -61047,8 +61047,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1952001" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876098918_kalij-hlorid-dlya.jpg</picture>
@@ -61259,8 +61259,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049996" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875637438_folievaya-kislota-800.jpg</picture>
@@ -61310,8 +61310,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182049998" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680749257_tsink-glitsinat-dlya.jpg</picture>
@@ -61365,8 +61365,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1953301" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875633635_hrom-pikolinat-dlya.jpg</picture>
@@ -61392,8 +61392,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2480501" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680749549_vitamin-d3-2000.jpg</picture>
@@ -61419,8 +61419,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050002" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680749551_vitamin-d3-2000.jpg</picture>
@@ -61495,8 +61495,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050005" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680749558_multivitaminy-v-shipuchih.jpg</picture>
@@ -61522,8 +61522,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050006" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875649022_multivitaminy-v-shipuchih.jpg</picture>
@@ -62038,8 +62038,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050025" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680750301_vitamin-d3-2000.jpg</picture>
@@ -62243,8 +62243,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050033" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680750522_tsink-bisglitsinat-dlya.jpg</picture>
@@ -62513,8 +62513,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050042" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875666674_tsink-glyukonat-dlya.jpg</picture>
@@ -62700,8 +62700,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050049" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680750921_kompleks-magniya-karbonat.jpg</picture>
@@ -62859,8 +62859,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050055" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875642866_vitamin-a-10000.jpg</picture>
@@ -62934,8 +62934,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050058" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875637939_vitamin-d3-1000.jpg</picture>
@@ -62989,8 +62989,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0738101" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875709162_vitamin-d3-400.jpg</picture>
@@ -63121,8 +63121,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050065" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876158323_hrom-gtf-dlya.jpg</picture>
@@ -63149,8 +63149,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050066" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875637442_tsink-glyukonat-dlya.jpg</picture>
@@ -63363,8 +63363,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050075" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680751772_vitamin-c-1000.jpg</picture>
@@ -63500,8 +63500,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050079" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875638417_vitamin-d3-2000.jpg</picture>
@@ -63632,9 +63632,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050084" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875674809_kaltsij-karbonat-s.jpg</picture>
@@ -63742,8 +63742,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050088" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875671994_kaltsij-magnij-i.jpg</picture>
@@ -63881,8 +63881,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050093" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875671998_vitamin-d3-2000.jpg</picture>
@@ -63961,8 +63961,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050096" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680752472_folievaya-kislota-800.jpg</picture>
@@ -64065,8 +64065,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050100" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7874621641_selen-l-selenometionin-dlya.jpg</picture>
@@ -64244,8 +64244,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050107" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875638426_bor-glitsinat-dlya.jpg</picture>
@@ -64373,8 +64373,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050112" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875672000_vitamin-d3-1000.jpg</picture>
@@ -64424,8 +64424,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050114" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680753063_vitamin-d3-4000.jpg</picture>
@@ -64530,8 +64530,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050118" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875647261_vitamin-c-1000.jpg</picture>
@@ -64928,9 +64928,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1018601" available="false">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680753694_kaltsij-karbonat-dlya.jpg</picture>
@@ -65063,8 +65063,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050139" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875665699_vitamin-c-500.jpg</picture>
@@ -65146,8 +65146,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050142" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680754012_vitaminy-dlya-volos.jpg</picture>
@@ -65170,8 +65170,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2373401" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680754014_magnij-laktat-b6.jpg</picture>
@@ -65360,8 +65360,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1064001" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680754029_vitamin-c-1000.jpg</picture>
@@ -65439,8 +65439,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050153" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875636959_multivitaminy-i-mineraly.jpg</picture>
@@ -65874,8 +65874,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1128901" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680754736_vitamin-d3-2000.jpg</picture>
@@ -65902,8 +65902,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050169" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7874590219_multivitaminy-i-mineraly.jpg</picture>
@@ -66035,8 +66035,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050175" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875678318_selen-l-selenometionin-dlya.jpg</picture>
@@ -66133,8 +66133,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050179" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680755026_vitamin-d3-4000.jpg</picture>
@@ -66161,8 +66161,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1158401" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680755029_tsink-tsitrat-dlya.jpg</picture>
@@ -66538,8 +66538,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050730" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875649028_vitamin-c-1000.jpg</picture>
@@ -66649,8 +66649,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050734" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875634112_tsink-tsitrat-dlya.jpg</picture>
@@ -66893,9 +66893,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050743" available="false">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680756045_vitaminy-dlya-zhenschin.jpg</picture>
@@ -67162,8 +67162,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050753" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680756373_tsink-pikolinat-dlya.jpg</picture>
@@ -67352,8 +67352,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2442501" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680756658_vitamin-d3-.jpg</picture>
@@ -67565,8 +67565,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050768" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875675293_vitamin-d3-2000.jpg</picture>
@@ -67592,8 +67592,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1878701" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875668028_vitamin-d3-2000.jpg</picture>
@@ -67674,8 +67674,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050772" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875671990_vitamin-k-100.jpg</picture>
@@ -68171,8 +68171,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050791" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680757779_magnij-helat-b6.jpg</picture>
@@ -68200,8 +68200,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050792" available="true">
-        <price>499</price>
-        <promo_price>419</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680757780_vitaminy-dlya-detej.jpg</picture>
@@ -68227,8 +68227,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050793" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875652885_kalij-tsitrat-dlya.jpg</picture>
@@ -68337,8 +68337,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050797" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680757786_selen-dlya-muzhchin.jpg</picture>
@@ -68629,8 +68629,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050808" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680758192_vitamin-c-1000.jpg</picture>
@@ -68788,8 +68788,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050814" available="true">
-        <price>499</price>
-        <promo_price>419</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875634870_bor-tsitrataspartatglitsinat-s.jpg</picture>
@@ -69051,8 +69051,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050824" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875649551_magnij-helat-b6.jpg</picture>
@@ -69135,8 +69135,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050827" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680758579_vitaminy-dlya-detej.jpg</picture>
@@ -69211,8 +69211,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050830" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680758826_vitamin-d3-4000.jpg</picture>
@@ -69455,8 +69455,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2455701" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875676305_hrom-pikolinat-dlya.jpg</picture>
@@ -69482,8 +69482,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050839" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680758841_multivitaminy-dlya-muzhchin.jpg</picture>
@@ -69634,8 +69634,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050845" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875632410_vitaminy-gruppy-b.jpg</picture>
@@ -70004,9 +70004,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050860" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875652879_kaltsij-karbonat-dlya.jpg</picture>
@@ -70084,8 +70084,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050862" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680759505_vitamin-c-1000.jpg</picture>
@@ -70301,8 +70301,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050870" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875632206_vitaminy-dlya-muzhchin.jpg</picture>
@@ -70410,8 +70410,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050874" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875634110_tsink-tsitrat-dlya.jpg</picture>
@@ -70518,8 +70518,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2147401" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680759835_vitamin-d3-4000.jpg</picture>
@@ -70842,8 +70842,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050890" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680760278_vitamin-d3-2500.jpg</picture>
@@ -71079,8 +71079,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050899" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876101265_med-tsitrat-dlya.jpg</picture>
@@ -71233,8 +71233,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050905" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680760595_multivitaminy-i-mineraly.jpg</picture>
@@ -71256,8 +71256,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050907" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680760598_vitamin-c-500.jpg</picture>
@@ -71340,8 +71340,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050910" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875678308_tsink-pikolinat-dlya.jpg</picture>
@@ -71446,8 +71446,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050914" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875675284_vitamin-d3-1000.jpg</picture>
@@ -71474,8 +71474,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050915" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875657962_tsink-pikolinat-dlya.jpg</picture>
@@ -71502,8 +71502,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050916" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680760819_vitamin-c-500.jpg</picture>
@@ -71529,8 +71529,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050917" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680760821_hrom-pikolinat-dlya.jpg</picture>
@@ -71740,8 +71740,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050925" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875675896_magnij-karbonat-s.jpg</picture>
@@ -71850,8 +71850,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050930" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875677565_selen-dlya-muzhchin.jpg</picture>
@@ -72290,8 +72290,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2425901" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680761516_vitaminy-dlya-detej.jpg</picture>
@@ -72417,8 +72417,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050950" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875677064_vitamin-c-1000.jpg</picture>
@@ -72502,8 +72502,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050953" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875642290_tsink-pikolinat-dlya.jpg</picture>
@@ -72557,8 +72557,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050069" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7874622270_tsink-pikolinat-dlya.jpg</picture>
@@ -72612,8 +72612,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050955" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680761792_multivitaminy-i-mineraly.jpg</picture>
@@ -72719,8 +72719,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050959" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680761799_vitamin-d3-2000.jpg</picture>
@@ -72774,8 +72774,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050961" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680761803_tsink-glitsinat-dlya.jpg</picture>
@@ -72830,8 +72830,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182050964" available="true">
-        <price>498</price>
-        <promo_price>418</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680761976_magnij-tsitrat-dlya.jpg</picture>
@@ -72987,8 +72987,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2391001" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876098245_tsink-helat-s.jpg</picture>
@@ -73067,8 +73067,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051414" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680762239_selen-l-selenometionin-dlya.jpg</picture>
@@ -73177,8 +73177,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051417" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680762245_vitamin-d3-2000.jpg</picture>
@@ -73202,8 +73202,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2480601" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680762246_vitamin-d3-4000.jpg</picture>
@@ -73314,9 +73314,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051422" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875666668_kaltsij-magnij-i.jpg</picture>
@@ -73396,8 +73396,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051426" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875633631_tsink-glyukonat-pikolinat.jpg</picture>
@@ -73476,8 +73476,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051429" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875634106_tsink-pikolinat-dlya.jpg</picture>
@@ -73504,8 +73504,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2417601" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875666659_zma-tsink-magnij.jpg</picture>
@@ -73669,8 +73669,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051436" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875637434_vitamin-c-1000.jpg</picture>
@@ -73776,8 +73776,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051440" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680762536_vitamin-d3-4000.jpg</picture>
@@ -73860,8 +73860,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0546601" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680762540_folievaya-kislota-400.jpg</picture>
@@ -73938,8 +73938,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051446" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875669745_tsink-pikolinat-dlya.jpg</picture>
@@ -73964,8 +73964,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051447" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876100703_bor-tsitrat-dlya.jpg</picture>
@@ -74015,8 +74015,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051449" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875634872_niatsin-b3-500.jpg</picture>
@@ -74148,8 +74148,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051454" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7680762851_tsink-dlya-muzhchin.jpg</picture>
@@ -74176,8 +74176,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182051455" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875667623_vitaminy-gruppy-b.jpg</picture>
@@ -74313,8 +74313,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182217154" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7876157774_5-htp-50-mg.jpg</picture>
@@ -74537,8 +74537,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182217163" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7681015901_zhelezo-helat-14.jpg</picture>
@@ -75303,8 +75303,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0587801" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7681018373_omega-3-rybij-zhir.jpg</picture>
@@ -75918,8 +75918,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182217213" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557979_gamk-gaba-500.jpg</picture>
@@ -75945,8 +75945,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182217214" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875661375_5-htp-100-mg.jpg</picture>
@@ -75997,9 +75997,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182217216" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875667619_hondroprotektor-dlya-sustavov.jpg</picture>
@@ -77100,8 +77100,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2233701" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656559553_gamk-gaba-750.jpg</picture>
@@ -77485,8 +77485,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1909801" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681029275_5-htp-50-mg.jpg</picture>
@@ -77851,8 +77851,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182218521" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7681032816_5-htp-100-mg.jpg</picture>
@@ -79622,8 +79622,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2454301" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875651303_lizin-l-lysine-v.jpg</picture>
@@ -79777,8 +79777,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245239" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875637935_taurin-taurine-v.jpg</picture>
@@ -80375,8 +80375,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1018801" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681070543_triptofan-l-tryptophan-poroshok.jpg</picture>
@@ -81154,8 +81154,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245296" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875651304_taurin-taurine-v.jpg</picture>
@@ -81363,8 +81363,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245304" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875677559_taurin-taurine-v.jpg</picture>
@@ -81494,8 +81494,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245309" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681071867_taurin-taurine-v.jpg</picture>
@@ -81903,8 +81903,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245328" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875667617_lizin-l-lysine-v.jpg</picture>
@@ -82604,8 +82604,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245356" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681072854_glitsin-glycine-poroshok.jpg</picture>
@@ -82656,8 +82656,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245359" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681072863_beta-alanin-beta-alanine-v.jpg</picture>
@@ -83302,8 +83302,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245385" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681073794_teanin-l-theanine-v.jpg</picture>
@@ -84462,8 +84462,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321713" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/2061668718_izotonik-s-elektrolitami.jpg</picture>
@@ -84487,8 +84487,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321705" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321705.webp</picture>
@@ -84745,8 +84745,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321727" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247056_elektrolity-v-shipuchih.jpg</picture>
@@ -84977,8 +84977,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321736" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321736.webp</picture>
@@ -85132,8 +85132,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321741" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247201_elektrolity-v-shipuchih.jpg</picture>
@@ -85157,8 +85157,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321718" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681246867_elektrolity-v-shipuchih.jpg</picture>
@@ -85407,8 +85407,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321751" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247438_elektrolity-v-shipuchih.jpg</picture>
@@ -85432,8 +85432,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321752" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/2061668718_izotonik-s-elektrolitami.jpg</picture>
@@ -86439,8 +86439,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2417701" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7682450540_tribulus-v-zhelatinovyh.jpg</picture>
@@ -86690,8 +86690,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182839149" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7682450656_tribulus-40-saponinov.jpg</picture>
@@ -91080,8 +91080,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770766" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>531</price>
+        <promo_price>446</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/ddfc11f40ff40449.jpg</picture>
@@ -91101,8 +91101,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770767" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>533</price>
+        <promo_price>447</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/0617ca82a234e454.jpg</picture>
@@ -91163,8 +91163,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770770" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/3343810919_arahisovaya-pasta-kranch.jpg</picture>
@@ -91270,8 +91270,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770775" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7875641255_sous-bez-sahara.jpg</picture>
@@ -91472,8 +91472,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770785" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7874586437_sous-bez-sahara.jpg</picture>
@@ -91515,8 +91515,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770788" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7875641256_sous-bez-sahara.jpg</picture>
@@ -91583,8 +91583,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1818201" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>514</price>
+        <promo_price>431</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/f2202946b6ae91da.jpg</picture>
@@ -91717,8 +91717,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770797" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>510</price>
+        <promo_price>428</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/2238784bf4806618.jpg</picture>
@@ -91828,8 +91828,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="1818203" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>509</price>
+        <promo_price>427</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/d6b0dd8828193b0e.jpg</picture>
@@ -91850,8 +91850,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770803" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/3343817485_arahisovaya-pasta-kremovaya.jpg</picture>
@@ -91871,8 +91871,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770804" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>533</price>
+        <promo_price>447</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/f6fd1234d5745859.jpg</picture>
@@ -91892,8 +91892,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2454601" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684464481_proteinovaya-pasta-spred-20.jpg</picture>
@@ -91914,8 +91914,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770806" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7874586442_sous-bez-sahara.jpg</picture>
@@ -91937,8 +91937,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770807" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>531</price>
+        <promo_price>446</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7874585033_kapli-podslastitel-s-aromatizatorom.jpg</picture>
@@ -91959,8 +91959,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770808" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>533</price>
+        <promo_price>447</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/548fd3fc7f3be114.jpg</picture>
@@ -92132,8 +92132,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770816" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7875641257_sous-bez-sahara.jpg</picture>
@@ -92156,8 +92156,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770817" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>533</price>
+        <promo_price>447</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7875643019_kapli-podslastitel-s-aromatizatorom.jpg</picture>
@@ -94470,8 +94470,8 @@
         <param name="Форма випуску">Рідка</param>
       </offer>
       <offer id="3191950781" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7701762858_vitamin-b12-metilkobalamin.jpg</picture>
@@ -98924,8 +98924,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194670501" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>533</price>
+        <promo_price>447</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7874585034_kapli-podslastitel-s-aromatizatorom.jpg</picture>
@@ -98946,8 +98946,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194670502" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>531</price>
+        <promo_price>446</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7874585035_kapli-podslastitel-s-aromatizatorom.jpg</picture>
@@ -98968,8 +98968,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194670503" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>531</price>
+        <promo_price>446</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/29810f4c17b2ffbc.jpg</picture>
@@ -99818,8 +99818,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3200909148" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7720671792_magnij-tsitrat-b6.jpg</picture>
@@ -100725,8 +100725,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="000032380" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/ed7a3beaa3e55cfe.jpg</picture>
@@ -100750,8 +100750,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="000032385" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875667608_l-karnitin-tartrat-zhidkij.jpg</picture>
@@ -100776,8 +100776,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="000032386" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875667611_l-karnitin-tartrat-zhidkij.jpg</picture>
@@ -100906,8 +100906,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="000032413" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7728746154_zhelezo-dlya-zhenschin.jpg</picture>
@@ -101145,8 +101145,8 @@
         <param name="Колір">Синій</param>
       </offer>
       <offer id="000034245" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875666660_vitamin-d3-4000.jpg</picture>
@@ -101352,8 +101352,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="000034621" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875667625_magnij-b6-zhidkij.jpg</picture>
@@ -103080,8 +103080,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230671167" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7875646585_kreatin-monogidrat-poroshok.jpg</picture>
@@ -103106,8 +103106,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230671168" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7875646586_kreatin-monogidrat-poroshok.jpg</picture>
@@ -103401,8 +103401,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230675330" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247056_elektrolity-v-shipuchih.jpg</picture>
@@ -103724,8 +103724,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230675685" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>511</price>
+        <promo_price>429</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7875632617_omega-3-6-9-s.jpg</picture>
@@ -103774,8 +103774,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230675687" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875665701_ekstrakt-zelenogo-chaya.jpg</picture>
@@ -105199,8 +105199,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097242" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>525</price>
+        <promo_price>441</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017143_arahisovaya-pasta-tom.jpg</picture>
@@ -105221,8 +105221,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097243" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>574</price>
+        <promo_price>482</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794017146_arahisovaya-pasta-tom.jpg</picture>
@@ -105826,8 +105826,8 @@
         <param name="Тип">Классические лямки-петля</param>
       </offer>
       <offer id="3235097266" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875678317_chesnok-v-kapsulah.jpg</picture>
@@ -105850,9 +105850,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097267" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875664535_kurkumin-ekstrakt-dlya.jpg</picture>
@@ -106082,9 +106082,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097276" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875633623_kollagen-gidrolizovannyj-govyazhij.jpg</picture>
@@ -106137,8 +106137,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097278" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875678315_msm-metilsulfonilmetan-ostrovit.jpg</picture>
@@ -106163,8 +106163,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097279" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7794017507_letsitin-podsolnechnyj-poroshok.jpg</picture>
@@ -106187,8 +106187,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097280" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7794017509_ekstrakt-klyukvy-s.jpg</picture>
@@ -106210,8 +106210,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097281" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875664525_ashvaganda-dlya-muzhchin.jpg</picture>
@@ -106287,8 +106287,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097284" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875652881_rastoropsha-silimarin-100.jpg</picture>
@@ -106309,8 +106309,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097285" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7794017585_omega-3-rybij-zhir.jpg</picture>
@@ -106387,8 +106387,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097289" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7875676465_omega-3-rybij-zhir.jpg</picture>
@@ -106414,8 +106414,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097290" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7794017592_omega-3-rybij-zhir.jpg</picture>
@@ -106519,8 +106519,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097294" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7794017599_maka-peruanskaya-ekstrakt.jpg</picture>
@@ -106567,8 +106567,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097296" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875663310_ekstrakt-kornya-zhenshenya.jpg</picture>
@@ -106617,8 +106617,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097298" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653724</categoryId>
         <picture>https://images.prom.ua/7875662214_prebiotik-fruktooligosaharidy-fos.jpg</picture>
@@ -106644,8 +106644,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097299" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653724</categoryId>
         <picture>https://images.prom.ua/7875664534_inulin-prebiotik-poroshok.jpg</picture>
@@ -106721,8 +106721,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097302" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7794017651_biotin-10000-mkg.jpg</picture>
@@ -106747,9 +106747,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097303" available="false">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <price_old>715</price_old>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875662216_kollagen-gidrolizovannyj-s.jpg</picture>
@@ -106827,8 +106827,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097306" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875633339_biotin-2500-mkg.jpg</picture>
@@ -106957,8 +106957,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097311" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017776_l-arginin-poroshok-nosorog.jpg</picture>
@@ -106983,8 +106983,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097312" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875665696_l-arginin-500-mg.jpg</picture>
@@ -107059,8 +107059,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097315" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017783_glyutamin-poroshok-dlya.jpg</picture>
@@ -107162,8 +107162,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097319" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017849_glitsin-1600-mg.jpg</picture>
@@ -107332,8 +107332,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097326" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017874_taurin-poroshok-dlya.jpg</picture>
@@ -107358,8 +107358,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097327" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875664533_l-teanin-nosorog-l-theanine.jpg</picture>
@@ -107382,8 +107382,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097328" available="true">
-        <price>477</price>
-        <promo_price>400</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7794017876_l-teanin-200-mg.jpg</picture>
@@ -107431,8 +107431,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097330" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875664531_l-tirozin-nosorog-l-tyrosine.jpg</picture>
@@ -107623,8 +107623,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097338" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875649547_vitaminy-gruppy-v.jpg</picture>
@@ -107650,8 +107650,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097339" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875632991_vitaminy-gruppy-v.jpg</picture>
@@ -107677,8 +107677,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097340" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875678310_vitamin-v1-tiamin.jpg</picture>
@@ -107886,8 +107886,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097348" available="true">
-        <price>477</price>
-        <promo_price>400</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875657965_vitamin-d3-.jpg</picture>
@@ -108142,8 +108142,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097358" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7794018055_multivitaminy-s-helatami.jpg</picture>
@@ -108168,8 +108168,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097359" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875632989_multivitaminy-ostrovit-vit-and-min.jpg</picture>
@@ -108194,8 +108194,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097360" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7794018057_multivitaminy-ostrovit-vit-and-min.jpg</picture>
@@ -108217,8 +108217,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097361" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875632988_multivitaminy-12-vitaminov.jpg</picture>
@@ -108271,8 +108271,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097363" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>559</price>
+        <promo_price>469</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7794018059_tsink-pikolinat-25.jpg</picture>
@@ -108297,8 +108297,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097364" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875663311_pikolinat-hroma-dlya.jpg</picture>
@@ -108323,8 +108323,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097365" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875665694_magnij-v6-tsitrat.jpg</picture>
@@ -108350,8 +108350,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097366" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>505</price>
+        <promo_price>424</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7794018089_zma-magnij-tsink.jpg</picture>
@@ -108373,8 +108373,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097367" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875663308_kaltsij-tsitrat-poroshok.jpg</picture>
@@ -108455,8 +108455,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097370" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875633340_pikolinat-hroma-200.jpg</picture>
@@ -108481,8 +108481,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097371" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875657963_marganets-bisglitsinat-ostrovit.jpg</picture>
@@ -108504,8 +108504,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097372" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875678313_magnij-v6-tsitrat.jpg</picture>
@@ -108530,8 +108530,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097373" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875678314_zma-magnij-tsink.jpg</picture>
@@ -108553,8 +108553,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097374" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875633338_zma-magnij-tsink.jpg</picture>
@@ -108580,8 +108580,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097375" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875675282_tsitrat-kaliya-poroshok.jpg</picture>
@@ -108631,8 +108631,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097378" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875657964_elektrolity-s-vitaminom.jpg</picture>
@@ -108655,8 +108655,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097379" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875633626_elektrolity-s-magniem.jpg</picture>
@@ -108679,8 +108679,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097380" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7794018209_guarana-dlya-pohudeniya.jpg</picture>
@@ -108703,8 +108703,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097381" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7794018210_guarana-dlya-pohudeniya.jpg</picture>
@@ -108727,8 +108727,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097382" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875651801_kofein-200-mg.jpg</picture>
@@ -108751,8 +108751,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097383" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875646589_kofein-200-mg.jpg</picture>
@@ -108775,8 +108775,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097384" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>574</price>
+        <promo_price>482</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7794018213_arahisovaya-pasta-tom.jpg</picture>
@@ -108991,8 +108991,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097393" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875664529_sinefrin-20-mg.jpg</picture>
@@ -109015,8 +109015,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097394" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>541</price>
+        <promo_price>454</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7875662222_kreatin-gidrohlorid-2000.jpg</picture>
@@ -109117,8 +109117,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097398" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>514</price>
+        <promo_price>431</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7875668030_kreatin-monogidrat-mikronizirovannyj.jpg</picture>
@@ -109141,8 +109141,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097399" available="false">
-        <price>473</price>
-        <promo_price>397</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7794018308_kreatin-monogidrat-poroshok.jpg</picture>
@@ -109282,8 +109282,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097404" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7794018315_tribulus-ekstrakt-90.jpg</picture>
@@ -110356,8 +110356,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3236065138" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7795910309_proteinovaya-pasta-spred-20.jpg</picture>
@@ -112106,8 +112106,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3238779361" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7875664526_mukuna-400-mg.jpg</picture>
@@ -114223,8 +114223,8 @@
         <param name="Розмір">M</param>
       </offer>
       <offer id="3242448579" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653731</categoryId>
         <picture>https://images.prom.ua/7814808638_rastitelnye-steroly-v.jpg</picture>
@@ -114444,8 +114444,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448588" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875649550_magnij-b6-helat.jpg</picture>
@@ -114948,8 +114948,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448608" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7874613384_sous-bez-sahara.jpg</picture>
@@ -115392,8 +115392,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448626" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>525</price>
+        <promo_price>441</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809164_artishok-ekstrakt-s.jpg</picture>
@@ -115415,8 +115415,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448627" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7814809166_kaskara-kompleks-s.jpg</picture>
@@ -115438,8 +115438,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448628" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>525</price>
+        <promo_price>441</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7814809167_glitsin-glycine-aminokislota.jpg</picture>
@@ -115485,8 +115485,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448630" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875651302_l-arginin-arginine-v.jpg</picture>
@@ -115681,8 +115681,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448638" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>536</price>
+        <promo_price>450</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876154915_tsink-bisglitsinat-v.jpg</picture>
@@ -115857,8 +115857,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448645" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809298_vitamin-c-s.jpg</picture>
@@ -115932,8 +115932,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448648" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876154916_multivitaminy-i-mineraly.jpg</picture>
@@ -115983,8 +115983,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448650" available="false">
-        <price>79</price>
-        <promo_price>66</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7814809303_energetik-gazirovannyj-bez.jpg</picture>
@@ -116029,8 +116029,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448652" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809307_tsink-oksid-v.jpg</picture>
@@ -116076,8 +116076,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448654" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7814809310_rastoropsha-ekstrakt-s.jpg</picture>
@@ -116151,8 +116151,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448657" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7814809381_ashvaganda-ksm-66-ekstrakt.jpg</picture>
@@ -116176,8 +116176,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448658" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7814809383_biotin-kapsuly-dlya.jpg</picture>
@@ -116224,8 +116224,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448660" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809388_magnij-helat-bisglitsinat.jpg</picture>
@@ -116272,8 +116272,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448662" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7814809391_berberin-iz-indijskogo.jpg</picture>
@@ -116366,8 +116366,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448666" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>547</price>
+        <promo_price>459</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809471_ashvaganda-zhevatelnye-pastilki.jpg</picture>
@@ -116414,8 +116414,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448668" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876154910_vitaminy-gruppy-b.jpg</picture>
@@ -116463,8 +116463,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448670" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>564</price>
+        <promo_price>473</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7876155546_omega-3-rybij.jpg</picture>
@@ -116559,8 +116559,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448675" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809485_kaltsij-tsitrat-v.jpg</picture>
@@ -116724,8 +116724,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448683" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809607_kalij-tsitrat-v.jpg</picture>
@@ -116746,8 +116746,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448684" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>502</price>
+        <promo_price>421</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7876154347_gartsiniya-kambodzhijskaya-ekstrakt.jpg</picture>
@@ -116769,8 +116769,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448685" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7814809609_tsink-bisglitsinat-v.jpg</picture>
@@ -116861,8 +116861,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448689" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876154345_vitamin-b5-pantotenovaya.jpg</picture>
@@ -117160,8 +117160,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448701" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876154340_vitamin-d3-v.jpg</picture>
@@ -117186,8 +117186,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448702" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7876154339_vitaminy-gruppy-b.jpg</picture>
@@ -118113,8 +118113,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3243728663" available="true">
-        <price>466</price>
-        <promo_price>391</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7875651306_taurin-taurine-v.jpg</picture>
@@ -118634,8 +118634,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3247195381" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/7825109625_kreatin-monogidrat-shipuchie.jpg</picture>
@@ -118733,8 +118733,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3252452154" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7838345541_omega-3-rybij-zhir.jpg</picture>
@@ -118944,8 +118944,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3254209453" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7874622712_biotin-vitamin-b7.jpg</picture>
@@ -120360,8 +120360,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3260548429" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875657961_folievaya-kislota-veganskaya.jpg</picture>
@@ -120990,8 +120990,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3260548454" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7855815722_vitamin-d3-v.jpg</picture>
@@ -121613,8 +121613,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3263418127" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>511</price>
+        <promo_price>429</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875663808_kofein-v-kapsulah.jpg</picture>
@@ -122072,8 +122072,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3265942504" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7876216087_izotonik-v-tabletkah.jpg</picture>
@@ -122290,8 +122290,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3266017684" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7875649991_zhenshen-s-vitaminami.jpg</picture>
@@ -122680,8 +122680,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877311" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>543</price>
+        <promo_price>456</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7882066108_5-htp-gidroksitriptofan-v.jpg</picture>
@@ -122705,8 +122705,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877312" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>550</price>
+        <promo_price>462</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7882066104_kora-muravinogo-dereva.jpg</picture>
@@ -122987,8 +122987,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877323" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7882063805_gartsiniya-kambodzhijskaya-ekstrakt.jpg</picture>
@@ -123067,8 +123067,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877327" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>559</price>
+        <promo_price>469</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7882062705_vitamin-d3-holekaltsiferol.jpg</picture>
@@ -123094,8 +123094,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877328" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7882062703_vitamin-b12-tsianokobalamin.jpg</picture>
@@ -123120,8 +123120,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877329" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7882062699_magnij-tsitrat-glitsinat.jpg</picture>
@@ -123148,8 +123148,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877330" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7882062694_zelenyj-chaj-list.jpg</picture>
@@ -123174,8 +123174,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877331" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>571</price>
+        <promo_price>479</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7882062691_holin-i-inozitol.jpg</picture>
@@ -123201,8 +123201,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3269877332" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>521</price>
+        <promo_price>437</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7882062688_vitaminy-gruppy-b-50.jpg</picture>
@@ -123689,8 +123689,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279238" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7905228962_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -123715,8 +123715,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279239" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770034_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -123741,8 +123741,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279240" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7905228966_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -123767,8 +123767,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279241" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7905228969_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -124045,8 +124045,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279251" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7656557984_ginkgo-biloba-ekstrakt.jpg</picture>
@@ -124264,8 +124264,8 @@
         <param name="Колір">Червоний</param>
       </offer>
       <offer id="3277279261" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7895761161_ashvaganda-ekstrakt-kornya.jpg</picture>
@@ -124289,9 +124289,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279262" available="true">
-        <price>597</price>
-        <price_old>853</price_old>
-        <promo_price>501</promo_price>
+        <price>524</price>
+        <price_old>749</price_old>
+        <promo_price>440</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7895761162_morskoj-kollagen-v.jpg</picture>
@@ -124316,8 +124316,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279263" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7895761163_ashvaganda-ekstrakt-kornya.jpg</picture>
@@ -124390,8 +124390,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279266" available="false">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7895761203_saharozamenitel-sukraloza-s.jpg</picture>
@@ -124412,8 +124412,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279267" available="true">
-        <price>597</price>
-        <promo_price>501</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7895761204_inozitol-mio-inozitol-vitamin.jpg</picture>
@@ -126399,8 +126399,8 @@
         <param name="Тип">Ленточный</param>
       </offer>
       <offer id="3291634841" available="false">
-        <price>274</price>
-        <promo_price>230</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447330_magnij-laktat-dlya.jpg</picture>
@@ -126423,8 +126423,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634842" available="false">
-        <price>327</price>
-        <promo_price>274</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/7926447331_omega-3-dlya-serdtsa.jpg</picture>
@@ -126494,8 +126494,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634845" available="false">
-        <price>304</price>
-        <promo_price>255</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447434_hrom-pikolinat-dlya.jpg</picture>
@@ -126518,8 +126518,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634846" available="false">
-        <price>359</price>
-        <promo_price>301</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7926447435_ashvaganda-ekstrakt-500.jpg</picture>
@@ -126590,8 +126590,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634849" available="false">
-        <price>349</price>
-        <promo_price>293</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447438_vitamin-e-200.jpg</picture>
@@ -126612,8 +126612,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634850" available="false">
-        <price>397</price>
-        <promo_price>333</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447439_magnij-375-mg.jpg</picture>
@@ -126708,8 +126708,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634854" available="true">
-        <price>277</price>
-        <promo_price>232</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7926447443_zhiroszhigatel-s-sinefrinom.jpg</picture>
@@ -126731,8 +126731,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634855" available="false">
-        <price>381</price>
-        <promo_price>320</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7926447547_energetik-s-kofeinom.jpg</picture>
@@ -126844,8 +126844,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634860" available="true">
-        <price>381</price>
-        <promo_price>320</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447552_zhelezo-sposobstvuet-obrazovaniyu.jpg</picture>
@@ -126867,8 +126867,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634861" available="false">
-        <price>409</price>
-        <promo_price>343</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447553_zhelezo-helat-podderzhivaet.jpg</picture>
@@ -126890,8 +126890,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634862" available="true">
-        <price>162</price>
-        <promo_price>136</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447554_hrom-pikolinat-tabletki.jpg</picture>
@@ -126983,8 +126983,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634866" available="true">
-        <price>393</price>
-        <promo_price>330</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447630_vitamin-b2-kapsuly.jpg</picture>
@@ -127079,8 +127079,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634870" available="true">
-        <price>491</price>
-        <promo_price>412</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/7926447634_gamk-s-melatoninom.jpg</picture>
@@ -127127,8 +127127,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634872" available="true">
-        <price>311</price>
-        <promo_price>261</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447636_zma-tsink-magnij.jpg</picture>
@@ -127152,8 +127152,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634873" available="false">
-        <price>278</price>
-        <promo_price>233</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447637_tsink-pikolinat-15.jpg</picture>
@@ -127176,8 +127176,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634874" available="false">
-        <price>184</price>
-        <promo_price>154</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7926447638_tsink-oksid-15.jpg</picture>
@@ -128460,8 +128460,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3299850638" available="false">
-        <price>384</price>
-        <promo_price>322</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7945656216_magnij-malat-dlya.jpg</picture>
@@ -132309,8 +132309,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865349" available="true">
-        <price>498</price>
-        <promo_price>418</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/8010538890_uglevody-poroshok-s.jpg</picture>
@@ -132333,8 +132333,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865350" available="true">
-        <price>498</price>
-        <promo_price>418</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/8010538891_uglevody-poroshok-s.jpg</picture>
@@ -132357,8 +132357,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865351" available="true">
-        <price>498</price>
-        <promo_price>418</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
         <picture>https://images.prom.ua/8010538892_uglevody-poroshok-s.jpg</picture>
@@ -132746,8 +132746,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865365" available="true">
-        <price>390</price>
-        <promo_price>327</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/8010540368_kreatin-monogidrat-poroshok.jpg</picture>
@@ -132772,8 +132772,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865366" available="true">
-        <price>390</price>
-        <promo_price>327</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/8010540369_kreatin-monogidrat-poroshok.jpg</picture>
@@ -132798,8 +132798,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865367" available="true">
-        <price>390</price>
-        <promo_price>327</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/8010540370_kreatin-monogidrat-poroshok.jpg</picture>
@@ -132824,8 +132824,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865368" available="true">
-        <price>390</price>
-        <promo_price>327</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/8010540371_kreatin-monogidrat-poroshok.jpg</picture>
@@ -132850,8 +132850,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865369" available="true">
-        <price>390</price>
-        <promo_price>327</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/8010540372_kreatin-monogidrat-poroshok.jpg</picture>
@@ -132977,8 +132977,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865374" available="true">
-        <price>453</price>
-        <promo_price>380</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/8010541045_guarana-ekstrakt-v.jpg</picture>
@@ -132999,8 +132999,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865375" available="true">
-        <price>420</price>
-        <promo_price>352</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8010541046_beta-alanin-beta-alanine-poroshok.jpg</picture>
@@ -133023,8 +133023,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865376" available="true">
-        <price>390</price>
-        <promo_price>327</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273293</categoryId>
         <picture>https://images.prom.ua/8010541048_kreatin-monogidrat-mikronizirovannyj.jpg</picture>
@@ -133072,8 +133072,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865378" available="true">
-        <price>420</price>
-        <promo_price>352</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8010541050_taurin-taurine-poroshok.jpg</picture>
@@ -133096,8 +133096,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865379" available="false">
-        <price>468</price>
-        <promo_price>393</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010541051_vitamin-e-v.jpg</picture>
@@ -133192,8 +133192,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865383" available="true">
-        <price>492</price>
-        <promo_price>413</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010541671_vitamin-c-s.jpg</picture>
@@ -133292,8 +133292,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865387" available="true">
-        <price>240</price>
-        <promo_price>201</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010541675_magnij-tsitrat-s.jpg</picture>
@@ -133525,8 +133525,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865397" available="false">
-        <price>498</price>
-        <promo_price>418</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010542438_vitamin-b6-piridoksin.jpg</picture>
@@ -133687,8 +133687,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865404" available="true">
-        <price>210</price>
-        <promo_price>176</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653717</categoryId>
         <picture>https://images.prom.ua/8010543211_omega-3-6-9-s.jpg</picture>
@@ -133900,8 +133900,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865413" available="true">
-        <price>428</price>
-        <promo_price>359</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010543970_vitamin-d3-v.jpg</picture>
@@ -133996,8 +133996,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865417" available="true">
-        <price>461</price>
-        <promo_price>387</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8010543974_tirozin-l-tyrosine-v.jpg</picture>
@@ -134019,8 +134019,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865418" available="true">
-        <price>453</price>
-        <promo_price>380</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/8010543975_hvosch-polevoj-horsetail.jpg</picture>
@@ -134378,8 +134378,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865433" available="true">
-        <price>345</price>
-        <promo_price>289</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010545571_inozitol-myo-inositol-v.jpg</picture>
@@ -134450,8 +134450,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865436" available="true">
-        <price>327</price>
-        <promo_price>274</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010545574_kalij-tsitrat-v.jpg</picture>
@@ -134472,8 +134472,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865437" available="true">
-        <price>390</price>
-        <promo_price>327</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010545575_inozitol-myo-inositol-v.jpg</picture>
@@ -134496,8 +134496,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865438" available="false">
-        <price>483</price>
-        <promo_price>405</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/8010545576_holin-i-inozitol.jpg</picture>
@@ -134518,8 +134518,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865439" available="true">
-        <price>420</price>
-        <promo_price>352</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/8010545577_gamk-gaba-s.jpg</picture>
@@ -134541,8 +134541,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865440" available="true">
-        <price>359</price>
-        <promo_price>301</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8010545578_lizin-l-lysine-v.jpg</picture>
@@ -134917,8 +134917,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3330983748" available="true">
-        <price>402</price>
-        <promo_price>337</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274390</categoryId>
         <picture>https://images.prom.ua/8023915735_gamk-gaba-v.jpg</picture>
@@ -135194,8 +135194,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192151" available="true">
-        <price>491</price>
-        <promo_price>412</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8026812600_beta-alanin-beta-alanine-poroshok.jpg</picture>
@@ -135218,8 +135218,8 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192152" available="true">
-        <price>491</price>
-        <promo_price>412</promo_price>
+        <price>500</price>
+        <promo_price>420</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8026812601_tsitrullin-malat-l-citrulline.jpg</picture>

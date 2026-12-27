@@ -543,11 +543,11 @@ TARGET_MARGIN = 0.07  # 21.11.2026: owner chose 7% (was 5%)
 # RRP floor, market cap and PRICE_FLOOR_OVERRIDES; rounded up to 1 UAH.
 PRICE_UPLIFT = 0.002
 # 27.12.2026: owner's order - stimulating discount test. For protein (273294)
-# and joint products the crossed-out price shows -30% instead of -16%;
-# promo_price (what the buyer pays) and margin are unchanged. The test ends
+# and joint products the feed adds <price_old> = price / 0.70 (-30%);
+# <price> (what the buyer pays on Rozetka) and margin are unchanged. The test ends
 # by itself after STIM_UNTIL (old -16% comes back).
 STIM_DIVISOR = 0.70
-STIM_UNTIL = "2000-01-01"   # 27.12: OFF - Rozetka sells at <price>, promo_price is ignored, so this raised the buyer price
+STIM_UNTIL = "2027-01-10"
 STIM_CATEGORIES = {"273294"}
 STIM_NAME_RE = re.compile(r"хондро|глюкозамин|глюкозамін|суглоб|сустав|коллаген|колаген|collagen", re.I)
 
@@ -1127,8 +1127,9 @@ def build_rozetka_feed(prom_offers, supplier_feed):
         if PRICE_UPLIFT:
             promo_price = math.ceil(round(promo_price * (1 + PRICE_UPLIFT), 6))
             base_price = math.ceil(promo_price / 0.84)
-        if is_stim(o["name"], o["category_id"]):
-            base_price = math.ceil(promo_price / STIM_DIVISOR)
+        # Rozetka sells at <price> (promo_price is ignored), so the test adds a
+        # crossed-out <price_old> = price / 0.70 and leaves <price> as is.
+        price_old = math.ceil(base_price / STIM_DIVISOR) if is_stim(o["name"], o["category_id"]) else None
         resolved.append({
             # Offer id must stay exactly as first imported into Pricecreator
             # (15.09): Pricecreator/Rozetka match items by offer id, so it is
@@ -1142,6 +1143,7 @@ def build_rozetka_feed(prom_offers, supplier_feed):
             "available": available,
             "base_price": base_price,
             "promo_price": promo_price,
+            "price_old": price_old,
             "picture": picture,
             "pictures": pictures,
             "country": country,
@@ -1171,6 +1173,8 @@ def build_rozetka_feed(prom_offers, supplier_feed):
         offer = etree.SubElement(offers_el, "offer", id=r["id"],
                                   available="true" if r["available"] else "false")
         etree.SubElement(offer, "price").text = str(r["base_price"])
+        if r.get("price_old"):
+            etree.SubElement(offer, "price_old").text = str(r["price_old"])
         etree.SubElement(offer, "promo_price").text = str(r["promo_price"])
         etree.SubElement(offer, "currencyId").text = "UAH"
         etree.SubElement(offer, "categoryId").text = r["category_id"]

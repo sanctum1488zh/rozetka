@@ -547,7 +547,7 @@ PRICE_UPLIFT = 0.002
 # promo_price (what the buyer pays) and margin are unchanged. The test ends
 # by itself after STIM_UNTIL (old -16% comes back).
 STIM_DIVISOR = 0.70
-STIM_UNTIL = "2027-01-10"
+STIM_UNTIL = "2000-01-01"   # 27.12: OFF - Rozetka sells at <price>, promo_price is ignored, so this raised the buyer price
 STIM_CATEGORIES = {"273294"}
 STIM_NAME_RE = re.compile(r"хондро|глюкозамин|глюкозамін|суглоб|сустав|коллаген|колаген|collagen", re.I)
 

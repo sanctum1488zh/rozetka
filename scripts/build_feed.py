@@ -69,6 +69,7 @@ try:
 except FileNotFoundError:
     ID_TO_ARTICLE_EXTRA = {}
 UNMATCHED = []
+FLOORED = []
 
 # Frozen supplier article -> offer id exactly as imported into Pricecreator
 # on 2026-09-15. Never change these ids: Rozetka links items by offer id.
@@ -172,6 +173,30 @@ MANUAL_PICTURE_OVERRIDES = {
 # and single-serving formats like shots/sachets/gels/sticks/cookies/mini
 # packs/RTD cans) -- do not auto-regenerate from a bracket scan without
 # the same exclusions re-applied and owner re-approval.
+# 27.12.2026: owner - Rozetka sells at <price> (promo_price is ignored), so
+# the 500 UAH floor applies to the SALE price (<price>), which is what the
+# commission bracket is based on (23.76% from 500 UAH). It covers the
+# November list below AND, by rule, every BADY product except samples /
+# single servings, bars, accessories and meal replacers (jams, pastes,
+# syrups). New products are covered automatically.
+SALE_FLOOR = 500
+AUTO_FLOOR_SKIP_CATS = {"4653703"}   # meal replacers
+AUTO_FLOOR_SKIP_RE = re.compile(
+    r"батончик|\bbar\b|\bbars\b|печень|печив|cookie|вафл|"
+    r"пробник|sample|тестер|tester|саше|пакетик|стик|stick|шот|\bshot|гель|\bgel\b|"
+    r"напит|drink|\brtd\b|мини|\bmini\b|порци|порці|"
+    r"шейкер|shaker|бутыл|пляшк|bottle|контейнер|таблетниц|"
+    r"(?<![\d.,])\d{1,2}(?:[.,]\d+)? ?(?:г|g|мл|ml)\b|\b1 ?(?:шт|таб|капс|caps|tab)",
+    re.I)
+
+
+def sale_floor_applies(final_id, name, category_id):
+    if final_id in PRICE_FLOOR_OVERRIDES:
+        return True
+    return (category_id in BADY_CATS and category_id not in AUTO_FLOOR_SKIP_CATS
+            and not AUTO_FLOOR_SKIP_RE.search(name or ""))
+
+
 PRICE_FLOOR_OVERRIDES = {
     "000032380": 500,
     "000032385": 500,
@@ -1134,13 +1159,13 @@ def build_rozetka_feed(prom_offers, supplier_feed):
             o["name"], o["name_ua"] or o["name"], o["category_id"])
         final_id = (PRICECREATOR_IDS.get(supplier_article or "")
                     or re.sub(r"[^A-Za-z0-9]", "", legacy_article or raw_code) or o["id"])
-        floor = PRICE_FLOOR_OVERRIDES.get(final_id)
-        if floor and promo_price < floor:
-            promo_price = floor
-            base_price = math.ceil(promo_price / 0.84)
         if PRICE_UPLIFT:
             promo_price = math.ceil(round(promo_price * (1 + PRICE_UPLIFT), 6))
             base_price = math.ceil(promo_price / 0.84)
+        if base_price < SALE_FLOOR and sale_floor_applies(final_id, o["name"], o["category_id"]):
+            base_price = SALE_FLOOR
+            promo_price = math.ceil(SALE_FLOOR * 0.84)
+            FLOORED.append(final_id)
         # Rozetka sells at <price> (promo_price is ignored), so the test adds a
         # crossed-out <price_old> = price / 0.70 and leaves <price> as is.
         price_old = math.ceil(base_price / STIM_DIVISOR) if is_stim(o["name"], o["category_id"]) else None
@@ -1266,6 +1291,7 @@ def main():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     etree.ElementTree(root).write(OUTPUT_PATH, xml_declaration=True, encoding="UTF-8", pretty_print=True)
     print(f"Wrote {n_written}/{n_total} offers to {OUTPUT_PATH}")
+    print(f"Sale floor {SALE_FLOOR} UAH applied to {len(FLOORED)} offers")
     if UNMATCHED:
         # Not fatal, but must be visible: these offers are priced from a cost
         # guessed from the Prom price, without the supplier RRP floor.

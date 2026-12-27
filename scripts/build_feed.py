@@ -69,6 +69,7 @@ try:
 except FileNotFoundError:
     ID_TO_ARTICLE_EXTRA = {}
 UNMATCHED = []
+AUTO_FLOORED = []
 
 # Frozen supplier article -> offer id exactly as imported into Pricecreator
 # on 2026-09-15. Never change these ids: Rozetka links items by offer id.
@@ -172,6 +173,27 @@ MANUAL_PICTURE_OVERRIDES = {
 # and single-serving formats like shots/sachets/gels/sticks/cookies/mini
 # packs/RTD cans) -- do not auto-regenerate from a bracket scan without
 # the same exclusions re-applied and owner re-approval.
+# 27.12.2026: owner's rule instead of a fixed list - every BADY product is
+# sold at a promo_price of at least 500 UAH (out of the 27% commission
+# bracket), EXCEPT samples / single servings, bars and accessories (and meal
+# replacers - jams, pastes, syrups - excluded the same way on 27.11).
+# New products are covered automatically.
+AUTO_FLOOR = 500
+AUTO_FLOOR_SKIP_CATS = {"4653703"}   # meal replacers
+AUTO_FLOOR_SKIP_RE = re.compile(
+    r"батончик|батончи|\bbar\b|\bbars\b|печень|печив|cookie|вафл|"
+    r"пробник|sample|тестер|tester|саше|пакетик|стик|stick|шот|\bshot|гель|\bgel\b|"
+    r"напит|drink|\brtd\b|мини|\bmini\b|порци|порці|"
+    r"шейкер|shaker|бутыл|пляшк|bottle|"
+    r"(?<![\d.,])\d{1,2}(?:[.,]\d+)? ?(?:г|g|мл|ml)\b|\b1 ?(?:шт|таб|капс|caps|tab)",
+    re.I)
+
+
+def auto_floor_applies(name, category_id):
+    return (category_id in BADY_CATS and category_id not in AUTO_FLOOR_SKIP_CATS
+            and not AUTO_FLOOR_SKIP_RE.search(name or ""))
+
+
 PRICE_FLOOR_OVERRIDES = {
     "000032380": 500,
     "000032385": 500,
@@ -1138,6 +1160,10 @@ def build_rozetka_feed(prom_offers, supplier_feed):
         if floor and promo_price < floor:
             promo_price = floor
             base_price = math.ceil(promo_price / 0.84)
+        elif promo_price < AUTO_FLOOR and auto_floor_applies(o["name"], o["category_id"]):
+            promo_price = AUTO_FLOOR
+            base_price = math.ceil(promo_price / 0.84)
+            AUTO_FLOORED.append(final_id)
         if PRICE_UPLIFT:
             promo_price = math.ceil(round(promo_price * (1 + PRICE_UPLIFT), 6))
             base_price = math.ceil(promo_price / 0.84)
@@ -1266,6 +1292,7 @@ def main():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     etree.ElementTree(root).write(OUTPUT_PATH, xml_declaration=True, encoding="UTF-8", pretty_print=True)
     print(f"Wrote {n_written}/{n_total} offers to {OUTPUT_PATH}")
+    print(f"Auto floor {AUTO_FLOOR} UAH applied to {len(AUTO_FLOORED)} BADY offers")
     if UNMATCHED:
         # Not fatal, but must be visible: these offers are priced from a cost
         # guessed from the Prom price, without the supplier RRP floor.

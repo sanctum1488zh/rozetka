@@ -59,6 +59,17 @@ try:
 except FileNotFoundError:
     ID_TO_ARTICLE = {}
 
+# 27.12.2026: Prom id -> supplier article for products added after the
+# id_to_article.json export, refreshed from the Prom API before every build
+# (scripts/refresh_id_map.py). Used ONLY to find the product in the supplier
+# feed (cost, RRP floor, availability); offer ids are derived as before.
+try:
+    with open(os.path.join(os.path.dirname(__file__), "..", "references", "id_to_article_extra.json"), encoding="utf-8") as _f:
+        ID_TO_ARTICLE_EXTRA = json.load(_f)
+except FileNotFoundError:
+    ID_TO_ARTICLE_EXTRA = {}
+UNMATCHED = []
+
 # Frozen supplier article -> offer id exactly as imported into Pricecreator
 # on 2026-09-15. Never change these ids: Rozetka links items by offer id.
 _PC_IDS_PATH = os.path.join(os.path.dirname(__file__), "..", "references", "pricecreator_ids.json")
@@ -1093,7 +1104,10 @@ def build_rozetka_feed(prom_offers, supplier_feed):
             or CODE_TO_ARTICLE.get(raw_code.zfill(9))
             or CODE_TO_ARTICLE.get(str(int(raw_code)).zfill(9) if raw_code.isdigit() else "")
         )
-        fe = supplier_feed.get(supplier_article) if supplier_article else None
+        price_article = supplier_article or ID_TO_ARTICLE_EXTRA.get(o["id"])
+        fe = supplier_feed.get(price_article) if price_article else None
+        if not fe:
+            UNMATCHED.append(o["id"])
         available = fe["available"] if fe else o["available"]
         # 20.11.2026: Prom photos are now the maintained source (the seller
         # updates them there), so they win over the supplier feed photo.
@@ -1113,7 +1127,7 @@ def build_rozetka_feed(prom_offers, supplier_feed):
         rrp = fe["rrp_uah"] if fe else None
         base_price, promo_price = compute_prices(o["price"], rrp, o["category_id"],
                                                  cost=fe.get("cost") if fe else None,
-                                                 market=MARKET_PRICES.get(supplier_article))
+                                                 market=MARKET_PRICES.get(price_article))
         if base_price is None or not picture:
             continue
         fixed_name, fixed_name_ua = apply_name_type_prefix(
@@ -1252,6 +1266,11 @@ def main():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     etree.ElementTree(root).write(OUTPUT_PATH, xml_declaration=True, encoding="UTF-8", pretty_print=True)
     print(f"Wrote {n_written}/{n_total} offers to {OUTPUT_PATH}")
+    if UNMATCHED:
+        # Not fatal, but must be visible: these offers are priced from a cost
+        # guessed from the Prom price, without the supplier RRP floor.
+        print(f"WARNING: {len(UNMATCHED)} Prom offers not found in the supplier feed "
+              f"(priced from the Prom price, no RRP floor). First ids: {', '.join(UNMATCHED[:20])}")
 
 
 if __name__ == "__main__":

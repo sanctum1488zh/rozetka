@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-27 13:26">
+<yml_catalog date="2026-12-27 13:55">
   <shop>
     <name>ProteinPlus</name>
     <company>ProteinPlus</company>
@@ -50478,7 +50478,7 @@
         <promo_price>784</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
-        <picture>https://images.prom.ua/7669254729_multivitaminy-i-mineraly.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_0387001.jpg</picture>
         <vendor>NOW</vendor>
         <article>03870-01</article>
         <stock_quantity>0</stock_quantity>
@@ -113392,7 +113392,7 @@
         <promo_price>2352</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7814806077_kazeinovyj-protein-mitsellyarnyj.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3242448546.jpg</picture>
         <vendor>Fitness Authority Nutrition</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Казеиновый протеин мицеллярный на ночь для роста мышц и похудения Fitness Authority Platinum Micellar Casein 1,5 кг</name>
@@ -113420,7 +113420,7 @@
         <promo_price>2352</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
-        <picture>https://images.prom.ua/7814806080_kazeinovyj-protein-mitsellyarnyj.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3242448547.jpg</picture>
         <vendor>Fitness Authority Nutrition</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Казеиновый протеин мицеллярный на ночь для роста мышц и похудения Fitness Authority Platinum Micellar Casein 1,5 кг Клубника</name>
@@ -115021,7 +115021,7 @@
         <promo_price>1691</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
-        <picture>https://images.prom.ua/7814808969_gejner-vysokobelkovyj-s.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3242448611.jpg</picture>
         <vendor>Premium Nutrition</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Гейнер высокобелковый с креатином и HMB для набора мышечной массы Premium Nutrition Test Mass Gainer 3 кг Ваниль</name>
@@ -115045,7 +115045,7 @@
         <promo_price>2953</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273297</categoryId>
-        <picture>https://images.prom.ua/7814808970_gejner-vysokobelkovyj-s.jpg</picture>
+        <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3242448612.jpg</picture>
         <vendor>Premium Nutrition</vendor>
         <stock_quantity>0</stock_quantity>
         <name>Гейнер высокобелковый с креатином и HMB для набора мышечной массы Premium Nutrition Test Mass Gainer 7 кг Тоффи</name>

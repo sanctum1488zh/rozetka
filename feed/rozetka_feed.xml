@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-27 15:19">
+<yml_catalog date="2026-12-27 15:28">
   <shop>
     <name>ProteinPlus</name>
     <company>ProteinPlus</company>
@@ -1888,9 +1888,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950443" available="true">
-        <price>104</price>
-        <price_old>124</price_old>
-        <promo_price>87</promo_price>
+        <price>126</price>
+        <price_old>150</price_old>
+        <promo_price>106</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875649024_l-karnitin-napitok-s.jpg</picture>
@@ -2496,9 +2496,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2081203" available="false">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7876215542_l-karnitin-l-carnitine-shot.jpg</picture>
@@ -2654,9 +2654,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3160950476" available="true">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3160950476.jpg</picture>
@@ -5042,9 +5042,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292165" available="false">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016028_syvorotochnyj-protein-dlya.jpg</picture>
@@ -12294,9 +12294,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167292412" available="false">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581232_syvorotochnyj-protein-dlya.jpg</picture>
@@ -16132,9 +16132,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3167850992" available="true">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7653314830_l-karnitin-l-carnitine-shot.jpg</picture>
@@ -31483,9 +31483,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3169869911" available="false">
-        <price>109</price>
-        <price_old>156</price_old>
-        <promo_price>91</promo_price>
+        <price>131</price>
+        <price_old>188</price_old>
+        <promo_price>111</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>274789</categoryId>
         <picture>https://images.prom.ua/7668529470_kollagen-govyazhij-10.jpg</picture>
@@ -35442,9 +35442,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007137" available="true">
-        <price>74</price>
-        <price_old>106</price_old>
-        <promo_price>62</promo_price>
+        <price>95</price>
+        <price_old>136</price_old>
+        <promo_price>80</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425810_proteinovyj-batonchik-13.jpg</picture>
@@ -35465,9 +35465,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007138" available="true">
-        <price>74</price>
-        <price_old>106</price_old>
-        <promo_price>62</promo_price>
+        <price>95</price>
+        <price_old>136</price_old>
+        <promo_price>80</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425813_proteinovyj-batonchik-13.jpg</picture>
@@ -35487,9 +35487,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007139" available="true">
-        <price>74</price>
-        <price_old>106</price_old>
-        <promo_price>62</promo_price>
+        <price>95</price>
+        <price_old>136</price_old>
+        <promo_price>80</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425817_proteinovyj-batonchik-13.jpg</picture>
@@ -35510,9 +35510,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007140" available="true">
-        <price>74</price>
-        <price_old>106</price_old>
-        <promo_price>62</promo_price>
+        <price>95</price>
+        <price_old>136</price_old>
+        <promo_price>80</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425824_proteinovyj-batonchik-13.jpg</picture>
@@ -35533,9 +35533,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007141" available="true">
-        <price>74</price>
-        <price_old>106</price_old>
-        <promo_price>62</promo_price>
+        <price>95</price>
+        <price_old>136</price_old>
+        <promo_price>80</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425826_proteinovyj-batonchik-13.jpg</picture>
@@ -35556,9 +35556,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007142" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425830_proteinovyj-batonchik-16.jpg</picture>
@@ -35578,9 +35578,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007143" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425832_proteinovyj-batonchik-16.jpg</picture>
@@ -35600,9 +35600,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007144" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425833_proteinovyj-batonchik-16.jpg</picture>
@@ -35622,9 +35622,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2352501" available="false">
-        <price>86</price>
-        <price_old>123</price_old>
-        <promo_price>72</promo_price>
+        <price>107</price>
+        <price_old>153</price_old>
+        <promo_price>90</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662425925_proteinovyj-batonchik-16.jpg</picture>
@@ -35924,9 +35924,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007159" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3173007159.png</picture>
@@ -35945,9 +35945,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007160" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7888307097_proteinovyj-batonchik-16.jpg</picture>
@@ -35966,9 +35966,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007161" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3173007161.png</picture>
@@ -35987,9 +35987,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007162" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3173007162.png</picture>
@@ -36008,9 +36008,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007163" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7888308056_proteinovyj-batonchik-16.jpg</picture>
@@ -36029,9 +36029,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007164" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7888308058_proteinovyj-batonchik-16.jpg</picture>
@@ -36050,9 +36050,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007165" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426160_proteinovyj-batonchik-12.jpg</picture>
@@ -36071,9 +36071,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007166" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426162_proteinovyj-batonchik-12.jpg</picture>
@@ -36093,9 +36093,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007167" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426163_proteinovyj-batonchik-12.jpg</picture>
@@ -36115,9 +36115,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007168" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426164_proteinovyj-batonchik-12.jpg</picture>
@@ -36137,9 +36137,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007169" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426167_proteinovyj-batonchik-12.jpg</picture>
@@ -36158,9 +36158,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007170" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426168_proteinovyj-batonchik-12.jpg</picture>
@@ -36180,9 +36180,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007171" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426169_proteinovyj-batonchik-12.jpg</picture>
@@ -36202,9 +36202,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007172" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426171_proteinovyj-batonchik-12.jpg</picture>
@@ -36224,9 +36224,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007173" available="true">
-        <price>100</price>
-        <price_old>143</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>175</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426172_proteinovyj-batonchik-13.jpg</picture>
@@ -36247,9 +36247,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007174" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426173_proteinovyj-batonchik-13.jpg</picture>
@@ -36270,9 +36270,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007175" available="true">
-        <price>100</price>
-        <price_old>143</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>175</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426228_proteinovyj-batonchik-13.jpg</picture>
@@ -36292,9 +36292,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007176" available="true">
-        <price>100</price>
-        <price_old>143</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>175</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426229_proteinovyj-batonchik-13.jpg</picture>
@@ -36315,9 +36315,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007177" available="true">
-        <price>100</price>
-        <price_old>143</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>175</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426230_proteinovyj-batonchik-13.jpg</picture>
@@ -36338,9 +36338,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007178" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426231_proteinovyj-batonchik-13.jpg</picture>
@@ -36360,9 +36360,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007179" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426232_proteinovyj-batonchik-13.jpg</picture>
@@ -36382,9 +36382,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007180" available="false">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426233_proteinovyj-batonchik-10.jpg</picture>
@@ -36404,9 +36404,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007181" available="false">
-        <price>91</price>
-        <price_old>130</price_old>
-        <promo_price>76</promo_price>
+        <price>112</price>
+        <price_old>160</price_old>
+        <promo_price>95</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426234_proteinovyj-batonchik-10.jpg</picture>
@@ -36426,9 +36426,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2327101" available="false">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426236_proteinovyj-batonchik-10.jpg</picture>
@@ -36448,9 +36448,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007183" available="false">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426239_proteinovyj-batonchik-10.jpg</picture>
@@ -36470,9 +36470,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007184" available="false">
-        <price>91</price>
-        <price_old>130</price_old>
-        <promo_price>76</promo_price>
+        <price>112</price>
+        <price_old>160</price_old>
+        <promo_price>95</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426240_proteinovyj-batonchik-10.jpg</picture>
@@ -36492,9 +36492,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007185" available="false">
-        <price>91</price>
-        <price_old>130</price_old>
-        <promo_price>76</promo_price>
+        <price>112</price>
+        <price_old>160</price_old>
+        <promo_price>95</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426498_proteinovyj-batonchik-10.jpg</picture>
@@ -36514,9 +36514,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007186" available="false">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426499_proteinovyj-batonchik-10.jpg</picture>
@@ -36536,9 +36536,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007187" available="false">
-        <price>114</price>
-        <price_old>163</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>195</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426503_proteinovyj-batonchik-10.jpg</picture>
@@ -36558,9 +36558,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007188" available="false">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426507_proteinovyj-batonchik-10.jpg</picture>
@@ -36580,9 +36580,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2195707" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_2195707.jpg</picture>
@@ -36601,9 +36601,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007190" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7876214915_proteinovyj-batonchik-22.jpg</picture>
@@ -36623,9 +36623,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007191" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426513_proteinovyj-batonchik-22.jpg</picture>
@@ -36645,9 +36645,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007192" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3173007192.jpg</picture>
@@ -36666,9 +36666,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007193" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192073_proteinovyj-batonchik-22.jpg</picture>
@@ -36688,9 +36688,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2195709" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_2195709.jpg</picture>
@@ -36709,9 +36709,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2195708" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7876215537_proteinovyj-batonchik-22.jpg</picture>
@@ -36731,9 +36731,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007196" available="true">
-        <price>65</price>
-        <price_old>93</price_old>
-        <promo_price>54</promo_price>
+        <price>86</price>
+        <price_old>123</price_old>
+        <promo_price>73</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426757_proteinovoe-pechene-11.jpg</picture>
@@ -36753,9 +36753,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007197" available="true">
-        <price>65</price>
-        <price_old>93</price_old>
-        <promo_price>54</promo_price>
+        <price>86</price>
+        <price_old>123</price_old>
+        <promo_price>73</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426758_proteinovoe-pechene-11.jpg</picture>
@@ -36775,9 +36775,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007198" available="true">
-        <price>65</price>
-        <price_old>93</price_old>
-        <promo_price>54</promo_price>
+        <price>86</price>
+        <price_old>123</price_old>
+        <promo_price>73</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426759_proteinovoe-pechene-11.jpg</picture>
@@ -36796,9 +36796,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007199" available="true">
-        <price>65</price>
-        <price_old>93</price_old>
-        <promo_price>54</promo_price>
+        <price>86</price>
+        <price_old>123</price_old>
+        <promo_price>73</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426760_proteinovoe-pechene-11.jpg</picture>
@@ -36818,9 +36818,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007200" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426761_proteinovyj-batonchik-20.jpg</picture>
@@ -36839,9 +36839,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007201" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426762_proteinovyj-batonchik-20.jpg</picture>
@@ -36861,9 +36861,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007202" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426763_proteinovyj-batonchik-20.jpg</picture>
@@ -36883,9 +36883,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007203" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426764_proteinovyj-batonchik-20.jpg</picture>
@@ -36905,9 +36905,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007204" available="true">
-        <price>68</price>
-        <price_old>98</price_old>
-        <promo_price>57</promo_price>
+        <price>89</price>
+        <price_old>128</price_old>
+        <promo_price>75</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426766_proteinovoe-pechene-10.jpg</picture>
@@ -36927,9 +36927,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007205" available="true">
-        <price>68</price>
-        <price_old>98</price_old>
-        <promo_price>57</promo_price>
+        <price>89</price>
+        <price_old>128</price_old>
+        <promo_price>75</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3173007205.jpg</picture>
@@ -36948,9 +36948,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007206" available="true">
-        <price>68</price>
-        <price_old>98</price_old>
-        <promo_price>57</promo_price>
+        <price>89</price>
+        <price_old>128</price_old>
+        <promo_price>75</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427160_proteinovoe-pechene-10.jpg</picture>
@@ -36970,9 +36970,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007207" available="true">
-        <price>68</price>
-        <price_old>98</price_old>
-        <promo_price>57</promo_price>
+        <price>89</price>
+        <price_old>128</price_old>
+        <promo_price>75</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427161_proteinovoe-pechene-10.jpg</picture>
@@ -36992,9 +36992,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007208" available="true">
-        <price>114</price>
-        <price_old>163</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>195</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427162_proteinovyj-batonchik-17.jpg</picture>
@@ -37014,9 +37014,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007209" available="true">
-        <price>114</price>
-        <price_old>163</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>195</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427163_proteinovyj-batonchik-17.jpg</picture>
@@ -37036,9 +37036,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007210" available="true">
-        <price>114</price>
-        <price_old>163</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>195</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427165_proteinovyj-batonchik-17.jpg</picture>
@@ -37058,9 +37058,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007211" available="true">
-        <price>114</price>
-        <price_old>163</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>195</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427166_proteinovyj-batonchik-17.jpg</picture>
@@ -37080,9 +37080,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007212" available="true">
-        <price>114</price>
-        <price_old>163</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>195</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427169_proteinovyj-batonchik-17.jpg</picture>
@@ -37102,9 +37102,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007213" available="true">
-        <price>114</price>
-        <price_old>163</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>195</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427170_proteinovyj-batonchik-17.jpg</picture>
@@ -37124,9 +37124,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007214" available="true">
-        <price>84</price>
-        <price_old>121</price_old>
-        <promo_price>70</promo_price>
+        <price>105</price>
+        <price_old>150</price_old>
+        <promo_price>89</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427174_proteinovyj-batonchik-21.jpg</picture>
@@ -37147,9 +37147,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007215" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427286_proteinovyj-batonchik-21.jpg</picture>
@@ -37170,9 +37170,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007216" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427287_proteinovyj-batonchik-21.jpg</picture>
@@ -37193,9 +37193,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007217" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427288_proteinovyj-batonchik-21.jpg</picture>
@@ -37216,9 +37216,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007218" available="true">
-        <price>84</price>
-        <price_old>121</price_old>
-        <promo_price>70</promo_price>
+        <price>105</price>
+        <price_old>150</price_old>
+        <promo_price>89</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427289_proteinovyj-batonchik-21.jpg</picture>
@@ -37239,9 +37239,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007219" available="true">
-        <price>68</price>
-        <price_old>98</price_old>
-        <promo_price>57</promo_price>
+        <price>89</price>
+        <price_old>128</price_old>
+        <promo_price>75</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427290_proteinovyj-batonchik-s.jpg</picture>
@@ -37261,9 +37261,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007221" available="true">
-        <price>64</price>
-        <price_old>92</price_old>
-        <promo_price>53</promo_price>
+        <price>85</price>
+        <price_old>122</price_old>
+        <promo_price>72</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427293_proteinovyj-batonchik-s.jpg</picture>
@@ -37283,9 +37283,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2482001" available="true">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427295_proteinovoe-pechene-dlya.jpg</picture>
@@ -37499,9 +37499,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007232" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427871_proteinovyj-batonchik-20.jpg</picture>
@@ -37521,9 +37521,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007233" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427872_proteinovyj-batonchik-20.jpg</picture>
@@ -37543,9 +37543,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007234" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427873_proteinovyj-batonchik-20.jpg</picture>
@@ -37564,9 +37564,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007235" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428021_proteinovyj-batonchik-20.jpg</picture>
@@ -37585,9 +37585,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007236" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428023_proteinovyj-batonchik-20.jpg</picture>
@@ -37607,9 +37607,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007239" available="true">
-        <price>75</price>
-        <price_old>108</price_old>
-        <promo_price>63</promo_price>
+        <price>96</price>
+        <price_old>138</price_old>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/e6b63585dedeaca3.jpg</picture>
@@ -37628,9 +37628,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007237" available="true">
-        <price>75</price>
-        <price_old>108</price_old>
-        <promo_price>63</promo_price>
+        <price>96</price>
+        <price_old>138</price_old>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428026_proteinovyj-myusli-batonchik-so.jpg</picture>
@@ -37649,9 +37649,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007238" available="false">
-        <price>75</price>
-        <price_old>108</price_old>
-        <promo_price>63</promo_price>
+        <price>96</price>
+        <price_old>138</price_old>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428031_proteinovyj-myusli-batonchik-so.jpg</picture>
@@ -37670,9 +37670,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007240" available="true">
-        <price>53</price>
-        <price_old>76</price_old>
-        <promo_price>44</promo_price>
+        <price>74</price>
+        <price_old>106</price_old>
+        <promo_price>63</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/9f8901ac57558eeb.jpg</picture>
@@ -37691,9 +37691,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007241" available="true">
-        <price>53</price>
-        <price_old>76</price_old>
-        <promo_price>44</promo_price>
+        <price>74</price>
+        <price_old>106</price_old>
+        <promo_price>63</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428044_proteinovyj-kokosovyj-batonchik.jpg</picture>
@@ -37713,9 +37713,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007242" available="true">
-        <price>53</price>
-        <price_old>76</price_old>
-        <promo_price>44</promo_price>
+        <price>74</price>
+        <price_old>106</price_old>
+        <promo_price>63</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428048_proteinovyj-kokosovyj-batonchik.jpg</picture>
@@ -37735,9 +37735,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007243" available="true">
-        <price>53</price>
-        <price_old>76</price_old>
-        <promo_price>44</promo_price>
+        <price>74</price>
+        <price_old>106</price_old>
+        <promo_price>63</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428052_proteinovyj-kokosovyj-batonchik.jpg</picture>
@@ -37756,9 +37756,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007244" available="true">
-        <price>53</price>
-        <price_old>76</price_old>
-        <promo_price>44</promo_price>
+        <price>74</price>
+        <price_old>106</price_old>
+        <promo_price>63</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428054_proteinovyj-kokosovyj-batonchik.jpg</picture>
@@ -37778,9 +37778,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007245" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428241_proteinovyj-batonchik-20.jpg</picture>
@@ -37799,9 +37799,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007246" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428244_proteinovyj-batonchik-20.jpg</picture>
@@ -37820,9 +37820,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007247" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428245_proteinovyj-batonchik-20.jpg</picture>
@@ -37841,9 +37841,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007248" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428247_proteinovyj-batonchik-20.jpg</picture>
@@ -37862,9 +37862,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007249" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428248_proteinovyj-batonchik-20.jpg</picture>
@@ -37883,9 +37883,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007250" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428250_proteinovyj-batonchik-20.jpg</picture>
@@ -37905,9 +37905,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007251" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428252_proteinovyj-batonchik-20.jpg</picture>
@@ -37927,9 +37927,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007253" available="true">
-        <price>83</price>
-        <price_old>119</price_old>
-        <promo_price>69</promo_price>
+        <price>104</price>
+        <price_old>149</price_old>
+        <promo_price>88</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428256_proteinovyj-batonchik-11.jpg</picture>
@@ -37948,9 +37948,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007252" available="true">
-        <price>83</price>
-        <price_old>119</price_old>
-        <promo_price>69</promo_price>
+        <price>104</price>
+        <price_old>149</price_old>
+        <promo_price>88</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428254_proteinovyj-batonchik-11.jpg</picture>
@@ -37970,9 +37970,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007254" available="true">
-        <price>79</price>
-        <price_old>113</price_old>
-        <promo_price>66</promo_price>
+        <price>100</price>
+        <price_old>143</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428259_proteinovyj-batonchik-11.jpg</picture>
@@ -37991,9 +37991,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007255" available="true">
-        <price>83</price>
-        <price_old>119</price_old>
-        <promo_price>69</promo_price>
+        <price>104</price>
+        <price_old>149</price_old>
+        <promo_price>88</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428317_proteinovyj-batonchik-11.jpg</picture>
@@ -38012,9 +38012,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007256" available="true">
-        <price>83</price>
-        <price_old>119</price_old>
-        <promo_price>69</promo_price>
+        <price>104</price>
+        <price_old>149</price_old>
+        <promo_price>88</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428319_proteinovyj-batonchik-11.jpg</picture>
@@ -38033,9 +38033,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007257" available="true">
-        <price>77</price>
-        <price_old>110</price_old>
-        <promo_price>64</promo_price>
+        <price>98</price>
+        <price_old>140</price_old>
+        <promo_price>83</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428320_proteinovyj-batonchik-bez.jpg</picture>
@@ -38055,9 +38055,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007258" available="true">
-        <price>77</price>
-        <price_old>110</price_old>
-        <promo_price>64</promo_price>
+        <price>98</price>
+        <price_old>140</price_old>
+        <promo_price>83</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428321_proteinovyj-batonchik-bez.jpg</picture>
@@ -38077,9 +38077,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007259" available="true">
-        <price>77</price>
-        <price_old>110</price_old>
-        <promo_price>64</promo_price>
+        <price>98</price>
+        <price_old>140</price_old>
+        <promo_price>83</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428323_proteinovyj-batonchik-bez.jpg</picture>
@@ -38099,9 +38099,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007260" available="true">
-        <price>77</price>
-        <price_old>110</price_old>
-        <promo_price>64</promo_price>
+        <price>98</price>
+        <price_old>140</price_old>
+        <promo_price>83</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428324_proteinovyj-batonchik-bez.jpg</picture>
@@ -38121,9 +38121,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007261" available="true">
-        <price>77</price>
-        <price_old>110</price_old>
-        <promo_price>64</promo_price>
+        <price>98</price>
+        <price_old>140</price_old>
+        <promo_price>83</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428325_proteinovyj-batonchik-bez.jpg</picture>
@@ -38143,9 +38143,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007262" available="true">
-        <price>64</price>
-        <price_old>92</price_old>
-        <promo_price>53</promo_price>
+        <price>85</price>
+        <price_old>122</price_old>
+        <promo_price>72</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428327_proteinovyj-kokosovyj-batonchik.jpg</picture>
@@ -38166,9 +38166,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007264" available="true">
-        <price>111</price>
-        <price_old>159</price_old>
-        <promo_price>93</promo_price>
+        <price>133</price>
+        <price_old>190</price_old>
+        <promo_price>112</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428328_proteinovoe-pechene-bez.jpg</picture>
@@ -38188,9 +38188,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007265" available="true">
-        <price>100</price>
-        <price_old>143</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>175</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428329_proteinovyj-batonchik-19.jpg</picture>
@@ -38210,9 +38210,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007266" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428447_proteinovyj-veganskij-batonchik.jpg</picture>
@@ -38233,9 +38233,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007267" available="false">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428450_proteinovyj-batonchik-17.jpg</picture>
@@ -38255,9 +38255,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007268" available="false">
-        <price>89</price>
-        <price_old>128</price_old>
-        <promo_price>74</promo_price>
+        <price>110</price>
+        <price_old>158</price_old>
+        <promo_price>93</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428453_proteinovyj-batonchik-15.jpg</picture>
@@ -38278,9 +38278,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007269" available="true">
-        <price>92</price>
-        <price_old>132</price_old>
-        <promo_price>77</promo_price>
+        <price>113</price>
+        <price_old>162</price_old>
+        <promo_price>95</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428455_proteinovyj-veganskij-batonchik.jpg</picture>
@@ -38300,9 +38300,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007270" available="true">
-        <price>92</price>
-        <price_old>132</price_old>
-        <promo_price>77</promo_price>
+        <price>113</price>
+        <price_old>162</price_old>
+        <promo_price>95</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428457_proteinovyj-veganskij-batonchik.jpg</picture>
@@ -38323,9 +38323,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007271" available="true">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428459_proteinovyj-batonchik-bez.jpg</picture>
@@ -38345,9 +38345,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007272" available="true">
-        <price>79</price>
-        <price_old>113</price_old>
-        <promo_price>66</promo_price>
+        <price>100</price>
+        <price_old>143</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428460_proteinovyj-batonchik-bez.jpg</picture>
@@ -38367,9 +38367,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007273" available="true">
-        <price>78</price>
-        <price_old>112</price_old>
-        <promo_price>65</promo_price>
+        <price>99</price>
+        <price_old>142</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428461_proteinovyj-batonchik-bez.jpg</picture>
@@ -38389,9 +38389,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007274" available="true">
-        <price>74</price>
-        <price_old>106</price_old>
-        <promo_price>62</promo_price>
+        <price>95</price>
+        <price_old>136</price_old>
+        <promo_price>80</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428464_proteinovyj-batonchik-bez.jpg</picture>
@@ -38432,9 +38432,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007277" available="false">
-        <price>80</price>
-        <price_old>115</price_old>
-        <promo_price>67</promo_price>
+        <price>101</price>
+        <price_old>145</price_old>
+        <promo_price>85</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428524_proteinovoe-praline-bez.jpg</picture>
@@ -38453,9 +38453,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007278" available="false">
-        <price>80</price>
-        <price_old>115</price_old>
-        <promo_price>67</promo_price>
+        <price>101</price>
+        <price_old>145</price_old>
+        <promo_price>85</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428525_proteinovoe-praline-15.jpg</picture>
@@ -38474,9 +38474,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007279" available="true">
-        <price>121</price>
-        <price_old>173</price_old>
-        <promo_price>101</promo_price>
+        <price>143</price>
+        <price_old>205</price_old>
+        <promo_price>121</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428526_proteinovyj-batonchik-25.jpg</picture>
@@ -38496,9 +38496,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007280" available="true">
-        <price>121</price>
-        <price_old>173</price_old>
-        <promo_price>101</promo_price>
+        <price>143</price>
+        <price_old>205</price_old>
+        <promo_price>121</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428527_proteinovyj-batonchik-25.jpg</picture>
@@ -38519,9 +38519,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007281" available="true">
-        <price>121</price>
-        <price_old>173</price_old>
-        <promo_price>101</promo_price>
+        <price>143</price>
+        <price_old>205</price_old>
+        <promo_price>121</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428528_proteinovyj-batonchik-25.jpg</picture>
@@ -38563,9 +38563,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007283" available="true">
-        <price>74</price>
-        <price_old>106</price_old>
-        <promo_price>62</promo_price>
+        <price>95</price>
+        <price_old>136</price_old>
+        <promo_price>80</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428530_proteinovyj-batonchik-bez.jpg</picture>
@@ -38585,9 +38585,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007284" available="true">
-        <price>121</price>
-        <price_old>173</price_old>
-        <promo_price>101</promo_price>
+        <price>143</price>
+        <price_old>205</price_old>
+        <promo_price>121</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428531_proteinovyj-batonchik-bez.jpg</picture>
@@ -38607,9 +38607,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007285" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428533_proteinovyj-batonchik-18.jpg</picture>
@@ -38629,9 +38629,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007286" available="true">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428537_proteinovyj-batonchik-18.jpg</picture>
@@ -38650,9 +38650,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007287" available="true">
-        <price>55</price>
-        <price_old>79</price_old>
-        <promo_price>46</promo_price>
+        <price>76</price>
+        <price_old>109</price_old>
+        <promo_price>64</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428624_proteinovyj-batonchik-bez.jpg</picture>
@@ -38672,9 +38672,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007288" available="true">
-        <price>55</price>
-        <price_old>79</price_old>
-        <promo_price>46</promo_price>
+        <price>76</price>
+        <price_old>109</price_old>
+        <promo_price>64</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428625_proteinovyj-batonchik-bez.jpg</picture>
@@ -38693,9 +38693,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007289" available="true">
-        <price>55</price>
-        <price_old>79</price_old>
-        <promo_price>46</promo_price>
+        <price>76</price>
+        <price_old>109</price_old>
+        <promo_price>64</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428626_proteinovyj-batonchik-bez.jpg</picture>
@@ -38715,9 +38715,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007290" available="true">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428627_proteinovyj-batonchik-21.jpg</picture>
@@ -38738,9 +38738,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007291" available="true">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428628_proteinovyj-batonchik-21.jpg</picture>
@@ -38761,9 +38761,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007292" available="true">
-        <price>67</price>
-        <price_old>96</price_old>
-        <promo_price>56</promo_price>
+        <price>88</price>
+        <price_old>126</price_old>
+        <promo_price>74</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428629_proteinovyj-batonchik-13.jpg</picture>
@@ -38783,9 +38783,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007293" available="false">
-        <price>91</price>
-        <price_old>130</price_old>
-        <promo_price>76</promo_price>
+        <price>112</price>
+        <price_old>160</price_old>
+        <promo_price>95</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428630_proteinovoe-pechene-bez.jpg</picture>
@@ -38805,9 +38805,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007294" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428633_proteinovyj-batonchik-20.jpg</picture>
@@ -38825,9 +38825,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007295" available="true">
-        <price>102</price>
-        <price_old>146</price_old>
-        <promo_price>85</promo_price>
+        <price>124</price>
+        <price_old>178</price_old>
+        <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428635_proteinovyj-batonchik-15.jpg</picture>
@@ -38847,9 +38847,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2195902" available="false">
-        <price>102</price>
-        <price_old>146</price_old>
-        <promo_price>85</promo_price>
+        <price>124</price>
+        <price_old>178</price_old>
+        <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428636_proteinovyj-batonchik-15.jpg</picture>
@@ -38869,9 +38869,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007297" available="false">
-        <price>102</price>
-        <price_old>146</price_old>
-        <promo_price>85</promo_price>
+        <price>124</price>
+        <price_old>178</price_old>
+        <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7876215541_proteinovyj-batonchik-15.jpg</picture>
@@ -38934,9 +38934,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007300" available="false">
-        <price>109</price>
-        <price_old>156</price_old>
-        <promo_price>91</promo_price>
+        <price>131</price>
+        <price_old>188</price_old>
+        <promo_price>111</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428749_proteinovyj-batonchik-20.jpg</picture>
@@ -38955,9 +38955,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007301" available="true">
-        <price>106</price>
-        <price_old>152</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>183</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428750_proteinovyj-batonchik-20.jpg</picture>
@@ -38976,9 +38976,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007302" available="true">
-        <price>79</price>
-        <price_old>113</price_old>
-        <promo_price>66</promo_price>
+        <price>100</price>
+        <price_old>143</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662428751_proteinovyj-batonchik-11.jpg</picture>
@@ -39088,9 +39088,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007307" available="false">
-        <price>70</price>
-        <price_old>100</price_old>
-        <promo_price>58</promo_price>
+        <price>91</price>
+        <price_old>130</price_old>
+        <promo_price>77</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429073_proteinovyj-batonchik-14.jpg</picture>
@@ -39111,9 +39111,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007308" available="true">
-        <price>111</price>
-        <price_old>159</price_old>
-        <promo_price>93</promo_price>
+        <price>133</price>
+        <price_old>190</price_old>
+        <promo_price>112</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429074_proteinovoe-pechene-bez.jpg</picture>
@@ -39133,9 +39133,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007309" available="true">
-        <price>111</price>
-        <price_old>159</price_old>
-        <promo_price>93</promo_price>
+        <price>133</price>
+        <price_old>190</price_old>
+        <promo_price>112</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429076_proteinovoe-pechene-bez.jpg</picture>
@@ -39155,9 +39155,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007310" available="true">
-        <price>116</price>
-        <price_old>166</price_old>
-        <promo_price>97</promo_price>
+        <price>138</price>
+        <price_old>198</price_old>
+        <promo_price>116</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429079_proteinovoe-pechene-bez.jpg</picture>
@@ -39177,9 +39177,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007311" available="true">
-        <price>84</price>
-        <price_old>121</price_old>
-        <promo_price>70</promo_price>
+        <price>105</price>
+        <price_old>150</price_old>
+        <promo_price>89</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429082_proteinovyj-veganskij-batonchik.jpg</picture>
@@ -39200,9 +39200,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007312" available="true">
-        <price>84</price>
-        <price_old>121</price_old>
-        <promo_price>70</promo_price>
+        <price>105</price>
+        <price_old>150</price_old>
+        <promo_price>89</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429085_proteinovyj-veganskij-batonchik.jpg</picture>
@@ -39223,9 +39223,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007313" available="false">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429088_proteinovyj-batonchik-na.jpg</picture>
@@ -39244,9 +39244,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007314" available="true">
-        <price>100</price>
-        <price_old>143</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>175</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429090_proteinovyj-batonchik-19.jpg</picture>
@@ -39266,9 +39266,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007315" available="true">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429094_proteinovoe-pechene-bez.jpg</picture>
@@ -39288,9 +39288,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3173007316" available="true">
-        <price>61</price>
-        <price_old>88</price_old>
-        <promo_price>51</promo_price>
+        <price>82</price>
+        <price_old>118</price_old>
+        <promo_price>69</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662429095_proteinovyj-kokosovyj-batonchik.jpg</picture>
@@ -40181,9 +40181,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174375619" available="false">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7652016028_syvorotochnyj-protein-dlya.jpg</picture>
@@ -42449,9 +42449,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2294703" available="false">
-        <price>78</price>
-        <price_old>93</price_old>
-        <promo_price>65</promo_price>
+        <price>99</price>
+        <price_old>118</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_2294703.jpg</picture>
@@ -42503,9 +42503,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676312" available="true">
-        <price>56</price>
-        <price_old>67</price_old>
-        <promo_price>47</promo_price>
+        <price>77</price>
+        <price_old>92</price_old>
+        <promo_price>65</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/26b8650b6f00a3ff.png</picture>
@@ -42530,9 +42530,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676313" available="true">
-        <price>56</price>
-        <price_old>67</price_old>
-        <promo_price>47</promo_price>
+        <price>77</price>
+        <price_old>92</price_old>
+        <promo_price>65</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/3548333099_aminokisloty-bcaa-211.jpg</picture>
@@ -43207,9 +43207,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0779112" available="false">
-        <price>71</price>
-        <price_old>85</price_old>
-        <promo_price>59</promo_price>
+        <price>92</price>
+        <price_old>110</price_old>
+        <promo_price>78</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653769874_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -43234,9 +43234,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0779104" available="false">
-        <price>68</price>
-        <price_old>81</price_old>
-        <promo_price>57</promo_price>
+        <price>89</price>
+        <price_old>106</price_old>
+        <promo_price>75</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653769874_aminokisloty-bcaa-poroshok.jpg</picture>
@@ -44171,9 +44171,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676374" available="true">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770095_aminokisloty-bcaa-napitok.jpg</picture>
@@ -44198,9 +44198,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676375" available="true">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770159_aminokisloty-bcaa-napitok.jpg</picture>
@@ -44225,9 +44225,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676376" available="true">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770158_aminokisloty-bcaa-napitok.jpg</picture>
@@ -44252,9 +44252,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676377" available="true">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770311_aminokisloty-bcaa-napitok.jpg</picture>
@@ -44985,9 +44985,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676404" available="true">
-        <price>87</price>
-        <price_old>104</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>129</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7653770117_aminokisloty-bcaa-211.jpg</picture>
@@ -45013,9 +45013,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676405" available="false">
-        <price>87</price>
-        <price_old>104</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>129</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7876216563_aminokisloty-bcaa-211.jpg</picture>
@@ -45041,9 +45041,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676406" available="false">
-        <price>87</price>
-        <price_old>104</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>129</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7876216564_aminokisloty-bcaa-211.jpg</picture>
@@ -45069,9 +45069,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3174676407" available="false">
-        <price>87</price>
-        <price_old>104</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>129</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7876216565_aminokisloty-bcaa-211.jpg</picture>
@@ -54218,9 +54218,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0360903" available="false">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7670961884_energeticheskij-gel-s.jpg</picture>
@@ -54349,9 +54349,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3176911700" available="false">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7670961888_energeticheskij-gel-s.jpg</picture>
@@ -54373,9 +54373,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3176911701" available="true">
-        <price>42</price>
-        <price_old>50</price_old>
-        <promo_price>35</promo_price>
+        <price>62</price>
+        <price_old>74</price_old>
+        <promo_price>53</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3176911701.jpg</picture>
@@ -54474,9 +54474,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3176911705" available="true">
-        <price>42</price>
-        <price_old>50</price_old>
-        <promo_price>35</promo_price>
+        <price>62</price>
+        <price_old>74</price_old>
+        <promo_price>53</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7670961889_energeticheskij-napitok-s.jpg</picture>
@@ -55463,9 +55463,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3177093803" available="true">
-        <price>111</price>
-        <price_old>133</price_old>
-        <promo_price>93</promo_price>
+        <price>133</price>
+        <price_old>159</price_old>
+        <promo_price>112</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875650631_izotonik-s-elektrolitami.jpg</picture>
@@ -55490,9 +55490,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3177093804" available="true">
-        <price>111</price>
-        <price_old>133</price_old>
-        <promo_price>93</promo_price>
+        <price>133</price>
+        <price_old>159</price_old>
+        <promo_price>112</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875651179_izotonik-s-elektrolitami.jpg</picture>
@@ -55517,9 +55517,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2398001" available="false">
-        <price>121</price>
-        <price_old>145</price_old>
-        <promo_price>101</promo_price>
+        <price>143</price>
+        <price_old>171</price_old>
+        <promo_price>121</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7671313153_predtren-shot-bez.jpg</picture>
@@ -55937,9 +55937,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2404801" available="true">
-        <price>97</price>
-        <price_old>116</price_old>
-        <promo_price>81</promo_price>
+        <price>118</price>
+        <price_old>141</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7671313590_predtren-shot-s.jpg</picture>
@@ -55964,9 +55964,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2405301" available="true">
-        <price>97</price>
-        <price_old>116</price_old>
-        <promo_price>81</promo_price>
+        <price>118</price>
+        <price_old>141</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7671313591_predtren-shot-bez.jpg</picture>
@@ -57604,9 +57604,9 @@
         <param name="Колір">Синій</param>
       </offer>
       <offer id="3177521315" available="false">
-        <price>80</price>
-        <price_old>96</price_old>
-        <promo_price>67</promo_price>
+        <price>101</price>
+        <price_old>121</price_old>
+        <promo_price>85</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653773</categoryId>
         <picture>https://images.prom.ua/7672731317_tabletnitsa-organajzer-dlya.jpg</picture>
@@ -59841,9 +59841,9 @@
         <param name="Колір">Червоний</param>
       </offer>
       <offer id="3177521422" available="true">
-        <price>104</price>
-        <price_old>124</price_old>
-        <promo_price>87</promo_price>
+        <price>126</price>
+        <price_old>150</price_old>
+        <promo_price>106</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653773</categoryId>
         <picture>https://images.prom.ua/7672731466_tabletnitsa-organajzer-dlya.jpg</picture>
@@ -85310,9 +85310,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182245377" available="true">
-        <price>72</price>
-        <price_old>86</price_old>
-        <promo_price>60</promo_price>
+        <price>93</price>
+        <price_old>111</price_old>
+        <promo_price>79</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7681073568_arginin-aakg-4000.jpg</picture>
@@ -86031,9 +86031,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304702" available="false">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192032_proteinovyj-batonchik-17.jpg</picture>
@@ -86052,9 +86052,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304703" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192038_proteinovyj-batonchik-22.jpg</picture>
@@ -86096,9 +86096,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304705" available="false">
-        <price>91</price>
-        <price_old>130</price_old>
-        <promo_price>76</promo_price>
+        <price>112</price>
+        <price_old>160</price_old>
+        <promo_price>95</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192051_proteinovyj-batonchik-12.jpg</picture>
@@ -86117,9 +86117,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304706" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182304706.png</picture>
@@ -86138,9 +86138,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304707" available="false">
-        <price>112</price>
-        <price_old>160</price_old>
-        <promo_price>94</promo_price>
+        <price>134</price>
+        <price_old>192</price_old>
+        <promo_price>113</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192059_proteinovyj-batonchik-17.jpg</picture>
@@ -86182,9 +86182,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304709" available="true">
-        <price>93</price>
-        <price_old>133</price_old>
-        <promo_price>78</promo_price>
+        <price>114</price>
+        <price_old>163</price_old>
+        <promo_price>96</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7876215538_proteinovyj-batonchik-22.jpg</picture>
@@ -86226,9 +86226,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304711" available="false">
-        <price>67</price>
-        <price_old>96</price_old>
-        <promo_price>56</promo_price>
+        <price>88</price>
+        <price_old>126</price_old>
+        <promo_price>74</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192431_proteinovyj-energeticheskij-batonchik.jpg</picture>
@@ -86248,9 +86248,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304701" available="false">
-        <price>67</price>
-        <price_old>96</price_old>
-        <promo_price>56</promo_price>
+        <price>88</price>
+        <price_old>126</price_old>
+        <promo_price>74</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192029_proteinovyj-energeticheskij-batonchik.jpg</picture>
@@ -86270,9 +86270,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304712" available="false">
-        <price>67</price>
-        <price_old>96</price_old>
-        <promo_price>56</promo_price>
+        <price>88</price>
+        <price_old>126</price_old>
+        <promo_price>74</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192434_proteinovyj-energeticheskij-batonchik.jpg</picture>
@@ -86292,9 +86292,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182304713" available="false">
-        <price>67</price>
-        <price_old>96</price_old>
-        <promo_price>56</promo_price>
+        <price>88</price>
+        <price_old>126</price_old>
+        <promo_price>74</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7681192435_proteinovyj-energeticheskij-batonchik.jpg</picture>
@@ -86690,9 +86690,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321712" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681246651_izotonik-s-elektrolitami.jpg</picture>
@@ -86903,9 +86903,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321725" available="true">
-        <price>104</price>
-        <price_old>124</price_old>
-        <promo_price>87</promo_price>
+        <price>126</price>
+        <price_old>150</price_old>
+        <promo_price>106</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7875658947_predtren-shot-s.jpg</picture>
@@ -86930,9 +86930,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321719" available="true">
-        <price>104</price>
-        <price_old>124</price_old>
-        <promo_price>87</promo_price>
+        <price>126</price>
+        <price_old>150</price_old>
+        <promo_price>106</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321719.jpg</picture>
@@ -86956,9 +86956,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321724" available="false">
-        <price>104</price>
-        <price_old>124</price_old>
-        <promo_price>87</promo_price>
+        <price>126</price>
+        <price_old>150</price_old>
+        <promo_price>106</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7681246873_predtren-shot-s.jpg</picture>
@@ -86983,9 +86983,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321726" available="false">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7875657766_predtren-shot-bez.jpg</picture>
@@ -87038,9 +87038,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321728" available="true">
-        <price>111</price>
-        <price_old>133</price_old>
-        <promo_price>93</promo_price>
+        <price>133</price>
+        <price_old>159</price_old>
+        <promo_price>112</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7671313152_izotonik-s-elektrolitami.jpg</picture>
@@ -87065,9 +87065,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321729" available="true">
-        <price>118</price>
-        <price_old>141</price_old>
-        <promo_price>99</promo_price>
+        <price>140</price>
+        <price_old>167</price_old>
+        <promo_price>118</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321729.jpg</picture>
@@ -87091,9 +87091,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321730" available="true">
-        <price>118</price>
-        <price_old>141</price_old>
-        <promo_price>99</promo_price>
+        <price>140</price>
+        <price_old>167</price_old>
+        <promo_price>118</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7681247065_predtren-pre-workout-poroshok.jpg</picture>
@@ -87118,9 +87118,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321731" available="false">
-        <price>104</price>
-        <price_old>124</price_old>
-        <promo_price>87</promo_price>
+        <price>126</price>
+        <price_old>150</price_old>
+        <promo_price>106</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321731.jpg</picture>
@@ -87332,9 +87332,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321739" available="true">
-        <price>86</price>
-        <price_old>103</price_old>
-        <promo_price>72</promo_price>
+        <price>107</price>
+        <price_old>128</price_old>
+        <promo_price>90</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7681246872_predtren-shot-s.jpg</picture>
@@ -87359,9 +87359,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321722" available="true">
-        <price>86</price>
-        <price_old>103</price_old>
-        <promo_price>72</promo_price>
+        <price>107</price>
+        <price_old>128</price_old>
+        <promo_price>90</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7681246872_predtren-shot-s.jpg</picture>
@@ -87386,9 +87386,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321740" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247198_izotonik-s-elektrolitami.jpg</picture>
@@ -87464,9 +87464,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="0768101" available="true">
-        <price>75</price>
-        <price_old>90</price_old>
-        <promo_price>63</promo_price>
+        <price>96</price>
+        <price_old>115</price_old>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7681247203_predtren-shot-s.jpg</picture>
@@ -87490,9 +87490,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321743" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247207_izotonik-s-elektrolitami.jpg</picture>
@@ -87516,9 +87516,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321744" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247210_izotonik-s-elektrolitami.jpg</picture>
@@ -87542,9 +87542,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321745" available="true">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247214_izotonik-s-elektrolitami.jpg</picture>
@@ -87568,9 +87568,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321746" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247216_izotonik-s-elektrolitami.jpg</picture>
@@ -87594,9 +87594,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321747" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247421_izotonik-s-elektrolitami.jpg</picture>
@@ -87620,9 +87620,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321748" available="true">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247426_izotonik-s-elektrolitami.jpg</picture>
@@ -87646,9 +87646,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321749" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247433_izotonik-s-elektrolitami.jpg</picture>
@@ -87672,9 +87672,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321750" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247435_izotonik-s-elektrolitami.jpg</picture>
@@ -87750,9 +87750,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2489401" available="false">
-        <price>102</price>
-        <price_old>122</price_old>
-        <promo_price>85</promo_price>
+        <price>124</price>
+        <price_old>148</price_old>
+        <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7875647922_predtren-shot-bez.jpg</picture>
@@ -87776,9 +87776,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321754" available="true">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321754.jpg</picture>
@@ -87802,9 +87802,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321755" available="true">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321755.png</picture>
@@ -87828,9 +87828,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321756" available="true">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321756.jpg</picture>
@@ -87854,9 +87854,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321757" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321757.jpg</picture>
@@ -87880,9 +87880,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321758" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321758.jpg</picture>
@@ -87906,9 +87906,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182321759" available="true">
-        <price>86</price>
-        <price_old>103</price_old>
-        <promo_price>72</promo_price>
+        <price>107</price>
+        <price_old>128</price_old>
+        <promo_price>90</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3182321759.jpg</picture>
@@ -87954,9 +87954,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182332650" available="false">
-        <price>61</price>
-        <price_old>73</price_old>
-        <promo_price>51</promo_price>
+        <price>82</price>
+        <price_old>98</price_old>
+        <promo_price>69</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7876214914_energeticheskij-gel-s.jpg</picture>
@@ -87979,9 +87979,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182332651" available="true">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681297709_energeticheskij-gel-dlya.jpg</picture>
@@ -88006,9 +88006,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3182332652" available="true">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681297711_energeticheskij-gel-dlya.jpg</picture>
@@ -93500,9 +93500,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770762" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684461997_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -94237,9 +94237,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770796" available="false">
-        <price>56</price>
-        <price_old>67</price_old>
-        <promo_price>47</promo_price>
+        <price>77</price>
+        <price_old>92</price_old>
+        <promo_price>65</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684463993_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -94604,9 +94604,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770813" available="false">
-        <price>45</price>
-        <price_old>54</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>78</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684465043_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -94743,9 +94743,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770818" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684465050_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -94767,9 +94767,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770819" available="false">
-        <price>45</price>
-        <price_old>54</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>78</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684465052_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -94903,9 +94903,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770825" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684465683_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -95167,9 +95167,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770836" available="false">
-        <price>46</price>
-        <price_old>55</price_old>
-        <promo_price>38</promo_price>
+        <price>66</price>
+        <price_old>79</price_old>
+        <promo_price>56</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466313_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95189,9 +95189,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="2412101" available="false">
-        <price>45</price>
-        <price_old>54</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>78</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466314_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95236,9 +95236,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770839" available="false">
-        <price>48</price>
-        <price_old>58</price_old>
-        <promo_price>40</promo_price>
+        <price>68</price>
+        <price_old>81</price_old>
+        <promo_price>58</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466319_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95259,9 +95259,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770840" available="false">
-        <price>48</price>
-        <price_old>58</price_old>
-        <promo_price>40</promo_price>
+        <price>68</price>
+        <price_old>81</price_old>
+        <promo_price>58</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466320_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95283,9 +95283,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770841" available="false">
-        <price>58</price>
-        <price_old>70</price_old>
-        <promo_price>48</promo_price>
+        <price>79</price>
+        <price_old>95</price_old>
+        <promo_price>67</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466323_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95306,9 +95306,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770842" available="false">
-        <price>65</price>
-        <price_old>78</price_old>
-        <promo_price>54</promo_price>
+        <price>86</price>
+        <price_old>103</price_old>
+        <promo_price>73</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466941_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95329,9 +95329,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770843" available="false">
-        <price>45</price>
-        <price_old>54</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>78</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466947_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95352,9 +95352,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770844" available="false">
-        <price>45</price>
-        <price_old>54</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>78</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466954_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95375,9 +95375,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770845" available="false">
-        <price>48</price>
-        <price_old>58</price_old>
-        <promo_price>40</promo_price>
+        <price>68</price>
+        <price_old>81</price_old>
+        <promo_price>58</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466958_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95397,9 +95397,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770846" available="false">
-        <price>46</price>
-        <price_old>55</price_old>
-        <promo_price>38</promo_price>
+        <price>66</price>
+        <price_old>79</price_old>
+        <promo_price>56</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466962_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95419,9 +95419,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770847" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466966_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -95444,9 +95444,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770849" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466972_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -95469,9 +95469,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770850" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466982_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -95493,9 +95493,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770851" available="false">
-        <price>65</price>
-        <price_old>78</price_old>
-        <promo_price>54</promo_price>
+        <price>86</price>
+        <price_old>103</price_old>
+        <promo_price>73</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466988_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95517,9 +95517,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770852" available="false">
-        <price>67</price>
-        <price_old>80</price_old>
-        <promo_price>56</promo_price>
+        <price>88</price>
+        <price_old>105</price_old>
+        <promo_price>74</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684466990_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95564,9 +95564,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770854" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684467570_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -95589,9 +95589,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770855" available="false">
-        <price>49</price>
-        <price_old>59</price_old>
-        <promo_price>41</promo_price>
+        <price>69</price>
+        <price_old>83</price_old>
+        <promo_price>58</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684467572_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95612,9 +95612,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770856" available="false">
-        <price>45</price>
-        <price_old>54</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>78</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684467574_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95658,9 +95658,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770858" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684467578_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -95683,9 +95683,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770859" available="false">
-        <price>37</price>
-        <price_old>45</price_old>
-        <promo_price>31</promo_price>
+        <price>57</price>
+        <price_old>68</price_old>
+        <promo_price>48</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684467580_kontsentrat-zhidkij-dlya.jpg</picture>
@@ -95707,9 +95707,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183770860" available="false">
-        <price>35</price>
-        <price_old>42</price_old>
-        <promo_price>29</promo_price>
+        <price>55</price>
+        <price_old>66</price_old>
+        <promo_price>47</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/7684467582_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -95957,9 +95957,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3183784725" available="true">
-        <price>95</price>
-        <price_old>114</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>139</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7876214910_zhiroszhigatel-shot-s.jpg</picture>
@@ -100799,9 +100799,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194348369" available="false">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247198_izotonik-s-elektrolitami.jpg</picture>
@@ -100878,9 +100878,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3194348372" available="false">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7875657767_predtren-shot-bez.jpg</picture>
@@ -101842,9 +101842,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3195071737" available="false">
-        <price>78</price>
-        <price_old>93</price_old>
-        <promo_price>65</promo_price>
+        <price>99</price>
+        <price_old>118</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7875647921_l-karnitin-l-carnitine-shot.jpg</picture>
@@ -102655,9 +102655,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3200909150" available="false">
-        <price>60</price>
-        <price_old>86</price_old>
-        <promo_price>50</promo_price>
+        <price>81</price>
+        <price_old>116</price_old>
+        <promo_price>69</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7720671794_proteinovyj-batonchik-10.jpg</picture>
@@ -102953,9 +102953,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="000033903" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662426114_proteinovyj-batonchik-16.jpg</picture>
@@ -103482,9 +103482,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="000032159" available="false">
-        <price>121</price>
-        <price_old>145</price_old>
-        <promo_price>101</promo_price>
+        <price>143</price>
+        <price_old>171</price_old>
+        <promo_price>121</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7876216089_predtren-shot-bez.jpg</picture>
@@ -106988,9 +106988,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230677537" available="true">
-        <price>28</price>
-        <price_old>34</price_old>
-        <promo_price>23</promo_price>
+        <price>48</price>
+        <price_old>58</price_old>
+        <promo_price>41</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7681247198_izotonik-s-elektrolitami.jpg</picture>
@@ -107062,9 +107062,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3230677540" available="false">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3230677540.jpg</picture>
@@ -110472,9 +110472,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097333" available="true">
-        <price>60</price>
-        <price_old>86</price_old>
-        <promo_price>50</promo_price>
+        <price>81</price>
+        <price_old>116</price_old>
+        <promo_price>69</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7794017881_proteinovyj-batonchik-dlya.jpg</picture>
@@ -110492,9 +110492,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097334" available="false">
-        <price>60</price>
-        <price_old>86</price_old>
-        <promo_price>50</promo_price>
+        <price>81</price>
+        <price_old>116</price_old>
+        <promo_price>69</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7794017882_proteinovyj-batonchik-dlya.jpg</picture>
@@ -111911,9 +111911,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097389" available="false">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7794018258_l-karnitin-1500-mg.jpg</picture>
@@ -111936,9 +111936,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097390" available="false">
-        <price>109</price>
-        <price_old>130</price_old>
-        <promo_price>91</promo_price>
+        <price>131</price>
+        <price_old>156</price_old>
+        <promo_price>111</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7794018259_l-karnitin-1500-mg.jpg</picture>
@@ -112504,9 +112504,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3235097411" available="true">
-        <price>86</price>
-        <price_old>103</price_old>
-        <promo_price>72</promo_price>
+        <price>107</price>
+        <price_old>128</price_old>
+        <promo_price>90</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7681246872_predtren-shot-s.jpg</picture>
@@ -114274,9 +114274,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539516" available="true">
-        <price>116</price>
-        <price_old>166</price_old>
-        <promo_price>97</promo_price>
+        <price>138</price>
+        <price_old>198</price_old>
+        <promo_price>116</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581236_syvorotochnyj-protein-dlya.jpg</picture>
@@ -114303,9 +114303,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539517" available="true">
-        <price>116</price>
-        <price_old>166</price_old>
-        <promo_price>97</promo_price>
+        <price>138</price>
+        <price_old>198</price_old>
+        <promo_price>116</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581237_syvorotochnyj-protein-dlya.jpg</picture>
@@ -114332,9 +114332,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539518" available="true">
-        <price>116</price>
-        <price_old>166</price_old>
-        <promo_price>97</promo_price>
+        <price>138</price>
+        <price_old>198</price_old>
+        <promo_price>116</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581925_syvorotochnyj-protein-dlya.jpg</picture>
@@ -114361,9 +114361,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539520" available="false">
-        <price>116</price>
-        <price_old>166</price_old>
-        <promo_price>97</promo_price>
+        <price>138</price>
+        <price_old>198</price_old>
+        <promo_price>116</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7874581927_syvorotochnyj-protein-dlya.jpg</picture>
@@ -114390,9 +114390,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539521" available="false">
-        <price>116</price>
-        <price_old>166</price_old>
-        <promo_price>97</promo_price>
+        <price>138</price>
+        <price_old>198</price_old>
+        <promo_price>116</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875675852_syvorotochnyj-protein-dlya.jpg</picture>
@@ -114418,9 +114418,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3237539522" available="true">
-        <price>116</price>
-        <price_old>166</price_old>
-        <promo_price>97</promo_price>
+        <price>138</price>
+        <price_old>198</price_old>
+        <promo_price>116</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7875676299_syvorotochnyj-protein-dlya.jpg</picture>
@@ -114677,9 +114677,9 @@
         <param name="Тип">Шейкер</param>
       </offer>
       <offer id="3238779340" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7804143257_proteinovyj-batonchik-27.jpg</picture>
@@ -114698,9 +114698,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3238779341" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7804143258_proteinovyj-batonchik-27.jpg</picture>
@@ -114720,9 +114720,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3238779342" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7804143259_proteinovyj-batonchik-27.jpg</picture>
@@ -114741,9 +114741,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3238779343" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7804143260_proteinovyj-batonchik-27.jpg</picture>
@@ -114762,9 +114762,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3238779344" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7804143261_proteinovyj-batonchik-27.jpg</picture>
@@ -114784,9 +114784,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3238779345" available="true">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7804143390_proteinovyj-batonchik-27.jpg</picture>
@@ -118461,9 +118461,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448622" available="false">
-        <price>53</price>
-        <price_old>64</price_old>
-        <promo_price>44</promo_price>
+        <price>74</price>
+        <price_old>89</price_old>
+        <promo_price>63</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7875647924_izotonik-gotovyj-napitok.jpg</picture>
@@ -120194,9 +120194,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448693" available="true">
-        <price>75</price>
-        <price_old>90</price_old>
-        <promo_price>63</promo_price>
+        <price>96</price>
+        <price_old>115</price_old>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7814809851_l-karnitin-l-carnitine-shot.jpg</picture>
@@ -120299,9 +120299,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3242448697" available="false">
-        <price>79</price>
-        <price_old>95</price_old>
-        <promo_price>66</promo_price>
+        <price>100</price>
+        <price_old>120</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/7876154343_aminokisloty-bcaa-211.jpg</picture>
@@ -121602,9 +121602,9 @@
         <param name="Розмір">XXL</param>
       </offer>
       <offer id="3243728672" available="false">
-        <price>67</price>
-        <price_old>96</price_old>
-        <promo_price>56</promo_price>
+        <price>88</price>
+        <price_old>126</price_old>
+        <promo_price>74</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7817431298_energeticheskij-batonchik-s.jpg</picture>
@@ -121675,9 +121675,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3243728675" available="true">
-        <price>106</price>
-        <price_old>127</price_old>
-        <promo_price>89</promo_price>
+        <price>128</price>
+        <price_old>153</price_old>
+        <promo_price>108</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://raw.githubusercontent.com/sanctum1488zh/rozetka/main/images/mod_3243728675.jpg</picture>
@@ -121867,9 +121867,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3247195379" available="true">
-        <price>78</price>
-        <price_old>93</price_old>
-        <promo_price>65</promo_price>
+        <price>99</price>
+        <price_old>118</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>341460</categoryId>
         <picture>https://images.prom.ua/7875647925_predtrenirovochnyj-kompleks-s.jpg</picture>
@@ -125480,9 +125480,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3265942505" available="false">
-        <price>60</price>
-        <price_old>86</price_old>
-        <promo_price>50</promo_price>
+        <price>81</price>
+        <price_old>116</price_old>
+        <promo_price>69</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7867153248_proteinovyj-batonchik-keto.jpg</picture>
@@ -125500,9 +125500,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3265942506" available="true">
-        <price>79</price>
-        <price_old>113</price_old>
-        <promo_price>66</promo_price>
+        <price>100</price>
+        <price_old>143</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7867153249_proteinovyj-batonchik-keto.jpg</picture>
@@ -125520,9 +125520,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3265942507" available="true">
-        <price>109</price>
-        <price_old>156</price_old>
-        <promo_price>91</promo_price>
+        <price>131</price>
+        <price_old>188</price_old>
+        <promo_price>111</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7867153351_batonchik-bez-belogo.jpg</picture>
@@ -125539,9 +125539,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3265942508" available="false">
-        <price>98</price>
-        <price_old>140</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>170</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7867153352_batonchik-bez-belogo.jpg</picture>
@@ -125559,9 +125559,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3265942509" available="true">
-        <price>68</price>
-        <price_old>98</price_old>
-        <promo_price>57</promo_price>
+        <price>89</price>
+        <price_old>128</price_old>
+        <promo_price>75</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7662427291_batonchik-bez-dobavlennogo.jpg</picture>
@@ -125579,9 +125579,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3265942510" available="false">
-        <price>71</price>
-        <price_old>102</price_old>
-        <promo_price>59</promo_price>
+        <price>92</price>
+        <price_old>132</price_old>
+        <promo_price>78</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7867153353_proteinovyj-batonchik-na.jpg</picture>
@@ -127576,9 +127576,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279255" available="false">
-        <price>100</price>
-        <price_old>120</price_old>
-        <promo_price>84</promo_price>
+        <price>122</price>
+        <price_old>146</price_old>
+        <promo_price>103</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/7895761155_l-karnitin-zhidkij-gotovyj.jpg</picture>
@@ -127601,9 +127601,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279256" available="false">
-        <price>98</price>
-        <price_old>117</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>142</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7895761156_izotonik-gotovyj-napitok.jpg</picture>
@@ -127624,9 +127624,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3277279257" available="false">
-        <price>98</price>
-        <price_old>117</price_old>
-        <promo_price>82</promo_price>
+        <price>119</price>
+        <price_old>142</price_old>
+        <promo_price>100</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7895761157_izotonik-gotovyj-napitok.jpg</picture>
@@ -128222,9 +128222,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634771" available="true">
-        <price>120</price>
-        <price_old>172</price_old>
-        <promo_price>100</promo_price>
+        <price>142</price>
+        <price_old>203</price_old>
+        <promo_price>120</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926446307_syvorotochnyj-protein-dlya.jpg</picture>
@@ -128251,9 +128251,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634772" available="true">
-        <price>120</price>
-        <price_old>172</price_old>
-        <promo_price>100</promo_price>
+        <price>142</price>
+        <price_old>203</price_old>
+        <promo_price>120</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926446308_syvorotochnyj-protein-dlya.jpg</picture>
@@ -128280,9 +128280,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634773" available="true">
-        <price>120</price>
-        <price_old>172</price_old>
-        <promo_price>100</promo_price>
+        <price>142</price>
+        <price_old>203</price_old>
+        <promo_price>120</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926446309_syvorotochnyj-protein-dlya.jpg</picture>
@@ -128309,9 +128309,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634774" available="true">
-        <price>120</price>
-        <price_old>172</price_old>
-        <promo_price>100</promo_price>
+        <price>142</price>
+        <price_old>203</price_old>
+        <promo_price>120</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926446309_syvorotochnyj-protein-dlya.jpg</picture>
@@ -128338,9 +128338,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634775" available="true">
-        <price>120</price>
-        <price_old>172</price_old>
-        <promo_price>100</promo_price>
+        <price>142</price>
+        <price_old>203</price_old>
+        <promo_price>120</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926446309_syvorotochnyj-protein-dlya.jpg</picture>
@@ -129442,9 +129442,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634817" available="false">
-        <price>30</price>
-        <price_old>36</price_old>
-        <promo_price>25</promo_price>
+        <price>50</price>
+        <price_old>60</price_old>
+        <promo_price>42</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/7926447076_izotonik-s-elektrolitami.jpg</picture>
@@ -130909,9 +130909,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634882" available="true">
-        <price>95</price>
-        <price_old>136</price_old>
-        <promo_price>79</promo_price>
+        <price>116</price>
+        <price_old>166</price_old>
+        <promo_price>98</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926447746_veganskij-proteinovyj-batonchik.jpg</picture>
@@ -130930,9 +130930,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634883" available="true">
-        <price>75</price>
-        <price_old>108</price_old>
-        <promo_price>63</promo_price>
+        <price>96</price>
+        <price_old>138</price_old>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926447747_proteinovyj-batonchik-dlya.jpg</picture>
@@ -130950,9 +130950,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3291634884" available="true">
-        <price>75</price>
-        <price_old>108</price_old>
-        <promo_price>63</promo_price>
+        <price>96</price>
+        <price_old>138</price_old>
+        <promo_price>81</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7926447748_proteinovyj-batonchik-power.jpg</picture>
@@ -132077,9 +132077,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3299850640" available="true">
-        <price>72</price>
-        <price_old>103</price_old>
-        <promo_price>60</promo_price>
+        <price>93</price>
+        <price_old>133</price_old>
+        <promo_price>79</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7945656218_zlakovyj-batonchik-s.jpg</picture>
@@ -135158,9 +135158,9 @@
         <param name="Колір">Сірий</param>
       </offer>
       <offer id="3315231764" available="true">
-        <price>84</price>
-        <price_old>121</price_old>
-        <promo_price>70</promo_price>
+        <price>105</price>
+        <price_old>150</price_old>
+        <promo_price>89</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7983177000_proteinovyj-batonchik-bez.jpg</picture>
@@ -135177,9 +135177,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3315231765" available="true">
-        <price>84</price>
-        <price_old>121</price_old>
-        <promo_price>70</promo_price>
+        <price>105</price>
+        <price_old>150</price_old>
+        <promo_price>89</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/7983177001_proteinovyj-batonchik-bez.jpg</picture>
@@ -137137,9 +137137,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865390" available="true">
-        <price>114</price>
-        <price_old>136</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>162</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8010541678_arginin-aakg-zhidkij.jpg</picture>
@@ -137162,9 +137162,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865391" available="true">
-        <price>84</price>
-        <price_old>100</price_old>
-        <promo_price>70</promo_price>
+        <price>105</price>
+        <price_old>125</price_old>
+        <promo_price>89</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8010541679_beta-alanin-zhidkij-v.jpg</picture>
@@ -137187,9 +137187,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865392" available="true">
-        <price>114</price>
-        <price_old>136</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>162</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273295</categoryId>
         <picture>https://images.prom.ua/8010542433_aminokisloty-bcaa-211.jpg</picture>
@@ -137212,9 +137212,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865393" available="true">
-        <price>83</price>
-        <price_old>99</price_old>
-        <promo_price>69</promo_price>
+        <price>104</price>
+        <price_old>124</price_old>
+        <promo_price>88</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>299356</categoryId>
         <picture>https://images.prom.ua/8010542434_guarana-shot-s.jpg</picture>
@@ -137235,9 +137235,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865394" available="true">
-        <price>114</price>
-        <price_old>136</price_old>
-        <promo_price>95</promo_price>
+        <price>136</price>
+        <price_old>162</price_old>
+        <promo_price>115</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273296</categoryId>
         <picture>https://images.prom.ua/8010542435_l-karnitin-l-carnitine-shot.jpg</picture>
@@ -138143,9 +138143,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3325865431" available="false">
-        <price>45</price>
-        <price_old>54</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>78</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>4653703</categoryId>
         <picture>https://images.prom.ua/8010544804_chaj-kontsentrat-zhidkij-fruktovo-yagodnyj.jpg</picture>
@@ -138794,9 +138794,9 @@
         <param name="Колір">Чорний</param>
       </offer>
       <offer id="3330983750" available="true">
-        <price>71</price>
-        <price_old>102</price_old>
-        <promo_price>59</promo_price>
+        <price>92</price>
+        <price_old>132</price_old>
+        <promo_price>78</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8023915737_proteinovyj-batonchik-10.jpg</picture>
@@ -138814,9 +138814,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3330983751" available="true">
-        <price>71</price>
-        <price_old>102</price_old>
-        <promo_price>59</promo_price>
+        <price>92</price>
+        <price_old>132</price_old>
+        <promo_price>78</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8023915738_proteinovyj-batonchik-10.jpg</picture>
@@ -138834,9 +138834,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3330983752" available="true">
-        <price>71</price>
-        <price_old>102</price_old>
-        <promo_price>59</promo_price>
+        <price>92</price>
+        <price_old>132</price_old>
+        <promo_price>78</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8023915739_proteinovyj-batonchik-10.jpg</picture>
@@ -138854,9 +138854,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3330983753" available="true">
-        <price>71</price>
-        <price_old>102</price_old>
-        <promo_price>59</promo_price>
+        <price>92</price>
+        <price_old>132</price_old>
+        <promo_price>78</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8023915740_proteinovyj-batonchik-10.jpg</picture>
@@ -138874,9 +138874,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3330983754" available="true">
-        <price>71</price>
-        <price_old>102</price_old>
-        <promo_price>59</promo_price>
+        <price>92</price>
+        <price_old>132</price_old>
+        <promo_price>78</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8023915741_proteinovyj-batonchik-10.jpg</picture>
@@ -139081,9 +139081,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192153" available="true">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026812602_proteinovyj-batonchik-15.jpg</picture>
@@ -139103,9 +139103,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192154" available="true">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026812604_proteinovyj-batonchik-15.jpg</picture>
@@ -139125,9 +139125,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192155" available="true">
-        <price>87</price>
-        <price_old>125</price_old>
-        <promo_price>73</promo_price>
+        <price>108</price>
+        <price_old>155</price_old>
+        <promo_price>91</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026812606_proteinovyj-batonchik-27.jpg</picture>
@@ -139148,9 +139148,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192156" available="true">
-        <price>121</price>
-        <price_old>173</price_old>
-        <promo_price>101</promo_price>
+        <price>143</price>
+        <price_old>205</price_old>
+        <promo_price>121</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813040_proteinovyj-batonchik-27.jpg</picture>
@@ -139171,9 +139171,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192157" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813044_proteinovyj-batonchik-27.jpg</picture>
@@ -139194,9 +139194,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192158" available="true">
-        <price>90</price>
-        <price_old>129</price_old>
-        <promo_price>75</promo_price>
+        <price>111</price>
+        <price_old>159</price_old>
+        <promo_price>94</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813047_proteinovyj-batonchik-27.jpg</picture>
@@ -139217,9 +139217,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192159" available="true">
-        <price>102</price>
-        <price_old>146</price_old>
-        <promo_price>85</promo_price>
+        <price>124</price>
+        <price_old>178</price_old>
+        <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813051_proteinovyj-batonchik-s.jpg</picture>
@@ -139238,9 +139238,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192160" available="true">
-        <price>102</price>
-        <price_old>146</price_old>
-        <promo_price>85</promo_price>
+        <price>124</price>
+        <price_old>178</price_old>
+        <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813053_proteinovyj-batonchik-35.jpg</picture>
@@ -139259,9 +139259,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192161" available="true">
-        <price>102</price>
-        <price_old>146</price_old>
-        <promo_price>85</promo_price>
+        <price>124</price>
+        <price_old>178</price_old>
+        <promo_price>105</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813054_proteinovyj-batonchik-30.jpg</picture>
@@ -139280,9 +139280,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192162" available="true">
-        <price>78</price>
-        <price_old>112</price_old>
-        <promo_price>65</promo_price>
+        <price>99</price>
+        <price_old>142</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813055_proteinovyj-batonchik-17.jpg</picture>
@@ -139302,9 +139302,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192163" available="true">
-        <price>78</price>
-        <price_old>112</price_old>
-        <promo_price>65</promo_price>
+        <price>99</price>
+        <price_old>142</price_old>
+        <promo_price>84</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813057_proteinovyj-batonchik-17.jpg</picture>
@@ -139324,9 +139324,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192164" available="true">
-        <price>45</price>
-        <price_old>65</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>93</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813059_proteinovyj-kokosovyj-batonchik.jpg</picture>
@@ -139344,9 +139344,9 @@
         <param name="Вікова група">Від 18 років</param>
       </offer>
       <offer id="3332192165" available="true">
-        <price>45</price>
-        <price_old>65</price_old>
-        <promo_price>37</promo_price>
+        <price>65</price>
+        <price_old>93</price_old>
+        <promo_price>55</promo_price>
         <currencyId>UAH</currencyId>
         <categoryId>273294</categoryId>
         <picture>https://images.prom.ua/8026813061_proteinovyj-energeticheskij-batonchik.jpg</picture>
